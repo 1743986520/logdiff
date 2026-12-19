@@ -364,3 +364,154 @@ def load_split(path, split_ts, ignore):
     if unplaced:
         before.warnings.append("%d record(s) had no timestamp and were skipped" % unplaced)
     return before, after
+
+
+def _ep_view(window, name):
+    """Per-endpoint numbers on one side; absent endpoints read as zero."""
+    ep = window.endpoints.get(name)
+    if ep is None:
+        return {"count": 0, "share": 0.0, "err5_rate": 0.0, "err4_rate": 0.0,
+                "p50_ms": None, "p95_ms": None, "avg_bytes": 0.0}
+    return {
+        "count": ep["count"],
+        "share": window.rate(ep["count"]),
+        "err5_rate": ep["err5"] / ep["count"],
+        "err4_rate": ep["err4"] / ep["count"],
+        "p50_ms": percentile(ep["latencies"], 50),
+        "p95_ms": percentile(ep["latencies"], 95),
+        "avg_bytes": ep["nbytes"] / ep["count"],
+    }
+
+
+def _mover(name, before, after):
+    """Impact-ranked change for an endpoint present in both windows.
+
+    Impact adds three explainable terms: traffic-share shift in
+    percentage points, 5xx-rate shift weighted by sqrt(volume) so a
+    busy endpoint breaking outranks a quiet one, and p95 movement in
+    doublings, damped for low-volume endpoints where p95 is noise.
+    """
+    b, a = _ep_view(before, name), _ep_view(after, name)
+    share_pp = (a["share"] - b["share"]) * 100.0
+    err_pp = (a["err5_rate"] - b["err5_rate"]) * 100.0
+    err4_pp = (a["err4_rate"] - b["err4_rate"]) * 100.0
+    p95_ratio = None
+    if a["p95_ms"] is not None and b["p95_ms"]:
+        p95_ratio = a["p95_ms"] / b["p95_ms"]
+    traffic = abs(share_pp)
+    errors = abs(a["err5_rate"] - b["err5_rate"]) * math.sqrt(max(a["count"], b["count"])) * 2.0
+    latency = 0.0
+    if p95_ratio:
+        latency = abs(math.log2(p95_ratio)) * min(1.0, a["count"] / 100.0) * 4.0
+    flags = []
+    if err_pp >= 1.0:
+        flags.append("5xx up")
+    elif err_pp <= -1.0:
+        flags.append("5xx down")
+    if err4_pp >= 2.0:
+        flags.append("4xx up")
+    if p95_ratio and p95_ratio >= 1.25 and (a["p95_ms"] - b["p95_ms"]) >= 20:
+        flags.append("slower")
+    elif p95_ratio and p95_ratio <= 0.8 and (b["p95_ms"] - a["p95_ms"]) >= 20:
+        flags.append("faster")
+    if b["share"] and a["share"] / b["share"] >= 1.5 and share_pp >= 0.5:
+        flags.append("traffic up")
+    elif b["share"] and a["share"] / b["share"] <= 0.67 and share_pp <= -0.5:
+        flags.append("traffic down")
+    bad = any(f in flags for f in ("5xx up", "4xx up", "slower"))
+    good = any(f in flags for f in ("5xx down", "faster"))
+    return {
+        "endpoint": name,
+        "impact": round(traffic + errors + latency, 2),
+        "direction": "bad" if bad else "good" if good else "neutral",
+        "flags": flags,
+        "before": b,
+        "after": a,
+        "share_delta_pp": round(share_pp, 2),
+        "err5_delta_pp": round(err_pp, 2),
+        "p95_ratio": round(p95_ratio, 2) if p95_ratio else None,
+    }
+
+
+def _endpoint_list(window, names, min_count):
+    rows = []
+    for name in names:
+        view = _ep_view(window, name)
+        if view["count"] >= min_count:
+            rows.append({"endpoint": name, **view})
+    return sorted(rows, key=lambda row: -row["count"])
+
+
+def _signature_list(window, keys, min_count):
+    rows = [
+        {"endpoint": endpoint, "status": status, "count": window.signatures[(endpoint, status)],
+         "share": window.rate(window.signatures[(endpoint, status)])}
+        for endpoint, status in keys
+        if window.signatures[(endpoint, status)] >= min_count
+    ]
+    return sorted(rows, key=lambda row: -row["count"])
+
+
+def compare(before, after, min_count=3):
+    """Full before/after diff as plain data (text and JSON render this)."""
+    b_sum, a_sum = before.summary(), after.summary()
+    common = set(before.endpoints) & set(after.endpoints)
+    movers = [
+        _mover(name, before, after)
+        for name in common
+        if max(before.endpoints[name]["count"], after.endpoints[name]["count"]) >= min_count
+    ]
+    movers = [m for m in movers if m["impact"] >= 0.5 or m["flags"]]
+    movers.sort(key=lambda m: -m["impact"])
+    new_eps = _endpoint_list(after, set(after.endpoints) - set(before.endpoints), min_count)
+    gone_eps = _endpoint_list(before, set(before.endpoints) - set(after.endpoints), min_count)
+    new_sigs = _signature_list(after, set(after.signatures) - set(before.signatures), min_count)
+    gone_sigs = _signature_list(before, set(before.signatures) - set(after.signatures), min_count)
+    classes = sorted(set(b_sum["status_classes"]) | set(a_sum["status_classes"]))
+    class_delta = {
+        cls: round((a_sum["status_classes"].get(cls, 0) - b_sum["status_classes"].get(cls, 0)) * 100, 2)
+        for cls in classes
+    }
+    bad, good = [], []
+    if not before.total or not after.total:
+        verdict = "INSUFFICIENT DATA"
+        bad.append("one window has no parseable requests")
+    else:
+        err_pp = (a_sum["err5_rate"] - b_sum["err5_rate"]) * 100.0
+        if err_pp >= 0.5:
+            bad.append("overall 5xx rate up %.2f pp" % err_pp)
+        elif err_pp <= -0.5:
+            good.append("overall 5xx rate down %.2f pp" % -err_pp)
+        if a_sum["p95_ms"] and b_sum["p95_ms"]:
+            ratio = a_sum["p95_ms"] / b_sum["p95_ms"]
+            if ratio >= 1.25 and a_sum["p95_ms"] - b_sum["p95_ms"] >= 50:
+                bad.append("overall p95 latency up %.0f%%" % ((ratio - 1) * 100))
+            elif ratio <= 0.8 and b_sum["p95_ms"] - a_sum["p95_ms"] >= 50:
+                good.append("overall p95 latency down %.0f%%" % ((1 - ratio) * 100))
+        new_sig_total = sum(row["count"] for row in new_sigs)
+        if new_sig_total >= max(5, after.total * 0.005):
+            bad.append("%d requests hit brand-new error signatures" % new_sig_total)
+        gone_sig_total = sum(row["count"] for row in gone_sigs)
+        if gone_sig_total >= max(5, before.total * 0.005):
+            good.append("%d requests' worth of error signatures disappeared" % gone_sig_total)
+        if bad and good:
+            verdict = "MIXED"
+        elif bad:
+            verdict = "REGRESSION"
+        elif good:
+            verdict = "IMPROVEMENT"
+        else:
+            verdict = "NO MATERIAL CHANGE"
+    return {
+        "verdict": verdict,
+        "regressions": bad,
+        "improvements": good,
+        "before": b_sum,
+        "after": a_sum,
+        "status_class_delta_pp": class_delta,
+        "movers": movers,
+        "new_endpoints": new_eps,
+        "gone_endpoints": gone_eps,
+        "new_error_signatures": new_sigs,
+        "gone_error_signatures": gone_sigs,
+    }
