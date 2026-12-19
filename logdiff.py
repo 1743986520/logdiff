@@ -12,7 +12,7 @@ plain or gzipped; mixed formats in one file are fine. Bad lines are
 skipped and counted, never fatal.
 """
 
-import argparse, collections, datetime, gzip, json, math, re, sys, urllib.parse
+import argparse, collections, datetime, gzip, json, math, os, re, sys, urllib.parse
 
 Record = collections.namedtuple("Record", "endpoint method status nbytes latency_ms ts")
 COMBINED = re.compile(r'^\S+ \S+ \S+ \[([^\]]+)\] "(\S+) ([^" ]+)[^"]*" (\d{3}) (\S+)'
@@ -52,30 +52,23 @@ def normalize_path(raw):
 
 def parse_ts(value):
     """Best-effort epoch seconds from epoch, ISO 8601, or combined-log dates."""
-    if isinstance(value, (int, float)):
-        return value / 1000.0 if value > 1e12 else float(value)  # epoch ms vs s
+    if isinstance(value, (int, float)): return value / 1000.0 if value > 1e12 else float(value)
     text = str(value or "").strip()
-    if re.fullmatch(r"-?\d+(\.\d+)?", text):
-        return parse_ts(float(text))
-    for fmt in ("%d/%b/%Y:%H:%M:%S %z", None):  # combined-log date, then ISO 8601
+    if re.fullmatch(r"-?\d+(\.\d+)?", text): return parse_ts(float(text))
+    try:
+        parsed = datetime.datetime.strptime(text, "%d/%b/%Y:%H:%M:%S %z")
+    except ValueError:
         try:
-            parsed = (datetime.datetime.strptime(text, fmt) if fmt else
-                      datetime.datetime.fromisoformat(text.replace("Z", "+00:00")))
-            break
+            parsed = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
         except ValueError:
-            parsed = None
-    if parsed is None:
-        return None
-    if parsed.tzinfo is None:
-        parsed = parsed.replace(tzinfo=datetime.timezone.utc)
+            return None
+    if parsed.tzinfo is None: parsed = parsed.replace(tzinfo=datetime.timezone.utc)
     return parsed.timestamp()
 
 
 def _int(value, default):
-    try:
-        return int(value)
-    except (TypeError, ValueError):
-        return default
+    try: return int(value)
+    except (TypeError, ValueError): return default
 
 
 def _clean(method, path, status, nbytes, latency_ms, ts):
@@ -130,10 +123,8 @@ def _json_latency(obj):
 
 def parse_json(line):
     """Parse one JSON-lines log record, or return None."""
-    try:
-        obj = json.loads(line)
-    except ValueError:
-        return None
+    try: obj = json.loads(line)
+    except ValueError: return None
     if not isinstance(obj, dict): return None
     method = _first(obj, ("method", "request_method", "verb"))
     path = _first(obj, ("path", "uri", "url", "request_uri", "request_path"))
@@ -184,15 +175,13 @@ class Window:
 
     def summary(self):
         """Window-level numbers for the report header and JSON output."""
-        classes = collections.Counter()
-        for status, count in self.status.items():
-            classes["%dxx" % (status // 100)] += count
-        err = lambda lo, hi: sum(c for s, c in self.status.items() if lo <= s < hi)
+        share = lambda lo, hi: self.rate(sum(c for s, c in self.status.items() if lo <= s < hi))
         return {"label": self.label, "requests": self.total, "endpoints": len(self.endpoints),
                 "skipped_lines": self.skipped, "filtered_lines": self.filtered,
                 "warnings": self.warnings, "bytes": self.nbytes,
-                "err5_rate": self.rate(err(500, 600)), "err4_rate": self.rate(err(400, 500)),
-                "status_classes": {k: self.rate(classes[k]) for k in sorted(classes)},
+                "err5_rate": share(500, 600), "err4_rate": share(400, 500),
+                "status_classes": {"%dxx" % d: v for d in range(1, 6)
+                                   if (v := share(d * 100, d * 100 + 100))},
                 "p50_ms": percentile(self.latencies, 50), "p95_ms": percentile(self.latencies, 95),
                 "latency_samples": len(self.latencies)}
 
@@ -220,8 +209,7 @@ def load(path, ignore, split_ts=None):
                 window.filtered += 1
             else:
                 window.add(record)
-    except (OSError, EOFError) as exc:
-        before.warnings.append("%s: read stopped early (%s)" % (path, exc))
+    except (OSError, EOFError) as exc: before.warnings.append("%s: read stopped (%s)" % (path, exc))
     finally:
         if stream is not sys.stdin: stream.close()
     if unplaced: before.warnings.append("%d record(s) had no timestamp, skipped" % unplaced)
@@ -231,8 +219,7 @@ def load(path, ignore, split_ts=None):
 def _ep_view(window, name):
     """Per-endpoint numbers on one side; absent endpoints read as zero."""
     ep = window.endpoints.get(name)
-    if ep is None:
-        return {"count": 0, "share": 0.0, "err5_rate": 0.0, "p50_ms": None, "p95_ms": None}
+    if ep is None: return {"count": 0, "share": 0.0, "err5_rate": 0.0, "p50_ms": None, "p95_ms": None}
     return {"count": ep["count"], "share": window.rate(ep["count"]),
             "err5_rate": ep["err5"] / ep["count"],
             "p50_ms": percentile(ep["latencies"], 50), "p95_ms": percentile(ep["latencies"], 95)}
@@ -258,7 +245,6 @@ def _mover(name, before, after):
               (ratio and ratio <= 0.8 and p95_delta <= -20, "faster"),
               (b["share"] and a["share"] / b["share"] >= 1.5 and share_pp >= 0.5, "traffic up"),
               (b["share"] and a["share"] / b["share"] <= 0.67 and share_pp <= -0.5, "traffic down")]
-    # (traffic flags need both a relative swing and a material share shift)
     flags = [label for hit, label in checks if hit]
     bad = any(f in flags for f in ("5xx up", "slower"))
     good = any(f in flags for f in ("5xx down", "faster"))
@@ -270,12 +256,9 @@ def _mover(name, before, after):
 
 def _rows(window, names, min_count, signature=False):
     """New/gone endpoint or error-signature rows, busiest first."""
-    def row(item):
-        if signature:
-            return {"endpoint": item[0], "status": item[1], "count": window.signatures[item],
-                    "share": window.rate(window.signatures[item])}
-        return {"endpoint": item, **_ep_view(window, item)}
-    rows = [row(item) for item in names]
+    rows = [({"endpoint": item[0], "status": item[1], "count": window.signatures[item],
+              "share": window.rate(window.signatures[item])} if signature
+             else {"endpoint": item, **_ep_view(window, item)}) for item in names]
     return sorted((r for r in rows if r["count"] >= min_count), key=lambda r: -r["count"])
 
 
@@ -283,17 +266,14 @@ def compare(before, after, min_count=3):
     """Full before/after diff as plain data (text and JSON render this)."""
     b_sum, a_sum = before.summary(), after.summary()
     movers = [_mover(name, before, after) for name in set(before.endpoints) & set(after.endpoints)
-              if max(before.endpoints[name]["count"],
-                     after.endpoints[name]["count"]) >= min_count]
-    movers = sorted((m for m in movers if m["impact"] >= 0.5 or m["flags"]),
-                    key=lambda m: -m["impact"])
+              if max(before.endpoints[name]["count"], after.endpoints[name]["count"]) >= min_count]
+    movers = sorted((m for m in movers if m["impact"] >= 0.5 or m["flags"]), key=lambda m: -m["impact"])
     new_eps, gone_eps = (_rows(after, set(after.endpoints) - set(before.endpoints), min_count),
                          _rows(before, set(before.endpoints) - set(after.endpoints), min_count))
-    new_sigs = _rows(after, set(after.signatures) - set(before.signatures), min_count, True)
-    gone_sigs = _rows(before, set(before.signatures) - set(after.signatures), min_count, True)
-    classes = sorted(set(b_sum["status_classes"]) | set(a_sum["status_classes"]))
-    class_delta = {c: round((a_sum["status_classes"].get(c, 0)
-                             - b_sum["status_classes"].get(c, 0)) * 100, 2) for c in classes}
+    new_sigs, gone_sigs = (_rows(after, set(after.signatures) - set(before.signatures), min_count, True),
+                           _rows(before, set(before.signatures) - set(after.signatures), min_count, True))
+    class_delta = {c: round((a_sum["status_classes"].get(c, 0) - b_sum["status_classes"].get(c, 0)) * 100, 2)
+                   for c in sorted(set(b_sum["status_classes"]) | set(a_sum["status_classes"]))}
     bad, good = [], []
     if not before.total or not after.total:
         verdict, bad = "INSUFFICIENT DATA", ["one window has no parseable requests"]
@@ -301,8 +281,8 @@ def compare(before, after, min_count=3):
         err_pp = (a_sum["err5_rate"] - b_sum["err5_rate"]) * 100
         ratio = a_sum["p95_ms"] / b_sum["p95_ms"] if a_sum["p95_ms"] and b_sum["p95_ms"] else 1.0
         delta = (a_sum["p95_ms"] - b_sum["p95_ms"]) if ratio != 1.0 else 0.0
-        new_total = sum(r["count"] for r in new_sigs)
-        gone_total = sum(r["count"] for r in gone_sigs)
+        new_total, gone_total = (sum(r["count"] for r in new_sigs),
+                                 sum(r["count"] for r in gone_sigs))
         checks = [(err_pp >= 0.5, bad, "overall 5xx rate up %.2f pp" % err_pp),
                   (err_pp <= -0.5, good, "overall 5xx rate down %.2f pp" % -err_pp),
                   (ratio >= 1.25 and delta >= 50, bad, "overall p95 up %.0f%%" % ((ratio - 1) * 100)),
@@ -312,8 +292,7 @@ def compare(before, after, min_count=3):
                   (gone_total >= max(5, before.total * 0.005), good,
                    "%d requests' worth of error signatures disappeared" % gone_total)]
         for hit, bucket, message in checks:
-            if hit:
-                bucket.append(message)
+            if hit: bucket.append(message)
         verdict = ("MIXED" if bad and good else "REGRESSION" if bad
                    else "IMPROVEMENT" if good else "NO MATERIAL CHANGE")
     return {"verdict": verdict, "regressions": bad, "improvements": good,
@@ -329,18 +308,16 @@ def _ms(value):
 def render(result, top=10):
     """Human-readable diff report; --json emits the same data raw."""
     b, a = result["before"], result["after"]
-    lines = ["VERDICT: " + result["verdict"]]
-    lines += ["  ! " + m for m in result["regressions"]]
-    lines += ["  + " + m for m in result["improvements"]]
-    rows = [("requests", b["requests"], a["requests"]),
-            ("endpoints", b["endpoints"], a["endpoints"]),
+    lines = (["VERDICT: " + result["verdict"]]
+             + ["  ! " + m for m in result["regressions"]]
+             + ["  + " + m for m in result["improvements"]])
+    rows = [("requests", b["requests"], a["requests"]), ("endpoints", b["endpoints"], a["endpoints"]),
             ("5xx rate", "%.2f%%" % (b["err5_rate"] * 100), "%.2f%%" % (a["err5_rate"] * 100)),
             ("4xx rate", "%.2f%%" % (b["err4_rate"] * 100), "%.2f%%" % (a["err4_rate"] * 100)),
             ("p50 latency", _ms(b["p50_ms"]), _ms(a["p50_ms"])),
             ("p95 latency", _ms(b["p95_ms"]), _ms(a["p95_ms"])),
             ("skipped lines", b["skipped_lines"], a["skipped_lines"])]
-    lines += ["", "%-22s%12s%12s" % ("", "before", "after")]
-    lines += ["%-22s%12s%12s" % row for row in rows]
+    lines += ["", "%-22s%12s%12s" % ("", "before", "after")] + ["%-22s%12s%12s" % r for r in rows]
     mix = "  ".join("%s %+.2fpp" % item for item in result["status_class_delta_pp"].items())
     lines += ["status mix shift: " + (mix or "-"), "",
               "Top movers by impact (! bad, + good, ~ neutral)"]
@@ -355,23 +332,58 @@ def render(result, top=10):
             m["before"]["count"], m["after"]["count"], m["share_delta_pp"],
             m["before"]["err5_rate"] * 100, m["after"]["err5_rate"] * 100,
             _ms(m["before"]["p95_ms"]), _ms(m["after"]["p95_ms"]), ", ".join(m["flags"])))
-    sections = [
-        ("New endpoints", result["new_endpoints"],
-         lambda r: "  + %-44s %d req (%.1f%%)  5xx %.2f%%  p95 %s" % (
-             r["endpoint"][:44], r["count"], r["share"] * 100, r["err5_rate"] * 100,
-             _ms(r["p95_ms"]))),
-        ("Gone endpoints", result["gone_endpoints"],
-         lambda r: "  - %-44s %d req (%.1f%%)  5xx %.2f%%  p95 %s" % (
-             r["endpoint"][:44], r["count"], r["share"] * 100, r["err5_rate"] * 100,
-             _ms(r["p95_ms"]))),
-        ("New error signatures", result["new_error_signatures"],
-         lambda r: "  ! %d %-42s %d req (%.2f%%)" % (
-             r["status"], r["endpoint"][:42], r["count"], r["share"] * 100)),
-        ("Gone error signatures", result["gone_error_signatures"],
-         lambda r: "  + %d %-42s %d req (%.2f%%)" % (
-             r["status"], r["endpoint"][:42], r["count"], r["share"] * 100))]
-    for title, section_rows, fmt in sections:
-        if section_rows:
-            lines += ["", title] + [fmt(row) for row in section_rows[:top]]
+    sections = [("New endpoints", result["new_endpoints"], "+", False),
+                ("Gone endpoints", result["gone_endpoints"], "-", False),
+                ("New error signatures", result["new_error_signatures"], "!", True),
+                ("Gone error signatures", result["gone_error_signatures"], "+", True)]
+    for title, section_rows, sign, signature in sections:
+        if not section_rows: continue
+        lines += ["", title]
+        for r in section_rows[:top]:
+            lines.append("  %s %d %-42s %d req (%.2f%%)" % (sign, r["status"],
+                         r["endpoint"][:42], r["count"], r["share"] * 100) if signature else
+                         "  %s %-44s %d req (%.1f%%)  5xx %.2f%%  p95 %s" % (sign,
+                         r["endpoint"][:44], r["count"], r["share"] * 100,
+                         r["err5_rate"] * 100, _ms(r["p95_ms"])))
     lines += ["warning: " + w for w in b["warnings"] + a["warnings"]]
     return "\n".join(lines)
+
+
+def main(argv=None):
+    """CLI entry point. Exit 0 ok, 1 regression gate tripped, 2 bad input."""
+    parser = argparse.ArgumentParser(prog="logdiff", description="Diff two access-log windows.")
+    parser.add_argument("paths", nargs="*", help="before and after logs (.gz ok, - is stdin)")
+    parser.add_argument("--split-at", help="one log file, split at this ISO/epoch timestamp")
+    parser.add_argument("--json", action="store_true", help="emit the diff as JSON")
+    parser.add_argument("--top", type=int, default=10, help="rows per section (default 10)")
+    parser.add_argument("--min-count", type=int, default=3, help="ignore endpoints below this")
+    parser.add_argument("--ignore", action="append", default=[], help="endpoint regex to drop")
+    parser.add_argument("--demo", action="store_true", help="run on the bundled example logs")
+    parser.add_argument("--fail-on-regression", action="store_true", help="exit 1 on regression")
+    args = parser.parse_args(argv)
+    if args.top < 1 or args.min_count < 1: parser.error("--top/--min-count must be positive")
+    try: ignore = [re.compile(pattern) for pattern in args.ignore]
+    except re.error as exc: parser.error("bad --ignore regex: %s" % exc)
+    split_ts = parse_ts(args.split_at) if args.split_at else None
+    if args.split_at and split_ts is None: parser.error("cannot parse --split-at timestamp")
+    if ((args.demo and args.paths) or (split_ts is not None and len(args.paths) != 1)
+            or (not args.demo and split_ts is None and len(args.paths) != 2)
+            or args.paths.count("-") > 1):
+        parser.error("give BEFORE and AFTER logs, or one log with --split-at, or --demo")
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "examples")
+    paths = [os.path.join(here, name) for name in ("before.log", "after.log")] \
+        if args.demo else args.paths
+    try:
+        if split_ts is not None:
+            before, after = load(paths[0], ignore, split_ts)
+        else:
+            before, after = load(paths[0], ignore), load(paths[1], ignore)
+    except OSError as exc:
+        print("logdiff: %s" % exc, file=sys.stderr)
+        return 2
+    result = compare(before, after, args.min_count)
+    print(json.dumps(result, indent=2) if args.json else render(result, args.top))
+    return 1 if args.fail_on_regression and result["verdict"] in ("REGRESSION", "MIXED") else 0
+
+
+if __name__ == "__main__": sys.exit(main())
