@@ -1,0 +1,1215 @@
+203.0.113.12 - - [18/Dec/2026:01:00:00 +0000] "POST /api/checkout HTTP/1.1" 200 2492 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.245
+203.0.113.41 - - [18/Dec/2026:01:00:00 +0000] "GET /api/legacy/report HTTP/1.1" 200 1527 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.392
+203.0.113.8 - - [18/Dec/2026:01:00:01 +0000] "GET /api/legacy/report HTTP/1.1" 200 1872 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.425
+203.0.113.145 - - [18/Dec/2026:01:00:04 +0000] "GET /api/products/2008 HTTP/1.1" 200 3295 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.93 - - [18/Dec/2026:01:00:05 +0000] "POST /api/checkout HTTP/1.1" 200 2211 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.275
+203.0.113.132 - - [18/Dec/2026:01:00:08 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3031 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.141
+203.0.113.87 - - [18/Dec/2026:01:00:12 +0000] "GET / HTTP/1.1" 200 3972 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.179 - - [18/Dec/2026:01:00:12 +0000] "GET / HTTP/1.1" 200 3842 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.146 - - [18/Dec/2026:01:00:17 +0000] "GET / HTTP/1.1" 200 4192 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.062
+203.0.113.12 - - [18/Dec/2026:01:00:18 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1931 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.135
+203.0.113.182 - - [18/Dec/2026:01:00:19 +0000] "GET / HTTP/1.1" 200 3814 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.033
+203.0.113.10 - - [18/Dec/2026:01:00:19 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1445 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.185
+203.0.113.144 - - [18/Dec/2026:01:00:20 +0000] "GET / HTTP/1.1" 200 4149 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.071
+203.0.113.173 - - [18/Dec/2026:01:00:23 +0000] "GET /api/products/2204 HTTP/1.1" 200 1263 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.150
+203.0.113.3 - - [18/Dec/2026:01:00:24 +0000] "GET / HTTP/1.1" 200 3272 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.055
+203.0.113.140 - - [18/Dec/2026:01:00:26 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2158 "-" "curl/8.5.0" 0.090
+203.0.113.63 - - [18/Dec/2026:01:00:32 +0000] "POST /api/checkout HTTP/1.1" 200 1570 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.204
+203.0.113.154 - - [18/Dec/2026:01:00:33 +0000] "GET / HTTP/1.1" 200 3711 "-" "curl/8.5.0" 0.093
+203.0.113.23 - - [18/Dec/2026:01:00:35 +0000] "GET /api/users/1154 HTTP/1.1" 200 2735 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.084
+203.0.113.48 - - [18/Dec/2026:01:00:42 +0000] "POST /api/checkout HTTP/1.1" 200 2536 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.334
+203.0.113.84 - - [18/Dec/2026:01:00:44 +0000] "GET /api/products/1581 HTTP/1.1" 200 3595 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.118
+203.0.113.35 - - [18/Dec/2026:01:00:47 +0000] "GET /api/products/1238 HTTP/1.1" 200 3027 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.091
+203.0.113.148 - - [18/Dec/2026:01:00:49 +0000] "GET /api/users/2029 HTTP/1.1" 200 3311 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.22 - - [18/Dec/2026:01:00:49 +0000] "GET /api/users/2547 HTTP/1.1" 200 520 "-" "curl/8.5.0" 0.082
+203.0.113.186 - - [18/Dec/2026:01:00:54 +0000] "GET / HTTP/1.1" 200 2702 "-" "curl/8.5.0" 0.050
+203.0.113.22 - - [18/Dec/2026:01:00:57 +0000] "GET / HTTP/1.1" 200 2898 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.064
+203.0.113.112 - - [18/Dec/2026:01:00:58 +0000] "GET /api/products/1777 HTTP/1.1" 200 2342 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.118
+203.0.113.127 - - [18/Dec/2026:01:01:01 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 4045 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.109
+203.0.113.141 - - [18/Dec/2026:01:01:04 +0000] "GET /api/products/1980 HTTP/1.1" 200 2337 "-" "curl/8.5.0" 0.122
+203.0.113.48 - - [18/Dec/2026:01:01:06 +0000] "GET / HTTP/1.1" 200 2498 "-" "curl/8.5.0" 0.054
+203.0.113.58 - - [18/Dec/2026:01:01:12 +0000] "GET / HTTP/1.1" 200 311 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.048
+203.0.113.66 - - [18/Dec/2026:01:01:15 +0000] "GET / HTTP/1.1" 200 3486 "-" "curl/8.5.0" 0.067
+203.0.113.97 - - [18/Dec/2026:01:01:15 +0000] "POST /api/checkout HTTP/1.1" 200 2781 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.289
+203.0.113.77 - - [18/Dec/2026:01:01:15 +0000] "GET /api/products/1532 HTTP/1.1" 200 1636 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.90 - - [18/Dec/2026:01:01:15 +0000] "GET /health HTTP/1.1" 200 3869 "-" "curl/8.5.0" 0.007
+203.0.113.11 - - [18/Dec/2026:01:01:23 +0000] "GET /api/products/1070 HTTP/1.1" 200 3092 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.109
+203.0.113.11 - - [18/Dec/2026:01:01:27 +0000] "GET /health HTTP/1.1" 200 3802 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.47 - - [18/Dec/2026:01:01:39 +0000] "GET /api/users/2722 HTTP/1.1" 200 665 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.076
+203.0.113.12 - - [18/Dec/2026:01:01:39 +0000] "GET /api/products/1077 HTTP/1.1" 200 2057 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.048
+203.0.113.90 - - [18/Dec/2026:01:01:42 +0000] "POST /api/checkout HTTP/1.1" 200 2440 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.273
+203.0.113.57 - - [18/Dec/2026:01:01:47 +0000] "GET /api/legacy/report HTTP/1.1" 200 4056 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.330
+203.0.113.56 - - [18/Dec/2026:01:01:48 +0000] "GET /api/products/1385 HTTP/1.1" 200 2344 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.074
+203.0.113.14 - - [18/Dec/2026:01:01:50 +0000] "POST /api/checkout HTTP/1.1" 200 3417 "-" "curl/8.5.0" 0.239
+203.0.113.3 - - [18/Dec/2026:01:01:51 +0000] "GET /wp-login.php HTTP/1.1" 404 2115 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.008
+203.0.113.88 - - [18/Dec/2026:01:02:01 +0000] "GET / HTTP/1.1" 200 1547 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.131 - - [18/Dec/2026:01:02:02 +0000] "GET /api/products/1910 HTTP/1.1" 200 4020 "-" "curl/8.5.0" 0.142
+203.0.113.73 - - [18/Dec/2026:01:02:03 +0000] "GET / HTTP/1.1" 200 3523 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.051
+203.0.113.91 - - [18/Dec/2026:01:02:08 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2210 "-" "curl/8.5.0" 0.110
+203.0.113.108 - - [18/Dec/2026:01:02:13 +0000] "GET /api/users/1749 HTTP/1.1" 200 4140 "-" "curl/8.5.0" 0.088
+203.0.113.185 - - [18/Dec/2026:01:02:14 +0000] "GET /api/products/2288 HTTP/1.1" 200 953 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.148
+203.0.113.68 - - [18/Dec/2026:01:02:15 +0000] "GET /api/users/1469 HTTP/1.1" 200 1346 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.117
+203.0.113.27 - - [18/Dec/2026:01:02:16 +0000] "GET /api/products/1182 HTTP/1.1" 200 981 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.112
+203.0.113.65 - - [18/Dec/2026:01:02:18 +0000] "GET / HTTP/1.1" 200 3413 "-" "curl/8.5.0" 0.056
+203.0.113.115 - - [18/Dec/2026:01:02:24 +0000] "GET / HTTP/1.1" 200 1132 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.84 - - [18/Dec/2026:01:02:30 +0000] "GET / HTTP/1.1" 200 3889 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.077
+203.0.113.64 - - [18/Dec/2026:01:02:39 +0000] "GET / HTTP/1.1" 200 4152 "-" "curl/8.5.0" 0.065
+203.0.113.24 - - [18/Dec/2026:01:02:40 +0000] "GET /api/products/1161 HTTP/1.1" 200 1858 "-" "curl/8.5.0" 0.085
+203.0.113.145 - - [18/Dec/2026:01:02:48 +0000] "GET /api/users/2008 HTTP/1.1" 200 2740 "-" "curl/8.5.0" 0.075
+203.0.113.23 - - [18/Dec/2026:01:02:54 +0000] "GET / HTTP/1.1" 200 1336 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.110 - - [18/Dec/2026:01:02:57 +0000] "GET /api/products/1763 HTTP/1.1" 200 2536 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.124
+203.0.113.193 - - [18/Dec/2026:01:03:06 +0000] "GET /api/users/2344 HTTP/1.1" 200 3460 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.108
+203.0.113.119 - - [18/Dec/2026:01:03:06 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3048 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.173
+203.0.113.47 - - [18/Dec/2026:01:03:07 +0000] "GET /api/legacy/report HTTP/1.1" 200 279 "-" "curl/8.5.0" 0.191
+203.0.113.58 - - [18/Dec/2026:01:03:10 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2195 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.164
+203.0.113.109 - - [18/Dec/2026:01:03:11 +0000] "GET /api/users/1756 HTTP/1.1" 200 3859 "-" "curl/8.5.0" 0.050
+203.0.113.115 - - [18/Dec/2026:01:03:11 +0000] "GET /api/products/1798 HTTP/1.1" 200 314 "-" "curl/8.5.0" 0.092
+203.0.113.34 - - [18/Dec/2026:01:03:13 +0000] "GET / HTTP/1.1" 200 2057 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.67 - - [18/Dec/2026:01:03:18 +0000] "GET /api/users/1462 HTTP/1.1" 200 2397 "-" "curl/8.5.0" 0.069
+203.0.113.12 - - [18/Dec/2026:01:03:19 +0000] "GET / HTTP/1.1" 200 4155 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.84 - - [18/Dec/2026:01:03:20 +0000] "GET /health HTTP/1.1" 200 1657 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.106 - - [18/Dec/2026:01:03:22 +0000] "GET / HTTP/1.1" 200 2423 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.35 - - [18/Dec/2026:01:03:23 +0000] "GET /health HTTP/1.1" 200 1587 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.43 - - [18/Dec/2026:01:03:28 +0000] "GET /health HTTP/1.1" 200 2592 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.120 - - [18/Dec/2026:01:03:39 +0000] "GET / HTTP/1.1" 200 254 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.066
+203.0.113.126 - - [18/Dec/2026:01:03:39 +0000] "GET / HTTP/1.1" 200 3199 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.052
+203.0.113.12 - - [18/Dec/2026:01:03:40 +0000] "GET /api/legacy/report HTTP/1.1" 200 482 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.309
+203.0.113.78 - - [18/Dec/2026:01:03:44 +0000] "GET / HTTP/1.1" 200 2289 "-" "curl/8.5.0" 0.056
+203.0.113.65 - - [18/Dec/2026:01:03:50 +0000] "POST /api/checkout HTTP/1.1" 200 1853 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.251
+203.0.113.12 - - [18/Dec/2026:01:03:51 +0000] "GET /health HTTP/1.1" 200 1057 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.79 - - [18/Dec/2026:01:03:52 +0000] "GET / HTTP/1.1" 200 1316 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.42 - - [18/Dec/2026:01:03:57 +0000] "GET /api/products/1287 HTTP/1.1" 200 3321 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.053
+203.0.113.87 - - [18/Dec/2026:01:03:59 +0000] "GET /health HTTP/1.1" 200 1456 "-" "curl/8.5.0" 0.004
+203.0.113.57 - - [18/Dec/2026:01:04:02 +0000] "GET /api/users/1392 HTTP/1.1" 200 842 "-" "curl/8.5.0" 0.077
+203.0.113.36 - - [18/Dec/2026:01:04:04 +0000] "GET /api/users/2645 HTTP/1.1" 200 955 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.086
+203.0.113.8 - - [18/Dec/2026:01:04:05 +0000] "GET /api/users/2449 HTTP/1.1" 200 3586 "-" "curl/8.5.0" 0.081
+203.0.113.9 - - [18/Dec/2026:01:04:08 +0000] "GET /api/products/1056 HTTP/1.1" 200 2211 "-" "curl/8.5.0" 0.093
+203.0.113.40 - - [18/Dec/2026:01:04:12 +0000] "GET / HTTP/1.1" 200 2512 "-" "curl/8.5.0" 0.074
+203.0.113.31 - - [18/Dec/2026:01:04:17 +0000] "GET / HTTP/1.1" 200 2182 "-" "curl/8.5.0" 0.044
+203.0.113.26 - - [18/Dec/2026:01:04:19 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1206 "-" "curl/8.5.0" 0.204
+203.0.113.134 - - [18/Dec/2026:01:04:30 +0000] "GET / HTTP/1.1" 200 410 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.077
+203.0.113.71 - - [18/Dec/2026:01:04:33 +0000] "GET / HTTP/1.1" 200 2392 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.050
+203.0.113.117 - - [18/Dec/2026:01:04:33 +0000] "GET /api/products/1812 HTTP/1.1" 200 1628 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.115
+203.0.113.81 - - [18/Dec/2026:01:04:36 +0000] "GET / HTTP/1.1" 200 1564 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.086
+203.0.113.6 - - [18/Dec/2026:01:04:37 +0000] "GET /health HTTP/1.1" 200 2969 "-" "curl/8.5.0" 0.004
+203.0.113.94 - - [18/Dec/2026:01:04:38 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2221 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.133
+203.0.113.53 - - [18/Dec/2026:01:04:38 +0000] "GET /api/products/1364 HTTP/1.1" 200 426 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.096
+203.0.113.147 - - [18/Dec/2026:01:04:40 +0000] "GET / HTTP/1.1" 200 3563 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.048
+203.0.113.47 - - [18/Dec/2026:01:04:40 +0000] "GET / HTTP/1.1" 200 1253 "-" "curl/8.5.0" 0.055
+203.0.113.26 - - [18/Dec/2026:01:04:40 +0000] "GET /api/users/1175 HTTP/1.1" 200 1056 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.079
+203.0.113.175 - - [18/Dec/2026:01:04:48 +0000] "GET /api/users/2218 HTTP/1.1" 200 1526 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.087
+203.0.113.172 - - [18/Dec/2026:01:04:49 +0000] "GET /api/users/2197 HTTP/1.1" 200 1979 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.046
+203.0.113.95 - - [18/Dec/2026:01:04:50 +0000] "GET /health HTTP/1.1" 200 3222 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.30 - - [18/Dec/2026:01:04:52 +0000] "GET / HTTP/1.1" 200 943 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.049
+203.0.113.154 - - [18/Dec/2026:01:04:54 +0000] "GET /api/users/2071 HTTP/1.1" 200 2204 "-" "curl/8.5.0" 0.063
+203.0.113.2 - - [18/Dec/2026:01:04:57 +0000] "GET / HTTP/1.1" 200 2427 "-" "curl/8.5.0" 0.053
+203.0.113.56 - - [18/Dec/2026:01:04:57 +0000] "GET /api/users/1385 HTTP/1.1" 200 1537 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.35 - - [18/Dec/2026:01:04:57 +0000] "GET /api/legacy/report HTTP/1.1" 200 4187 "-" "curl/8.5.0" 0.348
+203.0.113.27 - - [18/Dec/2026:01:05:01 +0000] "GET /health HTTP/1.1" 200 2548 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.2 - - [18/Dec/2026:01:05:07 +0000] "GET /api/users/2407 HTTP/1.1" 200 753 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.37 - - [18/Dec/2026:01:05:08 +0000] "GET / HTTP/1.1" 200 603 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.071
+203.0.113.39 - - [18/Dec/2026:01:05:08 +0000] "POST /api/checkout HTTP/1.1" 200 3582 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.264
+203.0.113.91 - - [18/Dec/2026:01:05:14 +0000] "GET /api/users/1630 HTTP/1.1" 200 3395 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.050
+203.0.113.37 - - [18/Dec/2026:01:05:17 +0000] "GET /api/products/1252 HTTP/1.1" 200 963 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.080
+203.0.113.16 - - [18/Dec/2026:01:05:23 +0000] "GET /api/legacy/report HTTP/1.1" 200 2403 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.226
+203.0.113.60 - - [18/Dec/2026:01:05:29 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1345 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.161
+203.0.113.30 - - [18/Dec/2026:01:05:40 +0000] "GET /api/users/2603 HTTP/1.1" 200 2480 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.4 - - [18/Dec/2026:01:05:40 +0000] "GET /api/products/1021 HTTP/1.1" 200 454 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.161
+203.0.113.139 - - [18/Dec/2026:01:05:42 +0000] "GET / HTTP/1.1" 200 2785 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.055
+203.0.113.35 - - [18/Dec/2026:01:05:47 +0000] "GET / HTTP/1.1" 200 2605 "-" "curl/8.5.0" 0.056
+203.0.113.19 - - [18/Dec/2026:01:05:47 +0000] "GET /api/products/1126 HTTP/1.1" 200 2365 "-" "curl/8.5.0" 0.105
+203.0.113.69 - - [18/Dec/2026:01:05:51 +0000] "GET /health HTTP/1.1" 200 2887 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.008
+203.0.113.147 - - [18/Dec/2026:01:05:54 +0000] "GET /api/users/2022 HTTP/1.1" 200 2771 "-" "curl/8.5.0" 0.086
+203.0.113.140 - - [18/Dec/2026:01:05:56 +0000] "GET /api/products/1973 HTTP/1.1" 200 1844 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.106
+203.0.113.75 - - [18/Dec/2026:01:06:07 +0000] "GET / HTTP/1.1" 200 3285 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.060
+203.0.113.24 - - [18/Dec/2026:01:06:09 +0000] "GET / HTTP/1.1" 200 356 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.34 - - [18/Dec/2026:01:06:15 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 248 "-" "curl/8.5.0" 0.114
+203.0.113.76 - - [18/Dec/2026:01:06:17 +0000] "GET /api/users/1525 HTTP/1.1" 200 2279 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.081
+203.0.113.16 - - [18/Dec/2026:01:06:21 +0000] "GET /api/users/2505 HTTP/1.1" 200 231 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.046
+203.0.113.96 - - [18/Dec/2026:01:06:33 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1793 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.163
+203.0.113.36 - - [18/Dec/2026:01:06:39 +0000] "GET /health HTTP/1.1" 200 353 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.65 - - [18/Dec/2026:01:06:40 +0000] "GET /api/products/1448 HTTP/1.1" 200 2234 "-" "curl/8.5.0" 0.168
+203.0.113.4 - - [18/Dec/2026:01:06:40 +0000] "GET /health HTTP/1.1" 200 2747 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.37 - - [18/Dec/2026:01:06:41 +0000] "GET /api/users/1252 HTTP/1.1" 200 3119 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.079
+203.0.113.73 - - [18/Dec/2026:01:06:41 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 391 "-" "curl/8.5.0" 0.133
+203.0.113.108 - - [18/Dec/2026:01:06:47 +0000] "GET / HTTP/1.1" 200 3655 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.035
+203.0.113.50 - - [18/Dec/2026:01:06:51 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2835 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.177
+203.0.113.136 - - [18/Dec/2026:01:06:53 +0000] "GET /api/users/1945 HTTP/1.1" 200 2861 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.085
+203.0.113.63 - - [18/Dec/2026:01:06:54 +0000] "GET /health HTTP/1.1" 200 872 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.79 - - [18/Dec/2026:01:06:55 +0000] "POST /api/checkout HTTP/1.1" 200 3170 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.139
+203.0.113.50 - - [18/Dec/2026:01:07:04 +0000] "GET / HTTP/1.1" 200 4009 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.060
+203.0.113.63 - - [18/Dec/2026:01:07:07 +0000] "GET /api/products/1434 HTTP/1.1" 200 3953 "-" "curl/8.5.0" 0.071
+203.0.113.170 - - [18/Dec/2026:01:07:09 +0000] "GET / HTTP/1.1" 200 1814 "-" "curl/8.5.0" 0.036
+203.0.113.32 - - [18/Dec/2026:01:07:09 +0000] "GET /api/users/1217 HTTP/1.1" 200 267 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.071
+203.0.113.112 - - [18/Dec/2026:01:07:15 +0000] "GET /api/users/1777 HTTP/1.1" 200 2653 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.089
+203.0.113.33 - - [18/Dec/2026:01:07:16 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1409 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.176
+203.0.113.11 - - [18/Dec/2026:01:07:17 +0000] "GET /api/users/2470 HTTP/1.1" 200 3256 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.83 - - [18/Dec/2026:01:07:18 +0000] "GET / HTTP/1.1" 200 1474 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.059
+203.0.113.98 - - [18/Dec/2026:01:07:19 +0000] "GET / HTTP/1.1" 200 1933 "-" "curl/8.5.0" 0.079
+203.0.113.97 - - [18/Dec/2026:01:07:22 +0000] "GET /api/products/1672 HTTP/1.1" 200 2201 "-" "curl/8.5.0" 0.082
+203.0.113.67 - - [18/Dec/2026:01:07:22 +0000] "GET /health HTTP/1.1" 200 3648 "-" "curl/8.5.0" 0.003
+203.0.113.75 - - [18/Dec/2026:01:07:23 +0000] "POST /api/checkout HTTP/1.1" 200 1594 "-" "curl/8.5.0" 0.261
+203.0.113.83 - - [18/Dec/2026:01:07:28 +0000] "GET /api/users/1574 HTTP/1.1" 200 407 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.071
+203.0.113.169 - - [18/Dec/2026:01:07:30 +0000] "GET /api/products/2176 HTTP/1.1" 200 1074 "-" "curl/8.5.0" 0.127
+203.0.113.5 - - [18/Dec/2026:01:07:31 +0000] "GET / HTTP/1.1" 200 1522 "-" "curl/8.5.0" 0.041
+203.0.113.7 - - [18/Dec/2026:01:07:31 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2584 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.161
+203.0.113.53 - - [18/Dec/2026:01:07:36 +0000] "GET / HTTP/1.1" 200 2658 "-" "curl/8.5.0" 0.055
+203.0.113.46 - - [18/Dec/2026:01:07:38 +0000] "POST /api/checkout HTTP/1.1" 200 2982 "-" "curl/8.5.0" 0.196
+203.0.113.171 - - [18/Dec/2026:01:07:43 +0000] "GET /api/users/2190 HTTP/1.1" 200 732 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.29 - - [18/Dec/2026:01:07:48 +0000] "GET /api/users/2596 HTTP/1.1" 200 285 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.114
+203.0.113.82 - - [18/Dec/2026:01:07:54 +0000] "GET /api/users/1567 HTTP/1.1" 200 1612 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.127
+203.0.113.15 - - [18/Dec/2026:01:07:55 +0000] "GET /health HTTP/1.1" 200 1855 "-" "curl/8.5.0" 0.006
+203.0.113.21 - - [18/Dec/2026:01:07:56 +0000] "GET / HTTP/1.1" 200 817 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.066
+203.0.113.6 - - [18/Dec/2026:01:07:57 +0000] "GET /api/products/1035 HTTP/1.1" 200 909 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.42 - - [18/Dec/2026:01:08:01 +0000] "POST /api/checkout HTTP/1.1" 200 2340 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.159
+203.0.113.83 - - [18/Dec/2026:01:08:02 +0000] "GET /health HTTP/1.1" 200 1202 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.72 - - [18/Dec/2026:01:08:04 +0000] "GET /api/products/1497 HTTP/1.1" 200 424 "-" "curl/8.5.0" 0.073
+203.0.113.51 - - [18/Dec/2026:01:08:05 +0000] "GET /api/products/1350 HTTP/1.1" 200 283 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.116
+203.0.113.32 - - [18/Dec/2026:01:08:10 +0000] "GET /api/users/2617 HTTP/1.1" 200 859 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.055
+203.0.113.23 - - [18/Dec/2026:01:08:10 +0000] "GET /api/legacy/report HTTP/1.1" 200 3157 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.233
+203.0.113.38 - - [18/Dec/2026:01:08:11 +0000] "GET / HTTP/1.1" 200 2202 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.086
+203.0.113.28 - - [18/Dec/2026:01:08:12 +0000] "GET /api/users/1189 HTTP/1.1" 200 1644 "-" "curl/8.5.0" 0.077
+203.0.113.1 - - [18/Dec/2026:01:08:13 +0000] "GET /api/users/2400 HTTP/1.1" 200 3320 "-" "curl/8.5.0" 0.083
+203.0.113.87 - - [18/Dec/2026:01:08:17 +0000] "GET / HTTP/1.1" 200 4018 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.068
+203.0.113.17 - - [18/Dec/2026:01:08:21 +0000] "GET /api/products/1112 HTTP/1.1" 200 570 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.124
+203.0.113.5 - - [18/Dec/2026:01:08:23 +0000] "GET /api/users/1028 HTTP/1.1" 200 2171 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.075
+203.0.113.117 - - [18/Dec/2026:01:08:23 +0000] "GET /api/users/1812 HTTP/1.1" 200 1565 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.049
+203.0.113.40 - - [18/Dec/2026:01:08:25 +0000] "GET /api/products/1273 HTTP/1.1" 200 2581 "-" "curl/8.5.0" 0.160
+203.0.113.165 - - [18/Dec/2026:01:08:27 +0000] "GET / HTTP/1.1" 200 2335 "-" "curl/8.5.0" 0.071
+203.0.113.118 - - [18/Dec/2026:01:08:27 +0000] "POST /api/checkout HTTP/1.1" 200 2385 "-" "curl/8.5.0" 0.138
+203.0.113.17 - - [18/Dec/2026:01:08:29 +0000] "GET /api/users/1112 HTTP/1.1" 200 2648 "-" "curl/8.5.0" 0.101
+203.0.113.62 - - [18/Dec/2026:01:08:36 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1353 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.070
+203.0.113.61 - - [18/Dec/2026:01:08:37 +0000] "GET / HTTP/1.1" 200 2667 "-" "curl/8.5.0" 0.053
+203.0.113.86 - - [18/Dec/2026:01:08:42 +0000] "GET /api/products/1595 HTTP/1.1" 200 1812 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.115
+203.0.113.71 - - [18/Dec/2026:01:08:46 +0000] "GET / HTTP/1.1" 200 2209 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.043
+203.0.113.29 - - [18/Dec/2026:01:08:48 +0000] "POST /api/checkout HTTP/1.1" 200 662 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.182
+203.0.113.29 - - [18/Dec/2026:01:08:52 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 945 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.185
+203.0.113.38 - - [18/Dec/2026:01:08:55 +0000] "POST /api/checkout HTTP/1.1" 200 2144 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.314
+203.0.113.85 - - [18/Dec/2026:01:09:09 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 483 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.162
+203.0.113.55 - - [18/Dec/2026:01:09:09 +0000] "GET /api/products/1378 HTTP/1.1" 200 1293 "-" "curl/8.5.0" 0.127
+203.0.113.85 - - [18/Dec/2026:01:09:11 +0000] "POST /api/checkout HTTP/1.1" 200 3252 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.180
+203.0.113.22 - - [18/Dec/2026:01:09:12 +0000] "GET /api/products/1147 HTTP/1.1" 200 195 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.110
+203.0.113.17 - - [18/Dec/2026:01:09:19 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2350 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.158
+203.0.113.187 - - [18/Dec/2026:01:09:20 +0000] "GET / HTTP/1.1" 200 3401 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.59 - - [18/Dec/2026:01:09:20 +0000] "GET /api/products/1406 HTTP/1.1" 200 2657 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.156
+203.0.113.2 - - [18/Dec/2026:01:09:20 +0000] "GET /wp-login.php HTTP/1.1" 404 2704 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.007
+203.0.113.28 - - [18/Dec/2026:01:09:24 +0000] "GET / HTTP/1.1" 200 2205 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.101 - - [18/Dec/2026:01:09:28 +0000] "GET /api/products/1700 HTTP/1.1" 200 1239 "-" "curl/8.5.0" 0.070
+203.0.113.110 - - [18/Dec/2026:01:09:34 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2712 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.081
+203.0.113.21 - - [18/Dec/2026:01:09:34 +0000] "GET /api/products/1140 HTTP/1.1" 200 291 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.121
+203.0.113.169 - - [18/Dec/2026:01:09:37 +0000] "GET / HTTP/1.1" 200 424 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.2 - - [18/Dec/2026:01:09:37 +0000] "GET /api/legacy/report HTTP/1.1" 500 962 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.223
+203.0.113.29 - - [18/Dec/2026:01:09:43 +0000] "GET / HTTP/1.1" 200 2778 "-" "curl/8.5.0" 0.062
+203.0.113.105 - - [18/Dec/2026:01:09:45 +0000] "GET /api/users/1728 HTTP/1.1" 200 2792 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.087
+203.0.113.97 - - [18/Dec/2026:01:09:46 +0000] "GET /health HTTP/1.1" 200 3262 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.38 - - [18/Dec/2026:01:09:54 +0000] "GET /health HTTP/1.1" 200 3715 "-" "curl/8.5.0" 0.004
+203.0.113.192 - - [18/Dec/2026:01:10:04 +0000] "GET / HTTP/1.1" 200 1488 "-" "curl/8.5.0" 0.065
+203.0.113.178 - - [18/Dec/2026:01:10:06 +0000] "GET / HTTP/1.1" 200 3153 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.039
+203.0.113.11 - - [18/Dec/2026:01:10:06 +0000] "GET /wp-login.php HTTP/1.1" 404 1173 "-" "curl/8.5.0" 0.006
+203.0.113.56 - - [18/Dec/2026:01:10:11 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 548 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.113
+203.0.113.75 - - [18/Dec/2026:01:10:11 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1210 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.138
+203.0.113.186 - - [18/Dec/2026:01:10:15 +0000] "GET /api/users/2295 HTTP/1.1" 200 1481 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.046
+203.0.113.57 - - [18/Dec/2026:01:10:23 +0000] "POST /api/checkout HTTP/1.1" 200 488 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.257
+203.0.113.7 - - [18/Dec/2026:01:10:25 +0000] "GET /health HTTP/1.1" 200 3205 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.149 - - [18/Dec/2026:01:10:26 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1286 "-" "curl/8.5.0" 0.172
+203.0.113.67 - - [18/Dec/2026:01:10:27 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3991 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.095
+203.0.113.4 - - [18/Dec/2026:01:10:40 +0000] "GET / HTTP/1.1" 200 2051 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.031
+203.0.113.77 - - [18/Dec/2026:01:10:41 +0000] "GET / HTTP/1.1" 200 1587 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.31 - - [18/Dec/2026:01:10:46 +0000] "POST /api/checkout HTTP/1.1" 200 1864 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.244
+203.0.113.39 - - [18/Dec/2026:01:10:55 +0000] "GET / HTTP/1.1" 200 1825 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.050
+203.0.113.40 - - [18/Dec/2026:01:11:01 +0000] "GET / HTTP/1.1" 200 961 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.055
+203.0.113.121 - - [18/Dec/2026:01:11:04 +0000] "GET /api/users/1840 HTTP/1.1" 200 3912 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.089
+203.0.113.66 - - [18/Dec/2026:01:11:04 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1399 "-" "curl/8.5.0" 0.135
+203.0.113.48 - - [18/Dec/2026:01:11:07 +0000] "GET /api/products/1329 HTTP/1.1" 200 1621 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.140
+203.0.113.22 - - [18/Dec/2026:01:11:08 +0000] "GET / HTTP/1.1" 200 1095 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.021
+203.0.113.26 - - [18/Dec/2026:01:11:10 +0000] "POST /api/checkout HTTP/1.1" 200 379 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.197
+203.0.113.30 - - [18/Dec/2026:01:11:13 +0000] "GET /api/products/1203 HTTP/1.1" 200 1008 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.109
+203.0.113.103 - - [18/Dec/2026:01:11:18 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3002 "-" "curl/8.5.0" 0.109
+203.0.113.83 - - [18/Dec/2026:01:11:20 +0000] "POST /api/checkout HTTP/1.1" 200 2809 "-" "curl/8.5.0" 0.211
+203.0.113.15 - - [18/Dec/2026:01:11:21 +0000] "GET /api/legacy/report HTTP/1.1" 200 3631 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.433
+203.0.113.149 - - [18/Dec/2026:01:11:24 +0000] "GET /api/products/2036 HTTP/1.1" 200 3853 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.094
+203.0.113.185 - - [18/Dec/2026:01:11:27 +0000] "GET /api/users/2288 HTTP/1.1" 200 1698 "-" "curl/8.5.0" 0.067
+203.0.113.103 - - [18/Dec/2026:01:11:28 +0000] "POST /api/checkout HTTP/1.1" 200 3548 "-" "curl/8.5.0" 0.166
+203.0.113.89 - - [18/Dec/2026:01:11:31 +0000] "GET / HTTP/1.1" 200 3950 "-" "curl/8.5.0" 0.058
+203.0.113.87 - - [18/Dec/2026:01:11:31 +0000] "GET /api/products/1602 HTTP/1.1" 200 2777 "-" "curl/8.5.0" 0.128
+203.0.113.65 - - [18/Dec/2026:01:11:32 +0000] "GET / HTTP/1.1" 200 299 "-" "curl/8.5.0" 0.059
+203.0.113.8 - - [18/Dec/2026:01:11:45 +0000] "POST /api/checkout HTTP/1.1" 200 2221 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.386
+203.0.113.10 - - [18/Dec/2026:01:11:46 +0000] "GET /api/legacy/report HTTP/1.1" 200 2050 "-" "curl/8.5.0" 0.251
+203.0.113.39 - - [18/Dec/2026:01:11:51 +0000] "GET /api/users/2666 HTTP/1.1" 200 3848 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.067
+203.0.113.50 - - [18/Dec/2026:01:11:52 +0000] "GET /api/legacy/report HTTP/1.1" 200 3838 "-" "curl/8.5.0" 0.432
+203.0.113.79 - - [18/Dec/2026:01:12:02 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 4103 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.162
+203.0.113.84 - - [18/Dec/2026:01:12:10 +0000] "POST /api/checkout HTTP/1.1" 200 1596 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.290
+203.0.113.96 - - [18/Dec/2026:01:12:10 +0000] "GET /api/products/1665 HTTP/1.1" 200 2227 "-" "curl/8.5.0" 0.095
+203.0.113.43 - - [18/Dec/2026:01:12:11 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3808 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.5 - - [18/Dec/2026:01:12:12 +0000] "GET /api/users/2428 HTTP/1.1" 200 2405 "-" "curl/8.5.0" 0.053
+203.0.113.176 - - [18/Dec/2026:01:12:20 +0000] "GET / HTTP/1.1" 200 2640 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.63 - - [18/Dec/2026:01:12:28 +0000] "GET /api/users/1434 HTTP/1.1" 200 1914 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.085
+203.0.113.55 - - [18/Dec/2026:01:12:37 +0000] "GET /health HTTP/1.1" 200 2556 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.5 - - [18/Dec/2026:01:12:40 +0000] "GET /wp-login.php HTTP/1.1" 404 2492 "-" "curl/8.5.0" 0.007
+203.0.113.6 - - [18/Dec/2026:01:12:41 +0000] "GET / HTTP/1.1" 200 3440 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.052
+203.0.113.15 - - [18/Dec/2026:01:12:47 +0000] "GET /api/users/2498 HTTP/1.1" 200 2516 "-" "curl/8.5.0" 0.086
+203.0.113.69 - - [18/Dec/2026:01:12:48 +0000] "GET / HTTP/1.1" 200 2488 "-" "curl/8.5.0" 0.036
+203.0.113.118 - - [18/Dec/2026:01:12:52 +0000] "GET / HTTP/1.1" 200 1311 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.19 - - [18/Dec/2026:01:12:52 +0000] "GET /api/users/2526 HTTP/1.1" 200 2709 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.098
+203.0.113.179 - - [18/Dec/2026:01:12:55 +0000] "GET /api/products/2246 HTTP/1.1" 200 295 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.72 - - [18/Dec/2026:01:12:56 +0000] "GET /api/users/1497 HTTP/1.1" 200 840 "-" "curl/8.5.0" 0.100
+203.0.113.148 - - [18/Dec/2026:01:13:01 +0000] "GET /api/products/2029 HTTP/1.1" 200 883 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.45 - - [18/Dec/2026:01:13:04 +0000] "GET /api/users/2708 HTTP/1.1" 200 4015 "-" "curl/8.5.0" 0.052
+203.0.113.71 - - [18/Dec/2026:01:13:07 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2114 "-" "curl/8.5.0" 0.208
+203.0.113.19 - - [18/Dec/2026:01:13:07 +0000] "GET /api/legacy/report HTTP/1.1" 200 3271 "-" "curl/8.5.0" 0.294
+203.0.113.136 - - [18/Dec/2026:01:13:18 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 3556 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.129
+203.0.113.110 - - [18/Dec/2026:01:13:24 +0000] "POST /api/checkout HTTP/1.1" 200 1927 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.214
+203.0.113.18 - - [18/Dec/2026:01:13:27 +0000] "GET /health HTTP/1.1" 200 881 "-" "curl/8.5.0" 0.004
+203.0.113.126 - - [18/Dec/2026:01:13:28 +0000] "GET /api/products/1875 HTTP/1.1" 200 1000 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.124
+203.0.113.75 - - [18/Dec/2026:01:13:29 +0000] "GET /health HTTP/1.1" 200 2027 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.56 - - [18/Dec/2026:01:13:29 +0000] "GET /api/legacy/report HTTP/1.1" 200 2305 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.287
+203.0.113.16 - - [18/Dec/2026:01:13:37 +0000] "GET / HTTP/1.1" 200 4124 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.060
+203.0.113.105 - - [18/Dec/2026:01:13:38 +0000] "GET /api/products/1728 HTTP/1.1" 200 1283 "-" "curl/8.5.0" 0.085
+203.0.113.129 - - [18/Dec/2026:01:13:39 +0000] "GET / HTTP/1.1" 200 981 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.032
+203.0.113.41 - - [18/Dec/2026:01:13:40 +0000] "GET / HTTP/1.1" 200 2236 "-" "curl/8.5.0" 0.046
+203.0.113.186 - - [18/Dec/2026:01:13:44 +0000] "GET /api/products/2295 HTTP/1.1" 200 4145 "-" "curl/8.5.0" 0.097
+203.0.113.3 - - [18/Dec/2026:01:13:46 +0000] "GET /api/users/1014 HTTP/1.1" 500 3477 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.086
+203.0.113.49 - - [18/Dec/2026:01:13:47 +0000] "GET /health HTTP/1.1" 200 1731 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.47 - - [18/Dec/2026:01:13:48 +0000] "GET /health HTTP/1.1" 200 3127 "-" "curl/8.5.0" 0.004
+203.0.113.48 - - [18/Dec/2026:01:13:52 +0000] "GET / HTTP/1.1" 200 4149 "-" "curl/8.5.0" 0.062
+203.0.113.48 - - [18/Dec/2026:01:13:52 +0000] "GET /api/users/2729 HTTP/1.1" 200 776 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.110
+203.0.113.3 - - [18/Dec/2026:01:13:59 +0000] "GET / HTTP/1.1" 200 1707 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.048
+203.0.113.77 - - [18/Dec/2026:01:14:05 +0000] "GET /health HTTP/1.1" 200 4128 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.135 - - [18/Dec/2026:01:14:07 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 261 "-" "curl/8.5.0" 0.110
+203.0.113.66 - - [18/Dec/2026:01:14:09 +0000] "GET / HTTP/1.1" 200 1699 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.14 - - [18/Dec/2026:01:14:12 +0000] "GET /api/legacy/report HTTP/1.1" 200 409 "-" "curl/8.5.0" 0.315
+203.0.113.24 - - [18/Dec/2026:01:14:15 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 565 "-" "curl/8.5.0" 0.203
+203.0.113.120 - - [18/Dec/2026:01:14:23 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1118 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.140
+203.0.113.76 - - [18/Dec/2026:01:14:25 +0000] "GET /api/products/1525 HTTP/1.1" 200 2955 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.063
+203.0.113.180 - - [18/Dec/2026:01:14:28 +0000] "GET /api/users/2253 HTTP/1.1" 200 1764 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.174 - - [18/Dec/2026:01:14:30 +0000] "GET /api/users/2211 HTTP/1.1" 200 1416 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.095
+203.0.113.58 - - [18/Dec/2026:01:14:31 +0000] "GET /api/users/1399 HTTP/1.1" 200 2473 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.080
+203.0.113.78 - - [18/Dec/2026:01:14:36 +0000] "GET /health HTTP/1.1" 200 1240 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.6 - - [18/Dec/2026:01:14:38 +0000] "GET /api/users/2435 HTTP/1.1" 200 617 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.053
+203.0.113.19 - - [18/Dec/2026:01:14:38 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 192 "-" "curl/8.5.0" 0.171
+203.0.113.10 - - [18/Dec/2026:01:14:42 +0000] "GET /api/products/1063 HTTP/1.1" 200 2551 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.103
+203.0.113.94 - - [18/Dec/2026:01:14:45 +0000] "POST /api/checkout HTTP/1.1" 200 3529 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.163
+203.0.113.149 - - [18/Dec/2026:01:14:53 +0000] "GET / HTTP/1.1" 200 4029 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.72 - - [18/Dec/2026:01:15:05 +0000] "GET / HTTP/1.1" 200 4178 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.050
+203.0.113.13 - - [18/Dec/2026:01:15:06 +0000] "GET /api/legacy/report HTTP/1.1" 200 892 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.442
+203.0.113.33 - - [18/Dec/2026:01:15:07 +0000] "GET /api/products/1224 HTTP/1.1" 200 2176 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.120
+203.0.113.46 - - [18/Dec/2026:01:15:11 +0000] "GET / HTTP/1.1" 200 777 "-" "curl/8.5.0" 0.079
+203.0.113.158 - - [18/Dec/2026:01:15:11 +0000] "GET /api/products/2099 HTTP/1.1" 200 2111 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.183
+203.0.113.10 - - [18/Dec/2026:01:15:12 +0000] "GET /api/users/2463 HTTP/1.1" 200 552 "-" "curl/8.5.0" 0.090
+203.0.113.36 - - [18/Dec/2026:01:15:12 +0000] "GET /api/products/1245 HTTP/1.1" 200 1636 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.104
+203.0.113.1 - - [18/Dec/2026:01:15:13 +0000] "GET /api/legacy/report HTTP/1.1" 500 2141 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.257
+203.0.113.156 - - [18/Dec/2026:01:15:16 +0000] "GET /api/products/2085 HTTP/1.1" 200 3364 "-" "curl/8.5.0" 0.153
+203.0.113.43 - - [18/Dec/2026:01:15:20 +0000] "GET /api/legacy/report HTTP/1.1" 200 3202 "-" "curl/8.5.0" 0.361
+203.0.113.40 - - [18/Dec/2026:01:15:22 +0000] "GET /health HTTP/1.1" 200 3187 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.54 - - [18/Dec/2026:01:15:25 +0000] "GET / HTTP/1.1" 200 4089 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.060
+203.0.113.73 - - [18/Dec/2026:01:15:25 +0000] "POST /api/checkout HTTP/1.1" 200 1592 "-" "curl/8.5.0" 0.193
+203.0.113.196 - - [18/Dec/2026:01:15:25 +0000] "GET /api/products/2365 HTTP/1.1" 200 205 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.089
+203.0.113.60 - - [18/Dec/2026:01:15:29 +0000] "GET /api/users/1413 HTTP/1.1" 200 1962 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.037
+203.0.113.54 - - [18/Dec/2026:01:15:35 +0000] "GET / HTTP/1.1" 200 2015 "-" "curl/8.5.0" 0.048
+203.0.113.132 - - [18/Dec/2026:01:15:35 +0000] "GET /api/users/1917 HTTP/1.1" 200 296 "-" "curl/8.5.0" 0.108
+203.0.113.80 - - [18/Dec/2026:01:15:35 +0000] "GET /health HTTP/1.1" 200 1272 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.116 - - [18/Dec/2026:01:15:37 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 578 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.141
+203.0.113.168 - - [18/Dec/2026:01:15:44 +0000] "GET / HTTP/1.1" 200 2463 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.069
+203.0.113.44 - - [18/Dec/2026:01:15:45 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3730 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.212
+203.0.113.14 - - [18/Dec/2026:01:15:50 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1249 "-" "curl/8.5.0" 0.138
+203.0.113.49 - - [18/Dec/2026:01:15:53 +0000] "GET /api/products/1336 HTTP/1.1" 200 1842 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.084
+203.0.113.46 - - [18/Dec/2026:01:15:55 +0000] "GET /api/products/1315 HTTP/1.1" 200 3548 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.135
+203.0.113.4 - - [18/Dec/2026:01:15:57 +0000] "POST /api/checkout HTTP/1.1" 200 2165 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.149
+203.0.113.183 - - [18/Dec/2026:01:16:02 +0000] "GET /api/users/2274 HTTP/1.1" 200 2340 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.064
+203.0.113.77 - - [18/Dec/2026:01:16:07 +0000] "GET / HTTP/1.1" 200 3083 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.064
+203.0.113.13 - - [18/Dec/2026:01:16:08 +0000] "GET / HTTP/1.1" 200 853 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.090
+203.0.113.39 - - [18/Dec/2026:01:16:09 +0000] "GET /api/legacy/report HTTP/1.1" 200 440 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.294
+203.0.113.64 - - [18/Dec/2026:01:16:10 +0000] "POST /api/checkout HTTP/1.1" 200 3770 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.239
+203.0.113.124 - - [18/Dec/2026:01:16:13 +0000] "GET /api/products/1861 HTTP/1.1" 200 1708 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.120
+203.0.113.74 - - [18/Dec/2026:01:16:15 +0000] "GET /api/users/1511 HTTP/1.1" 200 4124 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.072
+203.0.113.75 - - [18/Dec/2026:01:16:17 +0000] "GET /api/products/1518 HTTP/1.1" 200 544 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.158
+203.0.113.191 - - [18/Dec/2026:01:16:20 +0000] "GET /api/products/2330 HTTP/1.1" 200 1218 "-" "curl/8.5.0" 0.131
+203.0.113.34 - - [18/Dec/2026:01:16:23 +0000] "GET /api/products/1231 HTTP/1.1" 200 2495 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.131
+203.0.113.84 - - [18/Dec/2026:01:16:29 +0000] "GET / HTTP/1.1" 200 3528 "-" "curl/8.5.0" 0.061
+203.0.113.56 - - [18/Dec/2026:01:16:30 +0000] "POST /api/checkout HTTP/1.1" 200 2894 "-" "curl/8.5.0" 0.205
+203.0.113.33 - - [18/Dec/2026:01:16:33 +0000] "GET /api/legacy/report HTTP/1.1" 200 2470 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.206
+203.0.113.78 - - [18/Dec/2026:01:16:34 +0000] "POST /api/checkout HTTP/1.1" 200 3046 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.119
+203.0.113.123 - - [18/Dec/2026:01:16:35 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2985 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.174
+203.0.113.17 - - [18/Dec/2026:01:16:37 +0000] "GET /health HTTP/1.1" 200 3489 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.155 - - [18/Dec/2026:01:16:44 +0000] "GET /api/users/2078 HTTP/1.1" 200 749 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.083
+203.0.113.107 - - [18/Dec/2026:01:16:45 +0000] "GET /api/products/1742 HTTP/1.1" 200 1006 "-" "curl/8.5.0" 0.092
+203.0.113.50 - - [18/Dec/2026:01:16:47 +0000] "GET / HTTP/1.1" 200 711 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.064
+203.0.113.51 - - [18/Dec/2026:01:16:47 +0000] "GET /api/users/1350 HTTP/1.1" 200 3086 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.113
+203.0.113.35 - - [18/Dec/2026:01:16:48 +0000] "GET / HTTP/1.1" 200 3325 "-" "curl/8.5.0" 0.085
+203.0.113.30 - - [18/Dec/2026:01:16:49 +0000] "GET /api/legacy/report HTTP/1.1" 200 1623 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.287
+203.0.113.96 - - [18/Dec/2026:01:16:50 +0000] "GET / HTTP/1.1" 200 2512 "-" "curl/8.5.0" 0.052
+203.0.113.108 - - [18/Dec/2026:01:16:55 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2772 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.097
+203.0.113.161 - - [18/Dec/2026:01:17:01 +0000] "GET /api/users/2120 HTTP/1.1" 200 2461 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.065
+203.0.113.41 - - [18/Dec/2026:01:17:03 +0000] "GET /api/products/1280 HTTP/1.1" 200 2825 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.131
+203.0.113.33 - - [18/Dec/2026:01:17:06 +0000] "GET / HTTP/1.1" 200 2606 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.2 - - [18/Dec/2026:01:17:13 +0000] "GET /health HTTP/1.1" 200 3894 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.23 - - [18/Dec/2026:01:17:17 +0000] "GET /api/users/2554 HTTP/1.1" 200 1012 "-" "curl/8.5.0" 0.092
+203.0.113.9 - - [18/Dec/2026:01:17:18 +0000] "GET /wp-login.php HTTP/1.1" 404 1589 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.40 - - [18/Dec/2026:01:17:19 +0000] "GET /api/users/2673 HTTP/1.1" 200 3416 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.94 - - [18/Dec/2026:01:17:21 +0000] "GET / HTTP/1.1" 200 613 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.074
+203.0.113.65 - - [18/Dec/2026:01:17:24 +0000] "GET /health HTTP/1.1" 200 4019 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.17 - - [18/Dec/2026:01:17:24 +0000] "GET /api/legacy/report HTTP/1.1" 200 879 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.370
+203.0.113.89 - - [18/Dec/2026:01:17:26 +0000] "GET /api/users/1616 HTTP/1.1" 200 1851 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.100
+203.0.113.112 - - [18/Dec/2026:01:17:30 +0000] "GET / HTTP/1.1" 200 724 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.069
+203.0.113.28 - - [18/Dec/2026:01:17:32 +0000] "GET /api/legacy/report HTTP/1.1" 200 2034 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.295
+203.0.113.61 - - [18/Dec/2026:01:17:36 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1738 "-" "curl/8.5.0" 0.175
+203.0.113.95 - - [18/Dec/2026:01:17:38 +0000] "POST /api/checkout HTTP/1.1" 200 3634 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.242
+203.0.113.167 - - [18/Dec/2026:01:17:41 +0000] "GET /api/products/2162 HTTP/1.1" 200 3633 "-" "curl/8.5.0" 0.088
+203.0.113.190 - - [18/Dec/2026:01:17:43 +0000] "GET / HTTP/1.1" 200 1398 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.46 - - [18/Dec/2026:01:17:43 +0000] "GET /api/users/2715 HTTP/1.1" 200 4171 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.082
+203.0.113.85 - - [18/Dec/2026:01:17:51 +0000] "GET /api/users/1588 HTTP/1.1" 200 684 "-" "curl/8.5.0" 0.122
+203.0.113.177 - - [18/Dec/2026:01:17:53 +0000] "GET /api/products/2232 HTTP/1.1" 200 3847 "-" "curl/8.5.0" 0.128
+203.0.113.11 - - [18/Dec/2026:01:17:58 +0000] "GET /api/users/1070 HTTP/1.1" 200 4011 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.27 - - [18/Dec/2026:01:18:01 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1613 "-" "curl/8.5.0" 0.163
+203.0.113.63 - - [18/Dec/2026:01:18:07 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 715 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.160
+203.0.113.3 - - [18/Dec/2026:01:18:07 +0000] "GET /favicon.ico HTTP/1.1" 404 2073 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.141 - - [18/Dec/2026:01:18:10 +0000] "GET / HTTP/1.1" 200 662 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.074
+203.0.113.106 - - [18/Dec/2026:01:18:13 +0000] "GET /api/users/1735 HTTP/1.1" 200 3047 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.098
+203.0.113.99 - - [18/Dec/2026:01:18:13 +0000] "GET /api/products/1686 HTTP/1.1" 200 2013 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.082
+203.0.113.140 - - [18/Dec/2026:01:18:18 +0000] "GET / HTTP/1.1" 200 3089 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.031
+203.0.113.41 - - [18/Dec/2026:01:18:18 +0000] "GET /api/users/1280 HTTP/1.1" 200 1333 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.043
+203.0.113.69 - - [18/Dec/2026:01:18:18 +0000] "GET /api/products/1476 HTTP/1.1" 200 2792 "-" "curl/8.5.0" 0.087
+203.0.113.112 - - [18/Dec/2026:01:18:19 +0000] "POST /api/checkout HTTP/1.1" 200 3301 "-" "curl/8.5.0" 0.253
+203.0.113.128 - - [18/Dec/2026:01:18:22 +0000] "GET / HTTP/1.1" 200 2861 "-" "curl/8.5.0" 0.030
+203.0.113.22 - - [18/Dec/2026:01:18:25 +0000] "GET /health HTTP/1.1" 200 2006 "-" "curl/8.5.0" 0.004
+203.0.113.47 - - [18/Dec/2026:01:18:33 +0000] "GET /api/products/1322 HTTP/1.1" 200 1279 "-" "curl/8.5.0" 0.144
+203.0.113.61 - - [18/Dec/2026:01:18:33 +0000] "GET /health HTTP/1.1" 200 875 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.13 - - [18/Dec/2026:01:18:34 +0000] "GET / HTTP/1.1" 200 2717 "-" "curl/8.5.0" 0.044
+203.0.113.5 - - [18/Dec/2026:01:18:35 +0000] "GET / HTTP/1.1" 200 1209 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.064
+203.0.113.101 - - [18/Dec/2026:01:18:38 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 4120 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.138
+203.0.113.154 - - [18/Dec/2026:01:18:39 +0000] "GET /api/products/2071 HTTP/1.1" 200 590 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.070
+203.0.113.159 - - [18/Dec/2026:01:18:40 +0000] "GET /api/products/2106 HTTP/1.1" 200 1434 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.143
+203.0.113.19 - - [18/Dec/2026:01:18:41 +0000] "GET /api/users/1126 HTTP/1.1" 200 1344 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.103
+203.0.113.162 - - [18/Dec/2026:01:18:47 +0000] "GET / HTTP/1.1" 200 2642 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.064
+203.0.113.146 - - [18/Dec/2026:01:18:48 +0000] "GET /api/users/2015 HTTP/1.1" 200 2943 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.096
+203.0.113.44 - - [18/Dec/2026:01:18:52 +0000] "GET /api/products/1301 HTTP/1.1" 200 1121 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.110
+203.0.113.193 - - [18/Dec/2026:01:18:54 +0000] "GET / HTTP/1.1" 200 2789 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.061
+203.0.113.189 - - [18/Dec/2026:01:18:54 +0000] "GET /api/products/2316 HTTP/1.1" 200 2250 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.136
+203.0.113.195 - - [18/Dec/2026:01:19:01 +0000] "GET / HTTP/1.1" 200 230 "-" "curl/8.5.0" 0.071
+203.0.113.1 - - [18/Dec/2026:01:19:01 +0000] "GET /health HTTP/1.1" 200 3234 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.25 - - [18/Dec/2026:01:19:01 +0000] "GET /health HTTP/1.1" 200 2620 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.109 - - [18/Dec/2026:01:19:03 +0000] "POST /api/checkout HTTP/1.1" 200 881 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.127
+203.0.113.27 - - [18/Dec/2026:01:19:04 +0000] "GET /api/legacy/report HTTP/1.1" 200 2525 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.194
+203.0.113.50 - - [18/Dec/2026:01:19:08 +0000] "GET /api/products/1343 HTTP/1.1" 200 1904 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.061
+203.0.113.180 - - [18/Dec/2026:01:19:09 +0000] "GET / HTTP/1.1" 200 2422 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.047
+203.0.113.70 - - [18/Dec/2026:01:19:15 +0000] "GET /api/users/1483 HTTP/1.1" 200 2544 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.64 - - [18/Dec/2026:01:19:19 +0000] "GET /api/users/1441 HTTP/1.1" 200 3786 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.19 - - [18/Dec/2026:01:19:21 +0000] "GET /favicon.ico HTTP/1.1" 404 3798 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.002
+203.0.113.49 - - [18/Dec/2026:01:19:31 +0000] "GET / HTTP/1.1" 200 2741 "-" "curl/8.5.0" 0.062
+203.0.113.128 - - [18/Dec/2026:01:19:33 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 4019 "-" "curl/8.5.0" 0.130
+203.0.113.190 - - [18/Dec/2026:01:19:37 +0000] "GET /api/products/2323 HTTP/1.1" 200 1103 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.090
+203.0.113.15 - - [18/Dec/2026:01:19:38 +0000] "GET /api/users/1098 HTTP/1.1" 200 2066 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.085
+203.0.113.13 - - [18/Dec/2026:01:19:38 +0000] "GET /wp-login.php HTTP/1.1" 404 1895 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.008
+203.0.113.42 - - [18/Dec/2026:01:19:39 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 779 "-" "curl/8.5.0" 0.119
+203.0.113.96 - - [18/Dec/2026:01:19:41 +0000] "POST /api/checkout HTTP/1.1" 200 2442 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.166
+203.0.113.81 - - [18/Dec/2026:01:19:41 +0000] "GET /api/products/1560 HTTP/1.1" 200 1781 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.122 - - [18/Dec/2026:01:19:51 +0000] "GET / HTTP/1.1" 200 2670 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.065
+203.0.113.68 - - [18/Dec/2026:01:19:53 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1593 "-" "curl/8.5.0" 0.161
+203.0.113.135 - - [18/Dec/2026:01:19:54 +0000] "GET / HTTP/1.1" 200 4131 "-" "curl/8.5.0" 0.053
+203.0.113.142 - - [18/Dec/2026:01:19:54 +0000] "GET / HTTP/1.1" 200 3188 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.058
+203.0.113.38 - - [18/Dec/2026:01:19:56 +0000] "GET /api/users/1259 HTTP/1.1" 200 2150 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.097
+203.0.113.16 - - [18/Dec/2026:01:20:02 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 894 "-" "curl/8.5.0" 0.127
+203.0.113.120 - - [18/Dec/2026:01:20:03 +0000] "POST /api/checkout HTTP/1.1" 200 1763 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.229
+203.0.113.89 - - [18/Dec/2026:01:20:05 +0000] "GET /api/products/1616 HTTP/1.1" 200 3606 "-" "curl/8.5.0" 0.084
+203.0.113.142 - - [18/Dec/2026:01:20:09 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2686 "-" "curl/8.5.0" 0.139
+203.0.113.37 - - [18/Dec/2026:01:20:11 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2246 "-" "curl/8.5.0" 0.121
+203.0.113.32 - - [18/Dec/2026:01:20:12 +0000] "GET /api/products/1217 HTTP/1.1" 200 2807 "-" "curl/8.5.0" 0.089
+203.0.113.7 - - [18/Dec/2026:01:20:18 +0000] "GET /api/users/1042 HTTP/1.1" 200 2097 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.106
+203.0.113.73 - - [18/Dec/2026:01:20:22 +0000] "GET / HTTP/1.1" 200 996 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.041
+203.0.113.2 - - [18/Dec/2026:01:20:27 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2647 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.168
+203.0.113.188 - - [18/Dec/2026:01:20:36 +0000] "GET / HTTP/1.1" 200 207 "-" "curl/8.5.0" 0.064
+203.0.113.60 - - [18/Dec/2026:01:20:37 +0000] "GET /health HTTP/1.1" 200 336 "-" "curl/8.5.0" 0.006
+203.0.113.44 - - [18/Dec/2026:01:20:38 +0000] "GET / HTTP/1.1" 200 4177 "-" "curl/8.5.0" 0.048
+203.0.113.49 - - [18/Dec/2026:01:20:44 +0000] "GET / HTTP/1.1" 200 792 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.037
+203.0.113.65 - - [18/Dec/2026:01:20:46 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 846 "-" "curl/8.5.0" 0.162
+203.0.113.192 - - [18/Dec/2026:01:20:51 +0000] "GET /api/products/2337 HTTP/1.1" 200 3109 "-" "curl/8.5.0" 0.093
+203.0.113.173 - - [18/Dec/2026:01:20:56 +0000] "GET /api/users/2204 HTTP/1.1" 200 3435 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.068
+203.0.113.6 - - [18/Dec/2026:01:20:56 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 3109 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.158
+203.0.113.77 - - [18/Dec/2026:01:21:00 +0000] "POST /api/checkout HTTP/1.1" 200 3902 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.144
+203.0.113.88 - - [18/Dec/2026:01:21:00 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1950 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.092
+203.0.113.103 - - [18/Dec/2026:01:21:00 +0000] "GET /api/products/1714 HTTP/1.1" 200 2989 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.120
+203.0.113.67 - - [18/Dec/2026:01:21:01 +0000] "GET / HTTP/1.1" 200 2824 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.049
+203.0.113.55 - - [18/Dec/2026:01:21:05 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 877 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.127
+203.0.113.67 - - [18/Dec/2026:01:21:09 +0000] "POST /api/checkout HTTP/1.1" 200 304 "-" "curl/8.5.0" 0.285
+203.0.113.11 - - [18/Dec/2026:01:21:15 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2075 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.152
+203.0.113.48 - - [18/Dec/2026:01:21:20 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3525 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.137
+203.0.113.45 - - [18/Dec/2026:01:21:29 +0000] "GET / HTTP/1.1" 200 3780 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.034
+203.0.113.82 - - [18/Dec/2026:01:21:29 +0000] "GET / HTTP/1.1" 200 3071 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.037
+203.0.113.120 - - [18/Dec/2026:01:21:33 +0000] "GET /api/users/1833 HTTP/1.1" 200 2560 "-" "curl/8.5.0" 0.067
+203.0.113.199 - - [18/Dec/2026:01:21:33 +0000] "GET /api/users/2386 HTTP/1.1" 200 2884 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.092
+203.0.113.165 - - [18/Dec/2026:01:21:35 +0000] "GET /api/products/2148 HTTP/1.1" 200 3327 "-" "curl/8.5.0" 0.111
+203.0.113.14 - - [18/Dec/2026:01:21:37 +0000] "GET / HTTP/1.1" 200 3816 "-" "curl/8.5.0" 0.054
+203.0.113.2 - - [18/Dec/2026:01:21:40 +0000] "GET / HTTP/1.1" 200 2396 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.044
+203.0.113.137 - - [18/Dec/2026:01:21:40 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3633 "-" "curl/8.5.0" 0.214
+203.0.113.18 - - [18/Dec/2026:01:21:43 +0000] "GET / HTTP/1.1" 200 1153 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.060
+203.0.113.129 - - [18/Dec/2026:01:21:43 +0000] "GET /api/users/1896 HTTP/1.1" 200 3074 "-" "curl/8.5.0" 0.105
+203.0.113.30 - - [18/Dec/2026:01:21:52 +0000] "GET /api/users/1203 HTTP/1.1" 200 3670 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.090
+203.0.113.46 - - [18/Dec/2026:01:21:57 +0000] "GET /health HTTP/1.1" 200 2453 "-" "curl/8.5.0" 0.003
+203.0.113.191 - - [18/Dec/2026:01:22:04 +0000] "GET / HTTP/1.1" 200 3531 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.044
+203.0.113.60 - - [18/Dec/2026:01:22:04 +0000] "GET / HTTP/1.1" 200 3764 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.039
+203.0.113.70 - - [18/Dec/2026:01:22:04 +0000] "POST /api/checkout HTTP/1.1" 200 2066 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.094
+203.0.113.29 - - [18/Dec/2026:01:22:04 +0000] "GET /api/legacy/report HTTP/1.1" 200 4085 "-" "curl/8.5.0" 0.433
+203.0.113.157 - - [18/Dec/2026:01:22:06 +0000] "GET /api/users/2092 HTTP/1.1" 200 2516 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.087
+203.0.113.64 - - [18/Dec/2026:01:22:06 +0000] "GET /api/products/1441 HTTP/1.1" 200 352 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.87 - - [18/Dec/2026:01:22:07 +0000] "GET /api/users/1602 HTTP/1.1" 200 2060 "-" "curl/8.5.0" 0.099
+203.0.113.159 - - [18/Dec/2026:01:22:09 +0000] "GET /api/users/2106 HTTP/1.1" 200 908 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.120
+203.0.113.193 - - [18/Dec/2026:01:22:09 +0000] "GET /api/products/2344 HTTP/1.1" 200 2054 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.151
+203.0.113.39 - - [18/Dec/2026:01:22:11 +0000] "GET /api/users/1266 HTTP/1.1" 200 3546 "-" "curl/8.5.0" 0.043
+203.0.113.68 - - [18/Dec/2026:01:22:17 +0000] "GET / HTTP/1.1" 200 2955 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.046
+203.0.113.5 - - [18/Dec/2026:01:22:26 +0000] "GET /favicon.ico HTTP/1.1" 404 278 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.002
+203.0.113.100 - - [18/Dec/2026:01:22:27 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1620 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.138
+203.0.113.104 - - [18/Dec/2026:01:22:29 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 548 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.117
+203.0.113.116 - - [18/Dec/2026:01:22:30 +0000] "GET /api/users/1805 HTTP/1.1" 200 1468 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.066
+203.0.113.9 - - [18/Dec/2026:01:22:32 +0000] "GET / HTTP/1.1" 200 720 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.058
+203.0.113.96 - - [18/Dec/2026:01:22:32 +0000] "GET /api/users/1665 HTTP/1.1" 200 3537 "-" "curl/8.5.0" 0.109
+203.0.113.93 - - [18/Dec/2026:01:22:36 +0000] "GET / HTTP/1.1" 200 1089 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.073
+203.0.113.177 - - [18/Dec/2026:01:22:36 +0000] "GET / HTTP/1.1" 200 2902 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.042
+203.0.113.2 - - [18/Dec/2026:01:22:39 +0000] "GET /api/users/1007 HTTP/1.1" 500 1862 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.059
+203.0.113.8 - - [18/Dec/2026:01:22:40 +0000] "GET /health HTTP/1.1" 200 2758 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.14 - - [18/Dec/2026:01:22:42 +0000] "GET /api/users/1091 HTTP/1.1" 200 1869 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.093
+203.0.113.25 - - [18/Dec/2026:01:22:42 +0000] "GET /api/products/1168 HTTP/1.1" 200 4154 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.114
+203.0.113.157 - - [18/Dec/2026:01:22:44 +0000] "GET / HTTP/1.1" 200 1456 "-" "curl/8.5.0" 0.036
+203.0.113.129 - - [18/Dec/2026:01:22:51 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3325 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.136
+203.0.113.88 - - [18/Dec/2026:01:22:53 +0000] "GET /health HTTP/1.1" 200 1611 "-" "curl/8.5.0" 0.006
+203.0.113.1 - - [18/Dec/2026:01:22:57 +0000] "GET /wp-login.php HTTP/1.1" 404 803 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.009
+203.0.113.166 - - [18/Dec/2026:01:22:58 +0000] "GET /api/users/2155 HTTP/1.1" 200 964 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.101
+203.0.113.60 - - [18/Dec/2026:01:22:58 +0000] "POST /api/checkout HTTP/1.1" 200 1218 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.213
+203.0.113.28 - - [18/Dec/2026:01:23:06 +0000] "GET / HTTP/1.1" 200 2690 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.079
+203.0.113.36 - - [18/Dec/2026:01:23:08 +0000] "GET / HTTP/1.1" 200 899 "-" "curl/8.5.0" 0.055
+203.0.113.100 - - [18/Dec/2026:01:23:12 +0000] "POST /api/checkout HTTP/1.1" 200 1399 "-" "curl/8.5.0" 0.295
+203.0.113.13 - - [18/Dec/2026:01:23:15 +0000] "GET /api/products/1084 HTTP/1.1" 200 3375 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.120
+203.0.113.99 - - [18/Dec/2026:01:23:16 +0000] "GET / HTTP/1.1" 200 256 "-" "curl/8.5.0" 0.023
+203.0.113.101 - - [18/Dec/2026:01:23:17 +0000] "GET / HTTP/1.1" 200 2947 "-" "curl/8.5.0" 0.081
+203.0.113.45 - - [18/Dec/2026:01:23:17 +0000] "GET /health HTTP/1.1" 200 1818 "-" "curl/8.5.0" 0.007
+203.0.113.22 - - [18/Dec/2026:01:23:17 +0000] "GET /api/legacy/report HTTP/1.1" 200 3622 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.383
+203.0.113.91 - - [18/Dec/2026:01:23:18 +0000] "GET / HTTP/1.1" 200 3504 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.062
+203.0.113.25 - - [18/Dec/2026:01:23:21 +0000] "GET /api/users/2568 HTTP/1.1" 200 2377 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.064
+203.0.113.194 - - [18/Dec/2026:01:23:22 +0000] "GET / HTTP/1.1" 200 1593 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.14 - - [18/Dec/2026:01:23:26 +0000] "GET / HTTP/1.1" 200 3068 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.050
+203.0.113.15 - - [18/Dec/2026:01:23:29 +0000] "GET / HTTP/1.1" 200 1456 "-" "curl/8.5.0" 0.053
+203.0.113.93 - - [18/Dec/2026:01:23:30 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 300 "-" "curl/8.5.0" 0.140
+203.0.113.111 - - [18/Dec/2026:01:23:33 +0000] "POST /api/checkout HTTP/1.1" 200 463 "-" "curl/8.5.0" 0.187
+203.0.113.10 - - [18/Dec/2026:01:23:36 +0000] "GET /health HTTP/1.1" 200 3622 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.190 - - [18/Dec/2026:01:23:38 +0000] "GET /api/users/2323 HTTP/1.1" 200 1474 "-" "curl/8.5.0" 0.050
+203.0.113.172 - - [18/Dec/2026:01:23:40 +0000] "GET /api/products/2197 HTTP/1.1" 200 1362 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.099
+203.0.113.73 - - [18/Dec/2026:01:23:41 +0000] "GET /health HTTP/1.1" 200 730 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.12 - - [18/Dec/2026:01:23:41 +0000] "GET /favicon.ico HTTP/1.1" 404 2978 "-" "curl/8.5.0" 0.004
+203.0.113.33 - - [18/Dec/2026:01:23:43 +0000] "POST /api/checkout HTTP/1.1" 200 1865 "-" "curl/8.5.0" 0.246
+203.0.113.117 - - [18/Dec/2026:01:23:48 +0000] "GET / HTTP/1.1" 200 3707 "-" "curl/8.5.0" 0.058
+203.0.113.153 - - [18/Dec/2026:01:23:51 +0000] "GET /api/products/2064 HTTP/1.1" 200 2012 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.107
+203.0.113.105 - - [18/Dec/2026:01:23:52 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 3842 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.090
+203.0.113.170 - - [18/Dec/2026:01:23:53 +0000] "GET /api/users/2183 HTTP/1.1" 200 2369 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.6 - - [18/Dec/2026:01:23:54 +0000] "GET /api/users/1035 HTTP/1.1" 200 4001 "-" "curl/8.5.0" 0.115
+203.0.113.12 - - [18/Dec/2026:01:23:55 +0000] "GET /api/users/2477 HTTP/1.1" 200 2851 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.115
+203.0.113.100 - - [18/Dec/2026:01:23:57 +0000] "GET / HTTP/1.1" 200 667 "-" "curl/8.5.0" 0.057
+203.0.113.24 - - [18/Dec/2026:01:23:58 +0000] "GET /api/legacy/report HTTP/1.1" 200 444 "-" "curl/8.5.0" 0.335
+203.0.113.68 - - [18/Dec/2026:01:24:00 +0000] "GET / HTTP/1.1" 200 1326 "-" "curl/8.5.0" 0.058
+203.0.113.38 - - [18/Dec/2026:01:24:08 +0000] "GET /api/users/2659 HTTP/1.1" 200 3324 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.100
+203.0.113.32 - - [18/Dec/2026:01:24:09 +0000] "GET /api/legacy/report HTTP/1.1" 200 556 "-" "curl/8.5.0" 0.245
+203.0.113.200 - - [18/Dec/2026:01:24:16 +0000] "GET / HTTP/1.1" 200 3359 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.52 - - [18/Dec/2026:01:24:16 +0000] "GET / HTTP/1.1" 200 626 "-" "curl/8.5.0" 0.066
+203.0.113.9 - - [18/Dec/2026:01:24:16 +0000] "GET /api/legacy/report HTTP/1.1" 200 2259 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.246
+203.0.113.116 - - [18/Dec/2026:01:24:18 +0000] "GET /api/products/1805 HTTP/1.1" 200 1041 "-" "curl/8.5.0" 0.091
+203.0.113.14 - - [18/Dec/2026:01:24:27 +0000] "GET /health HTTP/1.1" 200 3221 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.007
+203.0.113.84 - - [18/Dec/2026:01:24:28 +0000] "GET /api/users/1581 HTTP/1.1" 200 1422 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.088
+203.0.113.69 - - [18/Dec/2026:01:24:29 +0000] "GET / HTTP/1.1" 200 1379 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.89 - - [18/Dec/2026:01:24:38 +0000] "POST /api/checkout HTTP/1.1" 200 2744 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.237
+203.0.113.86 - - [18/Dec/2026:01:24:38 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 425 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.084
+203.0.113.7 - - [18/Dec/2026:01:24:52 +0000] "GET / HTTP/1.1" 200 2649 "-" "curl/8.5.0" 0.093
+203.0.113.32 - - [18/Dec/2026:01:24:52 +0000] "GET /health HTTP/1.1" 200 4038 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.64 - - [18/Dec/2026:01:24:54 +0000] "GET /health HTTP/1.1" 200 3046 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.74 - - [18/Dec/2026:01:24:55 +0000] "GET / HTTP/1.1" 200 2118 "-" "curl/8.5.0" 0.054
+203.0.113.2 - - [18/Dec/2026:01:24:55 +0000] "GET /api/products/1007 HTTP/1.1" 500 2716 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.105
+203.0.113.88 - - [18/Dec/2026:01:24:57 +0000] "POST /api/checkout HTTP/1.1" 200 4163 "-" "curl/8.5.0" 0.111
+203.0.113.41 - - [18/Dec/2026:01:25:03 +0000] "GET /api/users/2680 HTTP/1.1" 200 2853 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.093
+203.0.113.90 - - [18/Dec/2026:01:25:13 +0000] "GET / HTTP/1.1" 200 1741 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.011
+203.0.113.56 - - [18/Dec/2026:01:25:13 +0000] "GET / HTTP/1.1" 200 1330 "-" "curl/8.5.0" 0.081
+203.0.113.52 - - [18/Dec/2026:01:25:14 +0000] "GET /api/products/1357 HTTP/1.1" 200 2664 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.081
+203.0.113.76 - - [18/Dec/2026:01:25:24 +0000] "GET / HTTP/1.1" 200 283 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.063
+203.0.113.122 - - [18/Dec/2026:01:25:31 +0000] "GET /api/users/1847 HTTP/1.1" 200 1387 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.181 - - [18/Dec/2026:01:25:32 +0000] "GET /api/products/2260 HTTP/1.1" 200 2009 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.152
+203.0.113.169 - - [18/Dec/2026:01:25:34 +0000] "GET /api/users/2176 HTTP/1.1" 200 2885 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.067
+203.0.113.172 - - [18/Dec/2026:01:25:40 +0000] "GET / HTTP/1.1" 200 2957 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.030
+203.0.113.109 - - [18/Dec/2026:01:25:51 +0000] "GET / HTTP/1.1" 200 3377 "-" "curl/8.5.0" 0.075
+203.0.113.39 - - [18/Dec/2026:01:26:05 +0000] "GET / HTTP/1.1" 200 3790 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.163 - - [18/Dec/2026:01:26:10 +0000] "GET /api/users/2134 HTTP/1.1" 200 3940 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.109
+203.0.113.1 - - [18/Dec/2026:01:26:11 +0000] "GET /api/users/1000 HTTP/1.1" 500 1660 "-" "curl/8.5.0" 0.081
+203.0.113.41 - - [18/Dec/2026:01:26:35 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1698 "-" "curl/8.5.0" 0.158
+203.0.113.76 - - [18/Dec/2026:01:26:40 +0000] "POST /api/checkout HTTP/1.1" 200 1096 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.143
+203.0.113.168 - - [18/Dec/2026:01:26:41 +0000] "GET /api/users/2169 HTTP/1.1" 200 2858 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.52 - - [18/Dec/2026:01:26:44 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 2047 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.108
+203.0.113.49 - - [18/Dec/2026:01:26:46 +0000] "GET /api/users/2736 HTTP/1.1" 200 3454 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.117
+203.0.113.36 - - [18/Dec/2026:01:26:54 +0000] "GET /api/users/1245 HTTP/1.1" 200 3600 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.092
+203.0.113.166 - - [18/Dec/2026:01:26:54 +0000] "GET /api/products/2155 HTTP/1.1" 200 182 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.095
+203.0.113.93 - - [18/Dec/2026:01:27:15 +0000] "GET /api/users/1644 HTTP/1.1" 200 3571 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.098
+203.0.113.12 - - [18/Dec/2026:01:27:16 +0000] "GET / HTTP/1.1" 200 2000 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.076
+203.0.113.71 - - [18/Dec/2026:01:27:17 +0000] "GET /api/users/1490 HTTP/1.1" 200 1646 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.082
+203.0.113.9 - - [18/Dec/2026:01:27:18 +0000] "GET /favicon.ico HTTP/1.1" 404 773 "-" "curl/8.5.0" 0.004
+203.0.113.13 - - [18/Dec/2026:01:27:23 +0000] "GET /favicon.ico HTTP/1.1" 404 1774 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.91 - - [18/Dec/2026:01:27:25 +0000] "GET /health HTTP/1.1" 200 3361 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.175 - - [18/Dec/2026:01:27:28 +0000] "GET / HTTP/1.1" 200 881 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.076
+203.0.113.28 - - [18/Dec/2026:01:27:31 +0000] "GET /health HTTP/1.1" 200 1282 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.91 - - [18/Dec/2026:01:27:32 +0000] "GET / HTTP/1.1" 200 2210 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.052
+203.0.113.121 - - [18/Dec/2026:01:27:37 +0000] "GET /api/products/1840 HTTP/1.1" 200 3056 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.115
+203.0.113.53 - - [18/Dec/2026:01:27:43 +0000] "POST /api/checkout HTTP/1.1" 200 732 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.263
+203.0.113.69 - - [18/Dec/2026:01:27:43 +0000] "POST /api/checkout HTTP/1.1" 200 2131 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.225
+203.0.113.54 - - [18/Dec/2026:01:27:45 +0000] "GET /api/products/1371 HTTP/1.1" 200 2097 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.157 - - [18/Dec/2026:01:27:46 +0000] "GET /api/products/2092 HTTP/1.1" 200 1293 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.096
+203.0.113.23 - - [18/Dec/2026:01:27:51 +0000] "GET / HTTP/1.1" 200 614 "-" "curl/8.5.0" 0.039
+203.0.113.99 - - [18/Dec/2026:01:27:51 +0000] "GET /api/users/1686 HTTP/1.1" 200 2707 "-" "curl/8.5.0" 0.083
+203.0.113.76 - - [18/Dec/2026:01:27:51 +0000] "GET /health HTTP/1.1" 200 748 "-" "curl/8.5.0" 0.004
+203.0.113.114 - - [18/Dec/2026:01:27:52 +0000] "POST /api/checkout HTTP/1.1" 200 3256 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.238
+203.0.113.59 - - [18/Dec/2026:01:27:58 +0000] "POST /api/checkout HTTP/1.1" 200 2950 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.259
+203.0.113.15 - - [18/Dec/2026:01:28:00 +0000] "POST /api/checkout HTTP/1.1" 200 1424 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.200
+203.0.113.43 - - [18/Dec/2026:01:28:06 +0000] "GET /api/users/2694 HTTP/1.1" 200 1738 "-" "curl/8.5.0" 0.106
+203.0.113.144 - - [18/Dec/2026:01:28:07 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 547 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.71 - - [18/Dec/2026:01:28:07 +0000] "GET /api/products/1490 HTTP/1.1" 200 2822 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.085
+203.0.113.46 - - [18/Dec/2026:01:28:15 +0000] "GET /api/users/1315 HTTP/1.1" 200 3124 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.125
+203.0.113.95 - - [18/Dec/2026:01:28:19 +0000] "GET / HTTP/1.1" 200 3701 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.078
+203.0.113.61 - - [18/Dec/2026:01:28:19 +0000] "GET / HTTP/1.1" 200 1857 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.083
+203.0.113.19 - - [18/Dec/2026:01:28:20 +0000] "GET / HTTP/1.1" 200 989 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.041
+203.0.113.43 - - [18/Dec/2026:01:28:23 +0000] "GET /api/products/1294 HTTP/1.1" 200 2348 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.116
+203.0.113.25 - - [18/Dec/2026:01:28:30 +0000] "GET /api/legacy/report HTTP/1.1" 200 2101 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.323
+203.0.113.92 - - [18/Dec/2026:01:28:33 +0000] "GET / HTTP/1.1" 200 894 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.074
+203.0.113.38 - - [18/Dec/2026:01:28:35 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3588 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.181
+203.0.113.26 - - [18/Dec/2026:01:28:43 +0000] "GET /api/legacy/report HTTP/1.1" 200 1331 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.305
+203.0.113.54 - - [18/Dec/2026:01:28:45 +0000] "GET /api/users/1371 HTTP/1.1" 200 3968 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.119
+203.0.113.110 - - [18/Dec/2026:01:28:49 +0000] "GET / HTTP/1.1" 200 3995 "-" "curl/8.5.0" 0.075
+203.0.113.58 - - [18/Dec/2026:01:28:54 +0000] "GET /api/legacy/report HTTP/1.1" 200 1603 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.270
+203.0.113.39 - - [18/Dec/2026:01:29:09 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3367 "-" "curl/8.5.0" 0.128
+203.0.113.53 - - [18/Dec/2026:01:29:17 +0000] "GET /health HTTP/1.1" 200 3646 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.27 - - [18/Dec/2026:01:29:20 +0000] "POST /api/checkout HTTP/1.1" 200 2850 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.156
+203.0.113.129 - - [18/Dec/2026:01:29:20 +0000] "GET /api/products/1896 HTTP/1.1" 200 2018 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.117
+203.0.113.151 - - [18/Dec/2026:01:29:22 +0000] "GET /api/users/2050 HTTP/1.1" 200 1864 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.102
+203.0.113.181 - - [18/Dec/2026:01:29:23 +0000] "GET / HTTP/1.1" 200 2075 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.078
+203.0.113.19 - - [18/Dec/2026:01:29:23 +0000] "GET / HTTP/1.1" 200 2061 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.044
+203.0.113.176 - - [18/Dec/2026:01:29:23 +0000] "GET /api/users/2225 HTTP/1.1" 200 2661 "-" "curl/8.5.0" 0.082
+203.0.113.24 - - [18/Dec/2026:01:29:28 +0000] "GET /api/users/1161 HTTP/1.1" 200 1265 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.087
+203.0.113.36 - - [18/Dec/2026:01:29:44 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2811 "-" "curl/8.5.0" 0.177
+203.0.113.72 - - [18/Dec/2026:01:29:44 +0000] "GET /health HTTP/1.1" 200 2788 "-" "curl/8.5.0" 0.006
+203.0.113.109 - - [18/Dec/2026:01:29:45 +0000] "GET /api/products/1756 HTTP/1.1" 200 3367 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.081
+203.0.113.54 - - [18/Dec/2026:01:29:50 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3724 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.102
+203.0.113.12 - - [18/Dec/2026:01:29:50 +0000] "GET /wp-login.php HTTP/1.1" 404 1848 "-" "curl/8.5.0" 0.009
+203.0.113.70 - - [18/Dec/2026:01:29:52 +0000] "GET / HTTP/1.1" 200 1348 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.067
+203.0.113.124 - - [18/Dec/2026:01:29:55 +0000] "GET / HTTP/1.1" 200 4064 "-" "curl/8.5.0" 0.068
+203.0.113.89 - - [18/Dec/2026:01:29:56 +0000] "GET / HTTP/1.1" 200 4091 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.042
+203.0.113.58 - - [18/Dec/2026:01:29:56 +0000] "POST /api/checkout HTTP/1.1" 200 3504 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.248
+203.0.113.83 - - [18/Dec/2026:01:30:00 +0000] "GET / HTTP/1.1" 200 785 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.061
+203.0.113.150 - - [18/Dec/2026:01:30:02 +0000] "GET /api/users/2043 HTTP/1.1" 200 1447 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.065
+203.0.113.82 - - [18/Dec/2026:01:30:06 +0000] "GET /api/products/1567 HTTP/1.1" 200 1184 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.129
+203.0.113.23 - - [18/Dec/2026:01:30:06 +0000] "GET /health HTTP/1.1" 200 631 "-" "curl/8.5.0" 0.004
+203.0.113.44 - - [18/Dec/2026:01:30:07 +0000] "POST /api/checkout HTTP/1.1" 200 3399 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.202
+203.0.113.13 - - [18/Dec/2026:01:30:09 +0000] "POST /api/checkout HTTP/1.1" 200 1012 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.254
+203.0.113.33 - - [18/Dec/2026:01:30:09 +0000] "GET /health HTTP/1.1" 200 3695 "-" "curl/8.5.0" 0.007
+203.0.113.115 - - [18/Dec/2026:01:30:11 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 3049 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.112
+203.0.113.111 - - [18/Dec/2026:01:30:12 +0000] "GET /api/products/1770 HTTP/1.1" 200 3731 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.067
+203.0.113.1 - - [18/Dec/2026:01:30:13 +0000] "GET / HTTP/1.1" 200 1498 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.032
+203.0.113.38 - - [18/Dec/2026:01:30:16 +0000] "GET / HTTP/1.1" 200 3497 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.063
+203.0.113.35 - - [18/Dec/2026:01:30:17 +0000] "GET /api/users/1238 HTTP/1.1" 200 4168 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.058
+203.0.113.131 - - [18/Dec/2026:01:30:18 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1881 "-" "curl/8.5.0" 0.087
+203.0.113.34 - - [18/Dec/2026:01:30:20 +0000] "GET /api/users/2631 HTTP/1.1" 200 1232 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.089
+203.0.113.68 - - [18/Dec/2026:01:30:21 +0000] "POST /api/checkout HTTP/1.1" 200 1362 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.202
+203.0.113.111 - - [18/Dec/2026:01:30:28 +0000] "GET /api/users/1770 HTTP/1.1" 200 3642 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.197 - - [18/Dec/2026:01:30:29 +0000] "GET /api/products/2372 HTTP/1.1" 200 3154 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.078
+203.0.113.6 - - [18/Dec/2026:01:30:34 +0000] "GET /wp-login.php HTTP/1.1" 404 3823 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.007
+203.0.113.11 - - [18/Dec/2026:01:30:46 +0000] "GET / HTTP/1.1" 200 2678 "-" "curl/8.5.0" 0.082
+203.0.113.14 - - [18/Dec/2026:01:30:46 +0000] "GET /api/users/2491 HTTP/1.1" 200 4027 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.165 - - [18/Dec/2026:01:30:52 +0000] "GET /api/users/2148 HTTP/1.1" 200 662 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.137 - - [18/Dec/2026:01:30:54 +0000] "GET / HTTP/1.1" 200 2212 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.51 - - [18/Dec/2026:01:30:57 +0000] "POST /api/checkout HTTP/1.1" 200 3426 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.142
+203.0.113.73 - - [18/Dec/2026:01:30:58 +0000] "GET /api/users/1504 HTTP/1.1" 200 4024 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.071
+203.0.113.78 - - [18/Dec/2026:01:31:11 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2362 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.147
+203.0.113.164 - - [18/Dec/2026:01:31:15 +0000] "GET /api/products/2141 HTTP/1.1" 200 641 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.101
+203.0.113.8 - - [18/Dec/2026:01:31:20 +0000] "GET /wp-login.php HTTP/1.1" 404 598 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.31 - - [18/Dec/2026:01:31:21 +0000] "GET / HTTP/1.1" 200 3189 "-" "curl/8.5.0" 0.065
+203.0.113.195 - - [18/Dec/2026:01:31:21 +0000] "GET /api/products/2358 HTTP/1.1" 200 2819 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.102
+203.0.113.61 - - [18/Dec/2026:01:31:26 +0000] "GET /api/products/1420 HTTP/1.1" 200 1660 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.096
+203.0.113.40 - - [18/Dec/2026:01:31:28 +0000] "GET /api/users/1273 HTTP/1.1" 200 2368 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.21 - - [18/Dec/2026:01:31:29 +0000] "GET /api/users/1140 HTTP/1.1" 200 2318 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.084
+203.0.113.145 - - [18/Dec/2026:01:31:30 +0000] "GET / HTTP/1.1" 200 434 "-" "curl/8.5.0" 0.080
+203.0.113.119 - - [18/Dec/2026:01:31:37 +0000] "GET /api/products/1826 HTTP/1.1" 200 1377 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.092
+203.0.113.20 - - [18/Dec/2026:01:31:38 +0000] "GET /api/products/1133 HTTP/1.1" 200 3555 "-" "curl/8.5.0" 0.084
+203.0.113.68 - - [18/Dec/2026:01:31:38 +0000] "GET /health HTTP/1.1" 200 3708 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.102 - - [18/Dec/2026:01:31:44 +0000] "POST /api/checkout HTTP/1.1" 200 1933 "-" "curl/8.5.0" 0.159
+203.0.113.15 - - [18/Dec/2026:01:31:47 +0000] "GET /api/products/1098 HTTP/1.1" 200 1754 "-" "curl/8.5.0" 0.126
+203.0.113.108 - - [18/Dec/2026:01:31:47 +0000] "GET /api/products/1749 HTTP/1.1" 200 3371 "-" "curl/8.5.0" 0.113
+203.0.113.51 - - [18/Dec/2026:01:31:50 +0000] "GET / HTTP/1.1" 200 394 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.056
+203.0.113.91 - - [18/Dec/2026:01:31:53 +0000] "GET /api/products/1630 HTTP/1.1" 200 3715 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.8 - - [18/Dec/2026:01:31:57 +0000] "GET /favicon.ico HTTP/1.1" 404 742 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.004
+203.0.113.20 - - [18/Dec/2026:01:32:02 +0000] "GET /health HTTP/1.1" 200 2978 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.65 - - [18/Dec/2026:01:32:04 +0000] "GET /api/users/1448 HTTP/1.1" 200 1009 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.18 - - [18/Dec/2026:01:32:06 +0000] "POST /api/checkout HTTP/1.1" 200 855 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.278
+203.0.113.68 - - [18/Dec/2026:01:32:06 +0000] "GET /api/products/1469 HTTP/1.1" 200 3691 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.121
+203.0.113.160 - - [18/Dec/2026:01:32:11 +0000] "GET / HTTP/1.1" 200 1431 "-" "curl/8.5.0" 0.049
+203.0.113.101 - - [18/Dec/2026:01:32:11 +0000] "GET /api/users/1700 HTTP/1.1" 200 3875 "-" "curl/8.5.0" 0.078
+203.0.113.69 - - [18/Dec/2026:01:32:12 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 676 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.153
+203.0.113.20 - - [18/Dec/2026:01:32:14 +0000] "GET / HTTP/1.1" 200 1399 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.046
+203.0.113.81 - - [18/Dec/2026:01:32:15 +0000] "GET /api/users/1560 HTTP/1.1" 200 1282 "-" "curl/8.5.0" 0.102
+203.0.113.24 - - [18/Dec/2026:01:32:21 +0000] "GET /health HTTP/1.1" 200 4042 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.27 - - [18/Dec/2026:01:32:33 +0000] "GET /api/users/1182 HTTP/1.1" 200 1055 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.45 - - [18/Dec/2026:01:32:35 +0000] "GET / HTTP/1.1" 200 549 "-" "curl/8.5.0" 0.085
+203.0.113.117 - - [18/Dec/2026:01:32:37 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 415 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.134
+203.0.113.152 - - [18/Dec/2026:01:32:39 +0000] "GET /api/products/2057 HTTP/1.1" 200 2828 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.93 - - [18/Dec/2026:01:32:42 +0000] "GET / HTTP/1.1" 200 3964 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.048
+203.0.113.85 - - [18/Dec/2026:01:32:42 +0000] "GET /api/products/1588 HTTP/1.1" 200 1317 "-" "curl/8.5.0" 0.119
+203.0.113.44 - - [18/Dec/2026:01:32:50 +0000] "GET /api/legacy/report HTTP/1.1" 200 1708 "-" "curl/8.5.0" 0.285
+203.0.113.33 - - [18/Dec/2026:01:32:54 +0000] "GET / HTTP/1.1" 200 2373 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.90 - - [18/Dec/2026:01:32:55 +0000] "GET / HTTP/1.1" 200 3913 "-" "curl/8.5.0" 0.075
+203.0.113.86 - - [18/Dec/2026:01:32:56 +0000] "POST /api/checkout HTTP/1.1" 200 689 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.244
+203.0.113.43 - - [18/Dec/2026:01:32:58 +0000] "GET / HTTP/1.1" 200 3105 "-" "curl/8.5.0" 0.063
+203.0.113.178 - - [18/Dec/2026:01:32:59 +0000] "GET /api/users/2239 HTTP/1.1" 200 2417 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.087
+203.0.113.85 - - [18/Dec/2026:01:33:09 +0000] "GET / HTTP/1.1" 200 3682 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.044
+203.0.113.29 - - [18/Dec/2026:01:33:18 +0000] "GET /api/products/1196 HTTP/1.1" 200 759 "-" "curl/8.5.0" 0.118
+203.0.113.47 - - [18/Dec/2026:01:33:21 +0000] "GET /api/users/1322 HTTP/1.1" 200 2213 "-" "curl/8.5.0" 0.098
+203.0.113.139 - - [18/Dec/2026:01:33:24 +0000] "GET /api/products/1966 HTTP/1.1" 200 2092 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.80 - - [18/Dec/2026:01:33:26 +0000] "GET /api/products/1553 HTTP/1.1" 200 3549 "-" "curl/8.5.0" 0.093
+203.0.113.10 - - [18/Dec/2026:01:33:39 +0000] "POST /api/checkout HTTP/1.1" 200 3860 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.264
+203.0.113.1 - - [18/Dec/2026:01:33:40 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 3895 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.155
+203.0.113.42 - - [18/Dec/2026:01:33:41 +0000] "GET / HTTP/1.1" 200 2488 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.044
+203.0.113.93 - - [18/Dec/2026:01:33:43 +0000] "GET /health HTTP/1.1" 200 3669 "-" "curl/8.5.0" 0.006
+203.0.113.30 - - [18/Dec/2026:01:33:44 +0000] "GET /health HTTP/1.1" 200 3712 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.62 - - [18/Dec/2026:01:33:45 +0000] "POST /api/checkout HTTP/1.1" 200 532 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.194
+203.0.113.40 - - [18/Dec/2026:01:33:52 +0000] "POST /api/checkout HTTP/1.1" 200 1235 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.268
+203.0.113.30 - - [18/Dec/2026:01:33:54 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2596 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.119
+203.0.113.3 - - [18/Dec/2026:01:33:59 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2892 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.092
+203.0.113.62 - - [18/Dec/2026:01:33:59 +0000] "GET /health HTTP/1.1" 200 3706 "-" "curl/8.5.0" 0.002
+203.0.113.56 - - [18/Dec/2026:01:34:01 +0000] "GET / HTTP/1.1" 200 2949 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.10 - - [18/Dec/2026:01:34:02 +0000] "GET /wp-login.php HTTP/1.1" 404 3016 "-" "curl/8.5.0" 0.008
+203.0.113.6 - - [18/Dec/2026:01:34:08 +0000] "POST /api/checkout HTTP/1.1" 200 2735 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.263
+203.0.113.145 - - [18/Dec/2026:01:34:09 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 961 "-" "curl/8.5.0" 0.180
+203.0.113.46 - - [18/Dec/2026:01:34:15 +0000] "GET /api/legacy/report HTTP/1.1" 200 3723 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.374
+203.0.113.18 - - [18/Dec/2026:01:34:16 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2269 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.101
+203.0.113.104 - - [18/Dec/2026:01:34:18 +0000] "POST /api/checkout HTTP/1.1" 200 594 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.226
+203.0.113.147 - - [18/Dec/2026:01:34:18 +0000] "GET /api/products/2022 HTTP/1.1" 200 2966 "-" "curl/8.5.0" 0.059
+203.0.113.58 - - [18/Dec/2026:01:34:22 +0000] "GET /api/products/1399 HTTP/1.1" 200 1776 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.106
+203.0.113.80 - - [18/Dec/2026:01:34:23 +0000] "GET / HTTP/1.1" 200 3236 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.057
+203.0.113.42 - - [18/Dec/2026:01:34:30 +0000] "GET /api/users/1287 HTTP/1.1" 200 3216 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.061
+203.0.113.122 - - [18/Dec/2026:01:34:32 +0000] "GET /api/products/1847 HTTP/1.1" 200 1697 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.114
+203.0.113.1 - - [18/Dec/2026:01:34:33 +0000] "GET /favicon.ico HTTP/1.1" 404 2282 "-" "curl/8.5.0" 0.004
+203.0.113.81 - - [18/Dec/2026:01:34:34 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 947 "-" "curl/8.5.0" 0.125
+203.0.113.74 - - [18/Dec/2026:01:34:36 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 3183 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.123
+203.0.113.138 - - [18/Dec/2026:01:34:37 +0000] "GET /api/products/1959 HTTP/1.1" 200 744 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.125
+203.0.113.185 - - [18/Dec/2026:01:34:41 +0000] "GET / HTTP/1.1" 200 388 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.075
+203.0.113.98 - - [18/Dec/2026:01:34:43 +0000] "GET / HTTP/1.1" 200 658 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.064
+203.0.113.39 - - [18/Dec/2026:01:34:44 +0000] "GET /api/products/1266 HTTP/1.1" 200 1630 "-" "curl/8.5.0" 0.126
+203.0.113.97 - - [18/Dec/2026:01:34:47 +0000] "GET / HTTP/1.1" 200 1198 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.087
+203.0.113.12 - - [18/Dec/2026:01:34:48 +0000] "GET /api/users/1077 HTTP/1.1" 200 1187 "-" "curl/8.5.0" 0.099
+203.0.113.67 - - [18/Dec/2026:01:34:56 +0000] "GET /api/products/1462 HTTP/1.1" 200 3743 "-" "curl/8.5.0" 0.093
+203.0.113.59 - - [18/Dec/2026:01:35:03 +0000] "GET /api/users/1406 HTTP/1.1" 200 1085 "-" "curl/8.5.0" 0.085
+203.0.113.62 - - [18/Dec/2026:01:35:03 +0000] "GET /api/users/1427 HTTP/1.1" 200 1852 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.45 - - [18/Dec/2026:01:35:04 +0000] "POST /api/checkout HTTP/1.1" 200 3134 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.202
+203.0.113.102 - - [18/Dec/2026:01:35:10 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1129 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.125
+203.0.113.174 - - [18/Dec/2026:01:35:15 +0000] "GET / HTTP/1.1" 200 1147 "-" "curl/8.5.0" 0.034
+203.0.113.25 - - [18/Dec/2026:01:35:17 +0000] "GET / HTTP/1.1" 200 1739 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.065
+203.0.113.115 - - [18/Dec/2026:01:35:17 +0000] "GET /api/users/1798 HTTP/1.1" 200 1136 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.091
+203.0.113.170 - - [18/Dec/2026:01:35:19 +0000] "GET /api/products/2183 HTTP/1.1" 200 3905 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.100
+203.0.113.6 - - [18/Dec/2026:01:35:20 +0000] "GET / HTTP/1.1" 200 2542 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.76 - - [18/Dec/2026:01:35:21 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2404 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.151
+203.0.113.63 - - [18/Dec/2026:01:35:26 +0000] "GET / HTTP/1.1" 200 2060 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.046
+203.0.113.43 - - [18/Dec/2026:01:35:29 +0000] "GET / HTTP/1.1" 200 1023 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.86 - - [18/Dec/2026:01:35:29 +0000] "GET / HTTP/1.1" 200 3312 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.062
+203.0.113.14 - - [18/Dec/2026:01:35:31 +0000] "GET /wp-login.php HTTP/1.1" 404 2989 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.008
+203.0.113.130 - - [18/Dec/2026:01:35:33 +0000] "GET / HTTP/1.1" 200 2509 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.039
+203.0.113.113 - - [18/Dec/2026:01:35:44 +0000] "GET /api/users/1784 HTTP/1.1" 200 3675 "-" "curl/8.5.0" 0.097
+203.0.113.104 - - [18/Dec/2026:01:35:47 +0000] "GET / HTTP/1.1" 200 2186 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.069
+203.0.113.35 - - [18/Dec/2026:01:35:50 +0000] "POST /api/checkout HTTP/1.1" 200 2381 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.88 - - [18/Dec/2026:01:36:06 +0000] "GET /api/products/1609 HTTP/1.1" 200 3711 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.112
+203.0.113.21 - - [18/Dec/2026:01:36:08 +0000] "GET /api/legacy/report HTTP/1.1" 200 974 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.337
+203.0.113.139 - - [18/Dec/2026:01:36:11 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 4152 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.113
+203.0.113.107 - - [18/Dec/2026:01:36:18 +0000] "GET / HTTP/1.1" 200 2481 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.031
+203.0.113.77 - - [18/Dec/2026:01:36:26 +0000] "GET /api/users/1532 HTTP/1.1" 200 1151 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.090
+203.0.113.53 - - [18/Dec/2026:01:36:28 +0000] "GET / HTTP/1.1" 200 4185 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.068
+203.0.113.71 - - [18/Dec/2026:01:36:34 +0000] "POST /api/checkout HTTP/1.1" 200 1110 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.254
+203.0.113.62 - - [18/Dec/2026:01:36:34 +0000] "GET /api/products/1427 HTTP/1.1" 200 3568 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.093
+203.0.113.15 - - [18/Dec/2026:01:36:36 +0000] "GET /favicon.ico HTTP/1.1" 404 696 "-" "curl/8.5.0" 0.003
+203.0.113.33 - - [18/Dec/2026:01:36:38 +0000] "GET /api/users/1224 HTTP/1.1" 200 1535 "-" "curl/8.5.0" 0.037
+203.0.113.34 - - [18/Dec/2026:01:36:38 +0000] "GET /health HTTP/1.1" 200 968 "-" "curl/8.5.0" 0.005
+203.0.113.64 - - [18/Dec/2026:01:36:41 +0000] "GET / HTTP/1.1" 200 4178 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.046
+203.0.113.133 - - [18/Dec/2026:01:36:46 +0000] "GET /api/users/1924 HTTP/1.1" 200 3322 "-" "curl/8.5.0" 0.066
+203.0.113.37 - - [18/Dec/2026:01:36:47 +0000] "GET / HTTP/1.1" 200 2420 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.99 - - [18/Dec/2026:01:36:47 +0000] "GET /health HTTP/1.1" 200 2698 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.168 - - [18/Dec/2026:01:36:48 +0000] "GET /api/products/2169 HTTP/1.1" 200 1510 "-" "curl/8.5.0" 0.100
+203.0.113.51 - - [18/Dec/2026:01:36:50 +0000] "GET / HTTP/1.1" 200 3550 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.095
+203.0.113.51 - - [18/Dec/2026:01:36:52 +0000] "GET /health HTTP/1.1" 200 3661 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.16 - - [18/Dec/2026:01:36:53 +0000] "GET /favicon.ico HTTP/1.1" 404 1110 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.79 - - [18/Dec/2026:01:36:57 +0000] "GET /api/users/1546 HTTP/1.1" 200 2257 "-" "curl/8.5.0" 0.064
+203.0.113.32 - - [18/Dec/2026:01:37:00 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1200 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.050
+203.0.113.90 - - [18/Dec/2026:01:37:04 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1501 "-" "curl/8.5.0" 0.144
+203.0.113.98 - - [18/Dec/2026:01:37:04 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1246 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.115
+203.0.113.182 - - [18/Dec/2026:01:37:09 +0000] "GET /api/users/2267 HTTP/1.1" 200 3644 "-" "curl/8.5.0" 0.064
+203.0.113.106 - - [18/Dec/2026:01:37:24 +0000] "GET /api/products/1735 HTTP/1.1" 200 2386 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.135
+203.0.113.92 - - [18/Dec/2026:01:37:28 +0000] "GET / HTTP/1.1" 200 964 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.055
+203.0.113.54 - - [18/Dec/2026:01:37:29 +0000] "POST /api/checkout HTTP/1.1" 200 3113 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.208
+203.0.113.160 - - [18/Dec/2026:01:37:29 +0000] "GET /api/products/2113 HTTP/1.1" 200 3335 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.110
+203.0.113.105 - - [18/Dec/2026:01:37:32 +0000] "GET / HTTP/1.1" 200 3450 "-" "curl/8.5.0" 0.071
+203.0.113.160 - - [18/Dec/2026:01:37:33 +0000] "GET /api/users/2113 HTTP/1.1" 200 2573 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.161 - - [18/Dec/2026:01:37:33 +0000] "GET /api/products/2120 HTTP/1.1" 200 206 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.048
+203.0.113.21 - - [18/Dec/2026:01:37:37 +0000] "GET /health HTTP/1.1" 200 3432 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.181 - - [18/Dec/2026:01:37:42 +0000] "GET /api/users/2260 HTTP/1.1" 200 3050 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.98 - - [18/Dec/2026:01:37:47 +0000] "POST /api/checkout HTTP/1.1" 200 1096 "-" "curl/8.5.0" 0.140
+203.0.113.44 - - [18/Dec/2026:01:37:50 +0000] "GET /health HTTP/1.1" 200 1853 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.147 - - [18/Dec/2026:01:37:58 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1730 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.052
+203.0.113.82 - - [18/Dec/2026:01:38:09 +0000] "GET /health HTTP/1.1" 200 2226 "-" "curl/8.5.0" 0.004
+203.0.113.161 - - [18/Dec/2026:01:38:12 +0000] "GET / HTTP/1.1" 200 1143 "-" "curl/8.5.0" 0.046
+203.0.113.92 - - [18/Dec/2026:01:38:12 +0000] "GET /api/users/1637 HTTP/1.1" 200 3080 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.082
+203.0.113.69 - - [18/Dec/2026:01:38:21 +0000] "GET /api/users/1476 HTTP/1.1" 200 759 "-" "curl/8.5.0" 0.065
+203.0.113.72 - - [18/Dec/2026:01:38:23 +0000] "GET / HTTP/1.1" 200 2734 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.052
+203.0.113.10 - - [18/Dec/2026:01:38:27 +0000] "GET /api/users/1063 HTTP/1.1" 200 2530 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.069
+203.0.113.162 - - [18/Dec/2026:01:38:27 +0000] "GET /api/users/2127 HTTP/1.1" 200 2070 "-" "curl/8.5.0" 0.073
+203.0.113.8 - - [18/Dec/2026:01:38:31 +0000] "GET /api/products/1049 HTTP/1.1" 200 2560 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.082
+203.0.113.32 - - [18/Dec/2026:01:38:32 +0000] "GET / HTTP/1.1" 200 4179 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.062
+203.0.113.25 - - [18/Dec/2026:01:38:32 +0000] "POST /api/checkout HTTP/1.1" 200 832 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.206
+203.0.113.102 - - [18/Dec/2026:01:38:32 +0000] "GET /api/products/1707 HTTP/1.1" 200 2188 "-" "curl/8.5.0" 0.113
+203.0.113.25 - - [18/Dec/2026:01:38:33 +0000] "GET /api/users/1168 HTTP/1.1" 200 503 "-" "curl/8.5.0" 0.084
+203.0.113.16 - - [18/Dec/2026:01:38:34 +0000] "GET /api/users/1105 HTTP/1.1" 200 3841 "-" "curl/8.5.0" 0.066
+203.0.113.149 - - [18/Dec/2026:01:38:34 +0000] "GET /api/users/2036 HTTP/1.1" 200 1799 "-" "curl/8.5.0" 0.084
+203.0.113.142 - - [18/Dec/2026:01:38:38 +0000] "GET /api/products/1987 HTTP/1.1" 200 3250 "-" "curl/8.5.0" 0.072
+203.0.113.31 - - [18/Dec/2026:01:38:52 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 3411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.165
+203.0.113.3 - - [18/Dec/2026:01:38:58 +0000] "GET /api/legacy/report HTTP/1.1" 200 1098 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.215
+203.0.113.9 - - [18/Dec/2026:01:39:01 +0000] "POST /api/checkout HTTP/1.1" 200 1666 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.271
+203.0.113.47 - - [18/Dec/2026:01:39:09 +0000] "GET / HTTP/1.1" 200 3611 "-" "curl/8.5.0" 0.080
+203.0.113.142 - - [18/Dec/2026:01:39:09 +0000] "GET /api/users/1987 HTTP/1.1" 200 3414 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.101
+203.0.113.134 - - [18/Dec/2026:01:39:09 +0000] "GET /api/products/1931 HTTP/1.1" 200 3153 "-" "curl/8.5.0" 0.085
+203.0.113.13 - - [18/Dec/2026:01:39:10 +0000] "GET /api/users/1084 HTTP/1.1" 200 3457 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.096
+203.0.113.19 - - [18/Dec/2026:01:39:10 +0000] "POST /api/checkout HTTP/1.1" 200 1007 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.176
+203.0.113.97 - - [18/Dec/2026:01:39:11 +0000] "GET / HTTP/1.1" 200 1912 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.062
+203.0.113.26 - - [18/Dec/2026:01:39:14 +0000] "GET / HTTP/1.1" 200 1684 "-" "curl/8.5.0" 0.046
+203.0.113.198 - - [18/Dec/2026:01:39:15 +0000] "GET / HTTP/1.1" 200 1595 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.065
+203.0.113.125 - - [18/Dec/2026:01:39:16 +0000] "GET / HTTP/1.1" 200 185 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.66 - - [18/Dec/2026:01:39:17 +0000] "GET /api/products/1455 HTTP/1.1" 200 2454 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.079
+203.0.113.24 - - [18/Dec/2026:01:39:22 +0000] "GET / HTTP/1.1" 200 1596 "-" "curl/8.5.0" 0.065
+203.0.113.84 - - [18/Dec/2026:01:39:22 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2658 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.173
+203.0.113.52 - - [18/Dec/2026:01:39:22 +0000] "GET /api/legacy/report HTTP/1.1" 200 4015 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.225
+203.0.113.137 - - [18/Dec/2026:01:39:26 +0000] "GET /api/products/1952 HTTP/1.1" 200 2035 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.134
+203.0.113.184 - - [18/Dec/2026:01:39:27 +0000] "GET /api/products/2281 HTTP/1.1" 200 210 "-" "curl/8.5.0" 0.104
+203.0.113.80 - - [18/Dec/2026:01:39:29 +0000] "GET / HTTP/1.1" 200 2684 "-" "curl/8.5.0" 0.058
+203.0.113.117 - - [18/Dec/2026:01:39:29 +0000] "POST /api/checkout HTTP/1.1" 200 1485 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.235
+203.0.113.48 - - [18/Dec/2026:01:39:31 +0000] "GET /api/users/1329 HTTP/1.1" 200 824 "-" "curl/8.5.0" 0.037
+203.0.113.171 - - [18/Dec/2026:01:39:36 +0000] "GET / HTTP/1.1" 200 2959 "-" "curl/8.5.0" 0.046
+203.0.113.1 - - [18/Dec/2026:01:39:36 +0000] "POST /api/checkout HTTP/1.1" 500 4014 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.106
+203.0.113.52 - - [18/Dec/2026:01:39:36 +0000] "POST /api/checkout HTTP/1.1" 200 3612 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.254
+203.0.113.51 - - [18/Dec/2026:01:39:40 +0000] "GET /api/legacy/report HTTP/1.1" 200 631 "-" "curl/8.5.0" 0.300
+203.0.113.28 - - [18/Dec/2026:01:39:41 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 658 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.226
+203.0.113.17 - - [18/Dec/2026:01:39:43 +0000] "POST /api/checkout HTTP/1.1" 200 1196 "-" "curl/8.5.0" 0.192
+203.0.113.113 - - [18/Dec/2026:01:39:45 +0000] "GET / HTTP/1.1" 200 2483 "-" "curl/8.5.0" 0.076
+203.0.113.176 - - [18/Dec/2026:01:39:49 +0000] "GET /api/products/2225 HTTP/1.1" 200 231 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.112
+203.0.113.104 - - [18/Dec/2026:01:39:50 +0000] "GET /api/products/1721 HTTP/1.1" 200 3773 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.112
+203.0.113.45 - - [18/Dec/2026:01:39:55 +0000] "GET /api/users/1308 HTTP/1.1" 200 2309 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.077
+203.0.113.3 - - [18/Dec/2026:01:40:05 +0000] "GET /api/products/1014 HTTP/1.1" 200 1468 "-" "curl/8.5.0" 0.152
+203.0.113.21 - - [18/Dec/2026:01:40:11 +0000] "GET /api/users/2540 HTTP/1.1" 200 4022 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.151 - - [18/Dec/2026:01:40:11 +0000] "GET /api/products/2050 HTTP/1.1" 200 1452 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.107
+203.0.113.180 - - [18/Dec/2026:01:40:11 +0000] "GET /api/products/2253 HTTP/1.1" 200 1799 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.092
+203.0.113.8 - - [18/Dec/2026:01:40:15 +0000] "GET / HTTP/1.1" 200 665 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.076
+203.0.113.27 - - [18/Dec/2026:01:40:22 +0000] "GET / HTTP/1.1" 200 2001 "-" "curl/8.5.0" 0.070
+203.0.113.28 - - [18/Dec/2026:01:40:30 +0000] "GET /api/products/1189 HTTP/1.1" 200 3479 "-" "curl/8.5.0" 0.109
+203.0.113.45 - - [18/Dec/2026:01:40:33 +0000] "GET /api/products/1308 HTTP/1.1" 200 2583 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.094
+203.0.113.118 - - [18/Dec/2026:01:40:33 +0000] "GET /api/products/1819 HTTP/1.1" 200 216 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.086
+203.0.113.51 - - [18/Dec/2026:01:40:36 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 4144 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.110
+203.0.113.45 - - [18/Dec/2026:01:40:40 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1701 "-" "curl/8.5.0" 0.149
+203.0.113.150 - - [18/Dec/2026:01:40:44 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1226 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.140
+203.0.113.24 - - [18/Dec/2026:01:40:46 +0000] "POST /api/checkout HTTP/1.1" 200 3798 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.316
+203.0.113.8 - - [18/Dec/2026:01:40:51 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2626 "-" "curl/8.5.0" 0.171
+203.0.113.26 - - [18/Dec/2026:01:40:55 +0000] "GET /api/users/2575 HTTP/1.1" 200 648 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.077
+203.0.113.143 - - [18/Dec/2026:01:40:55 +0000] "GET /api/products/1994 HTTP/1.1" 200 2810 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.153 - - [18/Dec/2026:01:40:56 +0000] "GET / HTTP/1.1" 200 3462 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.31 - - [18/Dec/2026:01:40:56 +0000] "GET /api/users/2610 HTTP/1.1" 200 3576 "-" "curl/8.5.0" 0.101
+203.0.113.36 - - [18/Dec/2026:01:41:04 +0000] "POST /api/checkout HTTP/1.1" 200 817 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.304
+203.0.113.33 - - [18/Dec/2026:01:41:06 +0000] "GET /api/users/2624 HTTP/1.1" 200 2430 "-" "curl/8.5.0" 0.098
+203.0.113.199 - - [18/Dec/2026:01:41:09 +0000] "GET / HTTP/1.1" 200 3739 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.061
+203.0.113.4 - - [18/Dec/2026:01:41:11 +0000] "GET /wp-login.php HTTP/1.1" 404 3523 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.55 - - [18/Dec/2026:01:41:14 +0000] "GET /api/users/1378 HTTP/1.1" 200 4149 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.086
+203.0.113.137 - - [18/Dec/2026:01:41:16 +0000] "GET /api/users/1952 HTTP/1.1" 200 2170 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.055
+203.0.113.36 - - [18/Dec/2026:01:41:18 +0000] "GET /api/legacy/report HTTP/1.1" 200 2497 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.329
+203.0.113.102 - - [18/Dec/2026:01:41:20 +0000] "GET /api/users/1707 HTTP/1.1" 200 183 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.035
+203.0.113.108 - - [18/Dec/2026:01:41:23 +0000] "POST /api/checkout HTTP/1.1" 200 1537 "-" "curl/8.5.0" 0.208
+203.0.113.88 - - [18/Dec/2026:01:41:25 +0000] "GET / HTTP/1.1" 200 2550 "-" "curl/8.5.0" 0.048
+203.0.113.31 - - [18/Dec/2026:01:41:25 +0000] "GET /health HTTP/1.1" 200 3093 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.162 - - [18/Dec/2026:01:41:29 +0000] "GET /api/products/2127 HTTP/1.1" 200 1648 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.118
+203.0.113.114 - - [18/Dec/2026:01:41:34 +0000] "GET /api/users/1791 HTTP/1.1" 200 2573 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.055
+203.0.113.144 - - [18/Dec/2026:01:41:36 +0000] "GET /api/users/2001 HTTP/1.1" 200 663 "-" "curl/8.5.0" 0.128
+203.0.113.64 - - [18/Dec/2026:01:41:37 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1958 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.129
+203.0.113.34 - - [18/Dec/2026:01:41:40 +0000] "GET /api/users/1231 HTTP/1.1" 200 3154 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.111
+203.0.113.148 - - [18/Dec/2026:01:41:44 +0000] "GET / HTTP/1.1" 200 3159 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.080
+203.0.113.43 - - [18/Dec/2026:01:41:45 +0000] "POST /api/checkout HTTP/1.1" 200 3036 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.289
+203.0.113.92 - - [18/Dec/2026:01:41:45 +0000] "GET /health HTTP/1.1" 200 1118 "-" "curl/8.5.0" 0.007
+203.0.113.50 - - [18/Dec/2026:01:41:47 +0000] "POST /api/checkout HTTP/1.1" 200 2840 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.301
+203.0.113.4 - - [18/Dec/2026:01:41:48 +0000] "GET /api/users/1021 HTTP/1.1" 200 1313 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.092
+203.0.113.127 - - [18/Dec/2026:01:41:48 +0000] "GET /api/products/1882 HTTP/1.1" 200 1199 "-" "curl/8.5.0" 0.127
+203.0.113.119 - - [18/Dec/2026:01:41:54 +0000] "GET /api/users/1826 HTTP/1.1" 200 2504 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.077
+203.0.113.40 - - [18/Dec/2026:01:41:56 +0000] "GET /api/legacy/report HTTP/1.1" 200 3996 "-" "curl/8.5.0" 0.346
+203.0.113.104 - - [18/Dec/2026:01:41:59 +0000] "GET /api/users/1721 HTTP/1.1" 200 3984 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.104
+203.0.113.124 - - [18/Dec/2026:01:41:59 +0000] "GET /api/users/1861 HTTP/1.1" 200 3911 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.115
+203.0.113.123 - - [18/Dec/2026:01:42:02 +0000] "GET /api/products/1854 HTTP/1.1" 200 200 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.113
+203.0.113.159 - - [18/Dec/2026:01:42:07 +0000] "GET / HTTP/1.1" 200 602 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.056
+203.0.113.158 - - [18/Dec/2026:01:42:08 +0000] "GET /api/users/2099 HTTP/1.1" 200 3402 "-" "curl/8.5.0" 0.108
+203.0.113.52 - - [18/Dec/2026:01:42:12 +0000] "GET /api/users/1357 HTTP/1.1" 200 2371 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.104
+203.0.113.24 - - [18/Dec/2026:01:42:12 +0000] "GET /api/users/2561 HTTP/1.1" 200 1629 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.020
+203.0.113.105 - - [18/Dec/2026:01:42:12 +0000] "POST /api/checkout HTTP/1.1" 200 3746 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.123
+203.0.113.94 - - [18/Dec/2026:01:42:13 +0000] "GET /api/products/1651 HTTP/1.1" 200 4190 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.132
+203.0.113.17 - - [18/Dec/2026:01:42:15 +0000] "GET /api/users/2512 HTTP/1.1" 200 3238 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.081
+203.0.113.88 - - [18/Dec/2026:01:42:16 +0000] "GET /api/users/1609 HTTP/1.1" 200 1133 "-" "curl/8.5.0" 0.057
+203.0.113.44 - - [18/Dec/2026:01:42:24 +0000] "GET /api/users/1301 HTTP/1.1" 200 323 "-" "curl/8.5.0" 0.080
+203.0.113.1 - - [18/Dec/2026:01:42:25 +0000] "GET /api/products/1000 HTTP/1.1" 500 2796 "-" "curl/8.5.0" 0.091
+203.0.113.55 - - [18/Dec/2026:01:42:27 +0000] "GET / HTTP/1.1" 200 1175 "-" "curl/8.5.0" 0.058
+203.0.113.5 - - [18/Dec/2026:01:42:32 +0000] "GET /health HTTP/1.1" 200 1674 "-" "curl/8.5.0" 0.003
+203.0.113.2 - - [18/Dec/2026:01:42:32 +0000] "GET /favicon.ico HTTP/1.1" 404 388 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.59 - - [18/Dec/2026:01:42:36 +0000] "GET / HTTP/1.1" 200 2209 "-" "curl/8.5.0" 0.080
+203.0.113.4 - - [18/Dec/2026:01:42:41 +0000] "GET /api/legacy/report HTTP/1.1" 200 4161 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.339
+203.0.113.187 - - [18/Dec/2026:01:42:45 +0000] "GET /api/products/2302 HTTP/1.1" 200 801 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.076
+203.0.113.113 - - [18/Dec/2026:01:42:46 +0000] "GET /api/products/1784 HTTP/1.1" 200 3403 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.106
+203.0.113.8 - - [18/Dec/2026:01:42:49 +0000] "GET /api/users/1049 HTTP/1.1" 200 3765 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.075
+203.0.113.55 - - [18/Dec/2026:01:42:52 +0000] "GET / HTTP/1.1" 200 3861 "-" "curl/8.5.0" 0.054
+203.0.113.164 - - [18/Dec/2026:01:42:56 +0000] "GET /api/users/2141 HTTP/1.1" 200 667 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.037
+203.0.113.57 - - [18/Dec/2026:01:42:59 +0000] "GET /health HTTP/1.1" 200 2655 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.37 - - [18/Dec/2026:01:43:01 +0000] "POST /api/checkout HTTP/1.1" 200 1134 "-" "curl/8.5.0" 0.175
+203.0.113.179 - - [18/Dec/2026:01:43:05 +0000] "GET /api/users/2246 HTTP/1.1" 200 3189 "-" "curl/8.5.0" 0.033
+203.0.113.114 - - [18/Dec/2026:01:43:08 +0000] "GET /api/products/1791 HTTP/1.1" 200 2188 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.093
+203.0.113.46 - - [18/Dec/2026:01:43:09 +0000] "GET / HTTP/1.1" 200 1946 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.050
+203.0.113.106 - - [18/Dec/2026:01:43:09 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 4147 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.175
+203.0.113.79 - - [18/Dec/2026:01:43:10 +0000] "GET /api/products/1546 HTTP/1.1" 200 2182 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.139
+203.0.113.42 - - [18/Dec/2026:01:43:12 +0000] "GET / HTTP/1.1" 200 1210 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.080
+203.0.113.18 - - [18/Dec/2026:01:43:16 +0000] "GET / HTTP/1.1" 200 284 "-" "curl/8.5.0" 0.059
+203.0.113.2 - - [18/Dec/2026:01:43:16 +0000] "POST /api/checkout HTTP/1.1" 500 2458 "-" "curl/8.5.0" 0.107
+203.0.113.32 - - [18/Dec/2026:01:43:23 +0000] "GET / HTTP/1.1" 200 3513 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.047
+203.0.113.109 - - [18/Dec/2026:01:43:23 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2672 "-" "curl/8.5.0" 0.168
+203.0.113.74 - - [18/Dec/2026:01:43:26 +0000] "GET / HTTP/1.1" 200 2765 "-" "curl/8.5.0" 0.086
+203.0.113.120 - - [18/Dec/2026:01:43:29 +0000] "GET /api/products/1833 HTTP/1.1" 200 3519 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.172
+203.0.113.4 - - [18/Dec/2026:01:43:33 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2115 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.133
+203.0.113.18 - - [18/Dec/2026:01:43:35 +0000] "GET /favicon.ico HTTP/1.1" 404 4137 "-" "curl/8.5.0" 0.003
+203.0.113.62 - - [18/Dec/2026:01:43:37 +0000] "GET / HTTP/1.1" 200 2860 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.046
+203.0.113.53 - - [18/Dec/2026:01:43:37 +0000] "GET /api/users/1364 HTTP/1.1" 200 3362 "-" "curl/8.5.0" 0.081
+203.0.113.22 - - [18/Dec/2026:01:43:45 +0000] "GET /api/users/1147 HTTP/1.1" 200 2538 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.080
+203.0.113.141 - - [18/Dec/2026:01:43:46 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2570 "-" "curl/8.5.0" 0.149
+203.0.113.194 - - [18/Dec/2026:01:43:55 +0000] "GET /api/products/2351 HTTP/1.1" 200 943 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.140
+203.0.113.114 - - [18/Dec/2026:01:44:02 +0000] "GET / HTTP/1.1" 200 2401 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.060
+203.0.113.128 - - [18/Dec/2026:01:44:04 +0000] "GET /api/products/1889 HTTP/1.1" 200 1847 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.105
+203.0.113.135 - - [18/Dec/2026:01:44:08 +0000] "GET /api/users/1938 HTTP/1.1" 200 1082 "-" "curl/8.5.0" 0.083
+203.0.113.20 - - [18/Dec/2026:01:44:12 +0000] "GET /favicon.ico HTTP/1.1" 404 2713 "-" "curl/8.5.0" 0.002
+203.0.113.183 - - [18/Dec/2026:01:44:14 +0000] "GET /api/products/2274 HTTP/1.1" 200 3027 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.081
+203.0.113.26 - - [18/Dec/2026:01:44:17 +0000] "GET /health HTTP/1.1" 200 984 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.39 - - [18/Dec/2026:01:44:17 +0000] "GET /health HTTP/1.1" 200 1584 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.188 - - [18/Dec/2026:01:44:18 +0000] "GET /api/users/2309 HTTP/1.1" 200 1239 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.069
+203.0.113.72 - - [18/Dec/2026:01:44:18 +0000] "POST /api/checkout HTTP/1.1" 200 2881 "-" "curl/8.5.0" 0.239
+203.0.113.66 - - [18/Dec/2026:01:44:21 +0000] "GET /api/users/1455 HTTP/1.1" 200 1566 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.094
+203.0.113.23 - - [18/Dec/2026:01:44:21 +0000] "POST /api/checkout HTTP/1.1" 200 2094 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.276
+203.0.113.131 - - [18/Dec/2026:01:44:22 +0000] "GET / HTTP/1.1" 200 3511 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.038
+203.0.113.194 - - [18/Dec/2026:01:44:23 +0000] "GET /api/users/2351 HTTP/1.1" 200 1492 "-" "curl/8.5.0" 0.083
+203.0.113.92 - - [18/Dec/2026:01:44:23 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 630 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.144
+203.0.113.53 - - [18/Dec/2026:01:44:25 +0000] "GET /api/legacy/report HTTP/1.1" 200 2768 "-" "curl/8.5.0" 0.335
+203.0.113.78 - - [18/Dec/2026:01:44:30 +0000] "GET /api/users/1539 HTTP/1.1" 200 2446 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.120
+203.0.113.7 - - [18/Dec/2026:01:44:32 +0000] "GET /wp-login.php HTTP/1.1" 404 1936 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.007
+203.0.113.63 - - [18/Dec/2026:01:44:34 +0000] "GET / HTTP/1.1" 200 2292 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.036
+203.0.113.189 - - [18/Dec/2026:01:44:35 +0000] "GET / HTTP/1.1" 200 565 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.74 - - [18/Dec/2026:01:44:42 +0000] "POST /api/checkout HTTP/1.1" 200 2105 "-" "curl/8.5.0" 0.180
+203.0.113.29 - - [18/Dec/2026:01:44:43 +0000] "GET /api/users/1196 HTTP/1.1" 200 3926 "-" "curl/8.5.0" 0.087
+203.0.113.97 - - [18/Dec/2026:01:44:46 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1479 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.166
+203.0.113.152 - - [18/Dec/2026:01:44:47 +0000] "GET / HTTP/1.1" 200 3619 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.032
+203.0.113.59 - - [18/Dec/2026:01:44:49 +0000] "GET / HTTP/1.1" 200 4007 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.067
+203.0.113.197 - - [18/Dec/2026:01:44:50 +0000] "GET / HTTP/1.1" 200 1644 "-" "curl/8.5.0" 0.057
+203.0.113.116 - - [18/Dec/2026:01:44:51 +0000] "POST /api/checkout HTTP/1.1" 200 2106 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.225
+203.0.113.5 - - [18/Dec/2026:01:44:52 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2648 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.101
+203.0.113.148 - - [18/Dec/2026:01:44:56 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 354 "-" "curl/8.5.0" 0.185
+203.0.113.80 - - [18/Dec/2026:01:45:02 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2826 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.160
+203.0.113.92 - - [18/Dec/2026:01:45:06 +0000] "GET /api/products/1637 HTTP/1.1" 200 1258 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.077
+203.0.113.106 - - [18/Dec/2026:01:45:08 +0000] "POST /api/checkout HTTP/1.1" 200 900 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.182
+203.0.113.150 - - [18/Dec/2026:01:45:14 +0000] "GET / HTTP/1.1" 200 3850 "-" "curl/8.5.0" 0.085
+203.0.113.85 - - [18/Dec/2026:01:45:15 +0000] "GET /health HTTP/1.1" 200 2071 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.103 - - [18/Dec/2026:01:45:22 +0000] "GET / HTTP/1.1" 200 3004 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.184 - - [18/Dec/2026:01:45:26 +0000] "GET / HTTP/1.1" 200 3769 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.070
+203.0.113.98 - - [18/Dec/2026:01:45:29 +0000] "GET /api/products/1679 HTTP/1.1" 200 3888 "-" "curl/8.5.0" 0.147
+203.0.113.89 - - [18/Dec/2026:01:45:32 +0000] "GET /health HTTP/1.1" 200 1026 "-" "curl/8.5.0" 0.005
+203.0.113.121 - - [18/Dec/2026:01:45:36 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2184 "-" "curl/8.5.0" 0.074
+203.0.113.143 - - [18/Dec/2026:01:45:38 +0000] "GET / HTTP/1.1" 200 841 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.78 - - [18/Dec/2026:01:45:38 +0000] "GET / HTTP/1.1" 200 3862 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.047
+203.0.113.20 - - [18/Dec/2026:01:45:38 +0000] "GET /api/legacy/report HTTP/1.1" 200 4087 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.299
+203.0.113.123 - - [18/Dec/2026:01:45:39 +0000] "GET / HTTP/1.1" 200 2736 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.061
+203.0.113.18 - - [18/Dec/2026:01:45:46 +0000] "GET /api/users/1119 HTTP/1.1" 200 2341 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.086
+203.0.113.38 - - [18/Dec/2026:01:45:47 +0000] "GET /api/products/1259 HTTP/1.1" 200 4065 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.104
+203.0.113.200 - - [18/Dec/2026:01:45:48 +0000] "GET /api/products/2393 HTTP/1.1" 200 221 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.099
+203.0.113.16 - - [18/Dec/2026:01:45:49 +0000] "GET /health HTTP/1.1" 200 1848 "-" "curl/8.5.0" 0.003
+203.0.113.58 - - [18/Dec/2026:01:45:52 +0000] "GET /health HTTP/1.1" 200 2202 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.123 - - [18/Dec/2026:01:45:57 +0000] "GET /api/users/1854 HTTP/1.1" 200 1024 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.069
+203.0.113.119 - - [18/Dec/2026:01:45:57 +0000] "POST /api/checkout HTTP/1.1" 200 1421 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.192
+203.0.113.15 - - [18/Dec/2026:01:45:58 +0000] "GET / HTTP/1.1" 200 1655 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.049
+203.0.113.107 - - [18/Dec/2026:01:45:58 +0000] "GET /api/users/1742 HTTP/1.1" 200 785 "-" "curl/8.5.0" 0.059
+203.0.113.113 - - [18/Dec/2026:01:46:00 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2596 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.131
+203.0.113.34 - - [18/Dec/2026:01:46:03 +0000] "POST /api/checkout HTTP/1.1" 200 1057 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.161
+203.0.113.100 - - [18/Dec/2026:01:46:04 +0000] "GET /api/products/1693 HTTP/1.1" 200 2471 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.106
+203.0.113.138 - - [18/Dec/2026:01:46:06 +0000] "GET / HTTP/1.1" 200 485 "-" "curl/8.5.0" 0.041
+203.0.113.18 - - [18/Dec/2026:01:46:07 +0000] "GET /api/users/2519 HTTP/1.1" 200 1825 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.088
+203.0.113.153 - - [18/Dec/2026:01:46:14 +0000] "GET /api/users/2064 HTTP/1.1" 200 3913 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.126 - - [18/Dec/2026:01:46:19 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1614 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.160
+203.0.113.26 - - [18/Dec/2026:01:46:21 +0000] "GET / HTTP/1.1" 200 2135 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.032
+203.0.113.40 - - [18/Dec/2026:01:46:21 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2462 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.155
+203.0.113.49 - - [18/Dec/2026:01:46:26 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 4097 "-" "curl/8.5.0" 0.124
+203.0.113.11 - - [18/Dec/2026:01:46:26 +0000] "GET /favicon.ico HTTP/1.1" 404 1770 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.156 - - [18/Dec/2026:01:46:27 +0000] "GET /api/users/2085 HTTP/1.1" 200 702 "-" "curl/8.5.0" 0.033
+203.0.113.163 - - [18/Dec/2026:01:46:28 +0000] "GET / HTTP/1.1" 200 3805 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.041
+203.0.113.31 - - [18/Dec/2026:01:46:31 +0000] "GET /api/users/1210 HTTP/1.1" 200 3927 "-" "curl/8.5.0" 0.057
+203.0.113.52 - - [18/Dec/2026:01:46:37 +0000] "GET / HTTP/1.1" 200 843 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.058
+203.0.113.155 - - [18/Dec/2026:01:46:38 +0000] "GET / HTTP/1.1" 200 1694 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.035
+203.0.113.143 - - [18/Dec/2026:01:46:45 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 4198 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.145
+203.0.113.71 - - [18/Dec/2026:01:47:00 +0000] "GET /health HTTP/1.1" 200 2893 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.002
+203.0.113.32 - - [18/Dec/2026:01:47:06 +0000] "POST /api/checkout HTTP/1.1" 200 3205 "-" "curl/8.5.0" 0.295
+203.0.113.4 - - [18/Dec/2026:01:47:13 +0000] "GET /api/users/2421 HTTP/1.1" 200 534 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.090
+203.0.113.80 - - [18/Dec/2026:01:47:13 +0000] "POST /api/checkout HTTP/1.1" 200 3132 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.271
+203.0.113.18 - - [18/Dec/2026:01:47:14 +0000] "GET /api/products/1119 HTTP/1.1" 200 4034 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.081
+203.0.113.48 - - [18/Dec/2026:01:47:16 +0000] "GET /health HTTP/1.1" 200 1071 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.70 - - [18/Dec/2026:01:47:19 +0000] "GET /health HTTP/1.1" 200 4187 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.92 - - [18/Dec/2026:01:47:20 +0000] "POST /api/checkout HTTP/1.1" 200 2552 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.096
+203.0.113.7 - - [18/Dec/2026:01:47:26 +0000] "GET /api/products/1042 HTTP/1.1" 200 3358 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.139
+203.0.113.56 - - [18/Dec/2026:01:47:26 +0000] "GET /health HTTP/1.1" 200 2245 "-" "curl/8.5.0" 0.007
+203.0.113.10 - - [18/Dec/2026:01:47:32 +0000] "GET / HTTP/1.1" 200 266 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.062
+203.0.113.61 - - [18/Dec/2026:01:47:44 +0000] "GET /api/users/1420 HTTP/1.1" 200 3091 "-" "curl/8.5.0" 0.109
+203.0.113.11 - - [18/Dec/2026:01:47:47 +0000] "GET / HTTP/1.1" 200 620 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.028
+203.0.113.59 - - [18/Dec/2026:01:47:55 +0000] "GET /api/legacy/report HTTP/1.1" 200 988 "-" "curl/8.5.0" 0.199
+203.0.113.23 - - [18/Dec/2026:01:47:56 +0000] "GET /api/products/1154 HTTP/1.1" 200 463 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.58 - - [18/Dec/2026:01:47:58 +0000] "GET / HTTP/1.1" 200 949 "-" "curl/8.5.0" 0.054
+203.0.113.133 - - [18/Dec/2026:01:48:02 +0000] "GET / HTTP/1.1" 200 3430 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.116 - - [18/Dec/2026:01:48:03 +0000] "GET / HTTP/1.1" 200 899 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.062
+203.0.113.130 - - [18/Dec/2026:01:48:07 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1665 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.126
+203.0.113.37 - - [18/Dec/2026:01:48:08 +0000] "GET /api/users/2652 HTTP/1.1" 200 3844 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.085
+203.0.113.146 - - [18/Dec/2026:01:48:17 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 323 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.118
+203.0.113.196 - - [18/Dec/2026:01:48:18 +0000] "GET /api/users/2365 HTTP/1.1" 200 1027 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.104
+203.0.113.132 - - [18/Dec/2026:01:48:19 +0000] "GET /api/products/1917 HTTP/1.1" 200 3638 "-" "curl/8.5.0" 0.099
+203.0.113.57 - - [18/Dec/2026:01:48:20 +0000] "GET / HTTP/1.1" 200 1885 "-" "curl/8.5.0" 0.053
+203.0.113.141 - - [18/Dec/2026:01:48:21 +0000] "GET /api/users/1980 HTTP/1.1" 200 2385 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.084
+203.0.113.81 - - [18/Dec/2026:01:48:21 +0000] "POST /api/checkout HTTP/1.1" 200 316 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.115
+203.0.113.99 - - [18/Dec/2026:01:48:24 +0000] "POST /api/checkout HTTP/1.1" 200 4092 "-" "curl/8.5.0" 0.145
+203.0.113.103 - - [18/Dec/2026:01:48:26 +0000] "GET /api/users/1714 HTTP/1.1" 200 1532 "-" "curl/8.5.0" 0.098
+203.0.113.47 - - [18/Dec/2026:01:48:28 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3558 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.128
+203.0.113.178 - - [18/Dec/2026:01:48:28 +0000] "GET /api/products/2239 HTTP/1.1" 200 3269 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.111
+203.0.113.34 - - [18/Dec/2026:01:48:29 +0000] "GET /api/legacy/report HTTP/1.1" 200 2909 "-" "curl/8.5.0" 0.365
+203.0.113.1 - - [18/Dec/2026:01:48:30 +0000] "GET / HTTP/1.1" 200 2339 "-" "curl/8.5.0" 0.035
+203.0.113.79 - - [18/Dec/2026:01:48:31 +0000] "GET / HTTP/1.1" 200 1910 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.045
+203.0.113.7 - - [18/Dec/2026:01:48:31 +0000] "GET /api/legacy/report HTTP/1.1" 200 1846 "-" "curl/8.5.0" 0.328
+203.0.113.133 - - [18/Dec/2026:01:48:34 +0000] "GET /api/products/1924 HTTP/1.1" 200 369 "-" "curl/8.5.0" 0.102
+203.0.113.18 - - [18/Dec/2026:01:48:35 +0000] "GET /api/legacy/report HTTP/1.1" 200 3952 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.325
+203.0.113.114 - - [18/Dec/2026:01:48:36 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2322 "-" "curl/8.5.0" 0.154
+203.0.113.34 - - [18/Dec/2026:01:48:39 +0000] "GET / HTTP/1.1" 200 2909 "-" "curl/8.5.0" 0.067
+203.0.113.122 - - [18/Dec/2026:01:48:47 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 982 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.136
+203.0.113.102 - - [18/Dec/2026:01:48:50 +0000] "GET / HTTP/1.1" 200 2801 "-" "curl/8.5.0" 0.076
+203.0.113.192 - - [18/Dec/2026:01:48:51 +0000] "GET /api/users/2337 HTTP/1.1" 200 4120 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.073
+203.0.113.82 - - [18/Dec/2026:01:48:52 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3293 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.142
+203.0.113.134 - - [18/Dec/2026:01:48:57 +0000] "GET /api/users/1931 HTTP/1.1" 200 1467 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.046
+203.0.113.20 - - [18/Dec/2026:01:49:01 +0000] "POST /api/checkout HTTP/1.1" 200 2271 "-" "curl/8.5.0" 0.344
+203.0.113.196 - - [18/Dec/2026:01:49:05 +0000] "GET / HTTP/1.1" 200 1105 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.056
+203.0.113.21 - - [18/Dec/2026:01:49:11 +0000] "GET / HTTP/1.1" 200 1311 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.080
+203.0.113.130 - - [18/Dec/2026:01:49:12 +0000] "GET /api/products/1903 HTTP/1.1" 200 517 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.052
+203.0.113.138 - - [18/Dec/2026:01:49:18 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3966 "-" "curl/8.5.0" 0.166
+203.0.113.70 - - [18/Dec/2026:01:49:21 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2547 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.14 - - [18/Dec/2026:01:49:30 +0000] "GET /favicon.ico HTTP/1.1" 404 1727 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.48 - - [18/Dec/2026:01:49:33 +0000] "GET /api/legacy/report HTTP/1.1" 200 964 "-" "curl/8.5.0" 0.323
+203.0.113.29 - - [18/Dec/2026:01:49:34 +0000] "GET /health HTTP/1.1" 200 2168 "-" "curl/8.5.0" 0.007
+203.0.113.158 - - [18/Dec/2026:01:49:35 +0000] "GET / HTTP/1.1" 200 226 "-" "curl/8.5.0" 0.062
+203.0.113.7 - - [18/Dec/2026:01:49:35 +0000] "GET /api/users/2442 HTTP/1.1" 200 387 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.094
+203.0.113.16 - - [18/Dec/2026:01:49:38 +0000] "GET /api/products/1105 HTTP/1.1" 200 2639 "-" "curl/8.5.0" 0.125
+203.0.113.85 - - [18/Dec/2026:01:49:39 +0000] "GET / HTTP/1.1" 200 2427 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.060
+203.0.113.21 - - [18/Dec/2026:01:49:41 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 2556 "-" "curl/8.5.0" 0.171
+203.0.113.111 - - [18/Dec/2026:01:49:48 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 1897 "-" "curl/8.5.0" 0.137
+203.0.113.22 - - [18/Dec/2026:01:49:49 +0000] "POST /api/checkout HTTP/1.1" 200 610 "-" "curl/8.5.0" 0.213
+203.0.113.57 - - [18/Dec/2026:01:49:52 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3418 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.164
+203.0.113.15 - - [18/Dec/2026:01:49:55 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 3368 "-" "curl/8.5.0" 0.073
+203.0.113.131 - - [18/Dec/2026:01:49:57 +0000] "GET /api/users/1910 HTTP/1.1" 200 857 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.074
+203.0.113.4 - - [18/Dec/2026:01:50:01 +0000] "GET /favicon.ico HTTP/1.1" 404 3857 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.002
+203.0.113.5 - - [18/Dec/2026:01:50:05 +0000] "GET /api/products/1028 HTTP/1.1" 200 3560 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.116
+203.0.113.119 - - [18/Dec/2026:01:50:06 +0000] "GET / HTTP/1.1" 200 1481 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.044
+203.0.113.11 - - [18/Dec/2026:01:50:07 +0000] "POST /api/checkout HTTP/1.1" 200 3147 "-" "curl/8.5.0" 0.151
+203.0.113.13 - - [18/Dec/2026:01:50:07 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1024 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.091
+203.0.113.75 - - [18/Dec/2026:01:50:13 +0000] "GET / HTTP/1.1" 200 1548 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.78 - - [18/Dec/2026:01:50:14 +0000] "GET /api/products/1539 HTTP/1.1" 200 4181 "-" "curl/8.5.0" 0.140
+203.0.113.100 - - [18/Dec/2026:01:50:20 +0000] "GET / HTTP/1.1" 200 412 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.048
+203.0.113.189 - - [18/Dec/2026:01:50:20 +0000] "GET /api/users/2316 HTTP/1.1" 200 2412 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.070
+203.0.113.121 - - [18/Dec/2026:01:50:21 +0000] "GET / HTTP/1.1" 200 209 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.070
+203.0.113.79 - - [18/Dec/2026:01:50:24 +0000] "GET /health HTTP/1.1" 200 3592 "-" "curl/8.5.0" 0.004
+203.0.113.20 - - [18/Dec/2026:01:50:25 +0000] "GET /api/users/2533 HTTP/1.1" 200 293 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.098
+203.0.113.113 - - [18/Dec/2026:01:50:33 +0000] "POST /api/checkout HTTP/1.1" 200 3643 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.299
+203.0.113.20 - - [18/Dec/2026:01:50:35 +0000] "GET /api/users/1133 HTTP/1.1" 200 2460 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.081
+203.0.113.175 - - [18/Dec/2026:01:50:38 +0000] "GET /api/products/2218 HTTP/1.1" 200 3129 "-" "curl/8.5.0" 0.102
+203.0.113.50 - - [18/Dec/2026:01:50:42 +0000] "GET /api/users/2743 HTTP/1.1" 200 828 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.093
+203.0.113.66 - - [18/Dec/2026:01:50:43 +0000] "GET /health HTTP/1.1" 200 2361 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.81 - - [18/Dec/2026:01:50:45 +0000] "GET /health HTTP/1.1" 200 3032 "-" "curl/8.5.0" 0.004
+203.0.113.156 - - [18/Dec/2026:01:50:50 +0000] "GET / HTTP/1.1" 200 3123 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.049
+203.0.113.7 - - [18/Dec/2026:01:50:52 +0000] "GET / HTTP/1.1" 200 1443 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.057
+203.0.113.5 - - [18/Dec/2026:01:50:53 +0000] "GET /api/legacy/report HTTP/1.1" 200 1716 "-" "curl/8.5.0" 0.295
+203.0.113.150 - - [18/Dec/2026:01:50:59 +0000] "GET /api/products/2043 HTTP/1.1" 200 1808 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.157
+203.0.113.130 - - [18/Dec/2026:01:51:03 +0000] "GET /api/users/1903 HTTP/1.1" 200 2087 "-" "curl/8.5.0" 0.073
+203.0.113.182 - - [18/Dec/2026:01:51:07 +0000] "GET /api/products/2267 HTTP/1.1" 200 296 "-" "curl/8.5.0" 0.180
+203.0.113.96 - - [18/Dec/2026:01:51:07 +0000] "GET /health HTTP/1.1" 200 1449 "-" "curl/8.5.0" 0.004
+203.0.113.10 - - [18/Dec/2026:01:51:09 +0000] "GET / HTTP/1.1" 200 391 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.053
+203.0.113.49 - - [18/Dec/2026:01:51:12 +0000] "GET /api/users/1336 HTTP/1.1" 200 1132 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.114
+203.0.113.36 - - [18/Dec/2026:01:51:14 +0000] "GET / HTTP/1.1" 200 2589 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.028
+203.0.113.100 - - [18/Dec/2026:01:51:15 +0000] "GET /api/users/1693 HTTP/1.1" 200 2705 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.068
+203.0.113.42 - - [18/Dec/2026:01:51:15 +0000] "GET /api/users/2687 HTTP/1.1" 200 2579 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.084
+203.0.113.80 - - [18/Dec/2026:01:51:18 +0000] "GET /api/users/1553 HTTP/1.1" 200 1971 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.078
+203.0.113.174 - - [18/Dec/2026:01:51:19 +0000] "GET /api/products/2211 HTTP/1.1" 200 1985 "-" "curl/8.5.0" 0.135
+203.0.113.133 - - [18/Dec/2026:01:51:23 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 3569 "-" "curl/8.5.0" 0.146
+203.0.113.42 - - [18/Dec/2026:01:51:24 +0000] "GET /api/legacy/report HTTP/1.1" 200 3920 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.457
+203.0.113.163 - - [18/Dec/2026:01:51:25 +0000] "GET /api/products/2134 HTTP/1.1" 200 3224 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.097
+203.0.113.30 - - [18/Dec/2026:01:51:27 +0000] "GET / HTTP/1.1" 200 2779 "-" "curl/8.5.0" 0.063
+203.0.113.46 - - [18/Dec/2026:01:51:29 +0000] "GET /api/search?q=shoes&page=1 HTTP/1.1" 200 3879 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.157
+203.0.113.155 - - [18/Dec/2026:01:51:29 +0000] "GET /api/products/2078 HTTP/1.1" 200 1039 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.115
+203.0.113.27 - - [18/Dec/2026:01:51:30 +0000] "GET / HTTP/1.1" 200 511 "-" "curl/8.5.0" 0.075
+203.0.113.166 - - [18/Dec/2026:01:51:32 +0000] "GET / HTTP/1.1" 200 624 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.050
+203.0.113.59 - - [18/Dec/2026:01:51:41 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1662 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.186
+203.0.113.112 - - [18/Dec/2026:01:51:41 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 1168 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.173
+203.0.113.70 - - [18/Dec/2026:01:51:43 +0000] "GET / HTTP/1.1" 200 1209 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.069
+203.0.113.87 - - [18/Dec/2026:01:51:48 +0000] "POST /api/checkout HTTP/1.1" 200 2372 "-" "curl/8.5.0" 0.188
+203.0.113.6 - - [18/Dec/2026:01:51:49 +0000] "GET /favicon.ico HTTP/1.1" 404 2014 "-" "curl/8.5.0" 0.003
+203.0.113.66 - - [18/Dec/2026:01:51:51 +0000] "POST /api/checkout HTTP/1.1" 200 2669 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.258
+203.0.113.77 - - [18/Dec/2026:01:51:57 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 314 "-" "curl/8.5.0" 0.101
+203.0.113.95 - - [18/Dec/2026:01:51:59 +0000] "GET / HTTP/1.1" 200 385 "-" "curl/8.5.0" 0.080
+203.0.113.164 - - [18/Dec/2026:01:52:08 +0000] "GET / HTTP/1.1" 200 1141 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.042
+203.0.113.3 - - [18/Dec/2026:01:52:08 +0000] "GET /health HTTP/1.1" 200 1205 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.44 - - [18/Dec/2026:01:52:09 +0000] "GET / HTTP/1.1" 200 1451 "-" "curl/8.5.0" 0.055
+203.0.113.118 - - [18/Dec/2026:01:52:14 +0000] "GET /api/users/1819 HTTP/1.1" 200 4140 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.062
+203.0.113.17 - - [18/Dec/2026:01:52:17 +0000] "GET / HTTP/1.1" 200 1767 "-" "curl/8.5.0" 0.043
+203.0.113.41 - - [18/Dec/2026:01:52:17 +0000] "GET /health HTTP/1.1" 200 2531 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.38 - - [18/Dec/2026:01:52:18 +0000] "GET /api/legacy/report HTTP/1.1" 200 1939 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.213
+203.0.113.15 - - [18/Dec/2026:01:52:20 +0000] "GET /wp-login.php HTTP/1.1" 404 3038 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.011
+203.0.113.107 - - [18/Dec/2026:01:52:25 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 270 "-" "curl/8.5.0" 0.135
+203.0.113.134 - - [18/Dec/2026:01:52:29 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2185 "-" "curl/8.5.0" 0.096
+203.0.113.100 - - [18/Dec/2026:01:52:29 +0000] "GET /health HTTP/1.1" 200 2464 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.6 - - [18/Dec/2026:01:52:33 +0000] "GET /api/legacy/report HTTP/1.1" 200 1251 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.282
+203.0.113.152 - - [18/Dec/2026:01:52:35 +0000] "GET /api/users/2057 HTTP/1.1" 200 508 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.030
+203.0.113.37 - - [18/Dec/2026:01:52:36 +0000] "GET /api/legacy/report HTTP/1.1" 200 2138 "-" "curl/8.5.0" 0.349
+203.0.113.37 - - [18/Dec/2026:01:52:41 +0000] "GET /health HTTP/1.1" 200 2979 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.188 - - [18/Dec/2026:01:52:43 +0000] "GET /api/products/2309 HTTP/1.1" 200 975 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.101
+203.0.113.76 - - [18/Dec/2026:01:52:47 +0000] "GET / HTTP/1.1" 200 479 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.059
+203.0.113.197 - - [18/Dec/2026:01:52:47 +0000] "GET /api/users/2372 HTTP/1.1" 200 3003 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.17 - - [18/Dec/2026:01:52:47 +0000] "GET /favicon.ico HTTP/1.1" 404 2498 "-" "curl/8.5.0" 0.003
+203.0.113.95 - - [18/Dec/2026:01:52:51 +0000] "GET /api/products/1658 HTTP/1.1" 200 279 "-" "curl/8.5.0" 0.137
+203.0.113.86 - - [18/Dec/2026:01:52:55 +0000] "GET /api/users/1595 HTTP/1.1" 200 3404 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.101
+203.0.113.99 - - [18/Dec/2026:01:53:03 +0000] "GET / HTTP/1.1" 200 2872 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.073
+203.0.113.101 - - [18/Dec/2026:01:53:05 +0000] "POST /api/checkout HTTP/1.1" 200 1925 "-" "curl/8.5.0" 0.161
+203.0.113.62 - - [18/Dec/2026:01:53:09 +0000] "GET / HTTP/1.1" 200 3139 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.143 - - [18/Dec/2026:01:53:12 +0000] "GET /api/users/1994 HTTP/1.1" 200 3473 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.101
+203.0.113.44 - - [18/Dec/2026:01:53:12 +0000] "GET /api/users/2701 HTTP/1.1" 200 3325 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.072
+203.0.113.74 - - [18/Dec/2026:01:53:16 +0000] "GET /health HTTP/1.1" 200 3611 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.004
+203.0.113.7 - - [18/Dec/2026:01:53:19 +0000] "POST /api/checkout HTTP/1.1" 200 3976 "-" "curl/8.5.0" 0.279
+203.0.113.199 - - [18/Dec/2026:01:53:22 +0000] "GET /api/products/2386 HTTP/1.1" 200 2017 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.078
+203.0.113.97 - - [18/Dec/2026:01:53:26 +0000] "GET /api/users/1672 HTTP/1.1" 200 1444 "-" "curl/8.5.0" 0.078
+203.0.113.139 - - [18/Dec/2026:01:53:29 +0000] "GET /api/users/1966 HTTP/1.1" 200 1881 "-" "curl/8.5.0" 0.094
+203.0.113.96 - - [18/Dec/2026:01:53:33 +0000] "GET / HTTP/1.1" 200 632 "-" "curl/8.5.0" 0.052
+203.0.113.31 - - [18/Dec/2026:01:53:39 +0000] "GET /api/products/1210 HTTP/1.1" 200 3135 "-" "curl/8.5.0" 0.098
+203.0.113.95 - - [18/Dec/2026:01:53:40 +0000] "GET /api/users/1658 HTTP/1.1" 200 1197 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.100
+203.0.113.42 - - [18/Dec/2026:01:53:45 +0000] "GET /health HTTP/1.1" 200 720 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.006
+203.0.113.167 - - [18/Dec/2026:01:53:46 +0000] "GET /api/users/2162 HTTP/1.1" 200 3876 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.086
+203.0.113.27 - - [18/Dec/2026:01:53:48 +0000] "GET /api/users/2582 HTTP/1.1" 200 626 "-" "curl/8.5.0" 0.079
+203.0.113.16 - - [18/Dec/2026:01:53:51 +0000] "GET / HTTP/1.1" 200 215 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.045
+203.0.113.110 - - [18/Dec/2026:01:53:52 +0000] "GET /api/users/1763 HTTP/1.1" 200 2057 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.091
+203.0.113.171 - - [18/Dec/2026:01:53:53 +0000] "GET /api/products/2190 HTTP/1.1" 200 2238 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.099
+203.0.113.60 - - [18/Dec/2026:01:53:57 +0000] "GET / HTTP/1.1" 200 1225 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.080
+203.0.113.23 - - [18/Dec/2026:01:54:00 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 2916 "-" "curl/8.5.0" 0.135
+203.0.113.11 - - [18/Dec/2026:01:54:04 +0000] "GET /api/legacy/report HTTP/1.1" 200 1750 "-" "curl/8.5.0" 0.365
+203.0.113.74 - - [18/Dec/2026:01:54:06 +0000] "GET /api/products/1511 HTTP/1.1" 200 3546 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.112
+203.0.113.140 - - [18/Dec/2026:01:54:07 +0000] "GET /api/users/1973 HTTP/1.1" 200 1091 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.106
+203.0.113.5 - - [18/Dec/2026:01:54:08 +0000] "POST /api/checkout HTTP/1.1" 200 355 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.267
+203.0.113.50 - - [18/Dec/2026:01:54:09 +0000] "GET /health HTTP/1.1" 200 2490 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.52 - - [18/Dec/2026:01:54:15 +0000] "GET /health HTTP/1.1" 200 2814 "-" "curl/8.5.0" 0.004
+203.0.113.111 - - [18/Dec/2026:01:54:16 +0000] "GET / HTTP/1.1" 200 3266 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.070
+203.0.113.35 - - [18/Dec/2026:01:54:23 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 710 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.155
+203.0.113.198 - - [18/Dec/2026:01:54:24 +0000] "GET /api/users/2379 HTTP/1.1" 200 2651 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.058
+203.0.113.107 - - [18/Dec/2026:01:54:33 +0000] "POST /api/checkout HTTP/1.1" 200 3132 "-" "curl/8.5.0" 0.160
+203.0.113.138 - - [18/Dec/2026:01:54:37 +0000] "GET /api/users/1959 HTTP/1.1" 200 3807 "-" "curl/8.5.0" 0.107
+203.0.113.91 - - [18/Dec/2026:01:54:37 +0000] "POST /api/checkout HTTP/1.1" 200 1070 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.340
+203.0.113.9 - - [18/Dec/2026:01:54:41 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1334 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.192
+203.0.113.25 - - [18/Dec/2026:01:54:43 +0000] "GET / HTTP/1.1" 200 321 "-" "curl/8.5.0" 0.044
+203.0.113.83 - - [18/Dec/2026:01:54:48 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 478 "-" "curl/8.5.0" 0.099
+203.0.113.57 - - [18/Dec/2026:01:54:48 +0000] "GET /api/products/1392 HTTP/1.1" 200 360 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.108
+203.0.113.99 - - [18/Dec/2026:01:54:55 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 2166 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.146
+203.0.113.67 - - [18/Dec/2026:01:54:58 +0000] "GET / HTTP/1.1" 200 1598 "-" "curl/8.5.0" 0.069
+203.0.113.59 - - [18/Dec/2026:01:55:01 +0000] "GET /health HTTP/1.1" 200 3260 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.49 - - [18/Dec/2026:01:55:03 +0000] "GET /api/legacy/report HTTP/1.1" 200 3885 "-" "curl/8.5.0" 0.347
+203.0.113.13 - - [18/Dec/2026:01:55:05 +0000] "GET /health HTTP/1.1" 200 2380 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.006
+203.0.113.94 - - [18/Dec/2026:01:55:06 +0000] "GET / HTTP/1.1" 200 3999 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.54 - - [18/Dec/2026:01:55:16 +0000] "GET /api/legacy/report HTTP/1.1" 200 1759 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.294
+203.0.113.60 - - [18/Dec/2026:01:55:20 +0000] "GET /api/products/1413 HTTP/1.1" 200 1944 "-" "curl/8.5.0" 0.088
+203.0.113.41 - - [18/Dec/2026:01:55:22 +0000] "GET / HTTP/1.1" 200 3588 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.055
+203.0.113.57 - - [18/Dec/2026:01:55:31 +0000] "GET / HTTP/1.1" 200 3287 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.058
+203.0.113.118 - - [18/Dec/2026:01:55:33 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 316 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.157
+203.0.113.191 - - [18/Dec/2026:01:55:38 +0000] "GET /api/users/2330 HTTP/1.1" 200 567 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.124 - - [18/Dec/2026:01:55:39 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1922 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.187
+203.0.113.45 - - [18/Dec/2026:01:55:39 +0000] "GET /api/legacy/report HTTP/1.1" 200 3024 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.421
+203.0.113.95 - - [18/Dec/2026:01:55:41 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 385 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.108
+203.0.113.8 - - [18/Dec/2026:01:55:44 +0000] "GET / HTTP/1.1" 200 3608 "-" "curl/8.5.0" 0.056
+203.0.113.55 - - [18/Dec/2026:01:55:44 +0000] "GET /api/legacy/report HTTP/1.1" 200 1295 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.261
+203.0.113.70 - - [18/Dec/2026:01:55:48 +0000] "GET /api/products/1483 HTTP/1.1" 200 3461 "-" "curl/8.5.0" 0.098
+203.0.113.90 - - [18/Dec/2026:01:55:53 +0000] "GET /api/products/1623 HTTP/1.1" 200 856 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.131
+203.0.113.55 - - [18/Dec/2026:01:56:06 +0000] "POST /api/checkout HTTP/1.1" 200 1874 "-" "curl/8.5.0" 0.226
+203.0.113.60 - - [18/Dec/2026:01:56:08 +0000] "GET /api/legacy/report HTTP/1.1" 200 1676 "-" "curl/8.5.0" 0.268
+203.0.113.9 - - [18/Dec/2026:01:56:10 +0000] "GET /health HTTP/1.1" 200 2664 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.9 - - [18/Dec/2026:01:56:11 +0000] "GET /api/users/1056 HTTP/1.1" 200 1929 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.102
+203.0.113.187 - - [18/Dec/2026:01:56:17 +0000] "GET /api/users/2302 HTTP/1.1" 200 3977 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.028
+203.0.113.82 - - [18/Dec/2026:01:56:20 +0000] "POST /api/checkout HTTP/1.1" 200 2466 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.221
+203.0.113.98 - - [18/Dec/2026:01:56:22 +0000] "GET /api/users/1679 HTTP/1.1" 200 1193 "-" "curl/8.5.0" 0.055
+203.0.113.173 - - [18/Dec/2026:01:56:28 +0000] "GET / HTTP/1.1" 200 2248 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.074
+203.0.113.4 - - [18/Dec/2026:01:56:29 +0000] "GET / HTTP/1.1" 200 1742 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.055
+203.0.113.200 - - [18/Dec/2026:01:56:34 +0000] "GET /api/users/2393 HTTP/1.1" 200 2562 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.062
+203.0.113.177 - - [18/Dec/2026:01:56:37 +0000] "GET /api/users/2232 HTTP/1.1" 200 3927 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.088
+203.0.113.126 - - [18/Dec/2026:01:56:39 +0000] "GET /api/users/1875 HTTP/1.1" 200 3748 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.059
+203.0.113.50 - - [18/Dec/2026:01:56:42 +0000] "GET /api/users/1343 HTTP/1.1" 200 867 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.075
+203.0.113.81 - - [18/Dec/2026:01:56:43 +0000] "GET / HTTP/1.1" 200 1119 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.051
+203.0.113.167 - - [18/Dec/2026:01:56:50 +0000] "GET / HTTP/1.1" 200 879 "-" "curl/8.5.0" 0.060
+203.0.113.16 - - [18/Dec/2026:01:56:51 +0000] "POST /api/checkout HTTP/1.1" 200 2742 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.334
+203.0.113.195 - - [18/Dec/2026:01:56:53 +0000] "GET /api/users/2358 HTTP/1.1" 200 4135 "-" "curl/8.5.0" 0.105
+203.0.113.125 - - [18/Dec/2026:01:56:59 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 1205 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.144
+203.0.113.53 - - [18/Dec/2026:01:57:02 +0000] "GET /api/search?q=shoes&page=3 HTTP/1.1" 200 1502 "-" "curl/8.5.0" 0.131
+203.0.113.75 - - [18/Dec/2026:01:57:03 +0000] "GET /api/users/1518 HTTP/1.1" 200 861 "-" "curl/8.5.0" 0.081
+203.0.113.35 - - [18/Dec/2026:01:57:03 +0000] "GET /api/users/2638 HTTP/1.1" 200 244 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.063
+203.0.113.87 - - [18/Dec/2026:01:57:07 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3450 "-" "curl/8.5.0" 0.105
+203.0.113.125 - - [18/Dec/2026:01:57:09 +0000] "GET /api/products/1868 HTTP/1.1" 200 2881 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.125
+203.0.113.136 - - [18/Dec/2026:01:57:15 +0000] "GET /api/products/1945 HTTP/1.1" 200 2822 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.110
+203.0.113.28 - - [18/Dec/2026:01:57:18 +0000] "GET /api/users/2589 HTTP/1.1" 200 2531 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.068
+203.0.113.9 - - [18/Dec/2026:01:57:21 +0000] "GET /api/users/2456 HTTP/1.1" 200 4095 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.091
+203.0.113.127 - - [18/Dec/2026:01:57:23 +0000] "GET / HTTP/1.1" 200 1781 "-" "curl/8.5.0" 0.075
+203.0.113.198 - - [18/Dec/2026:01:57:24 +0000] "GET /api/products/2379 HTTP/1.1" 200 1609 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.097
+203.0.113.19 - - [18/Dec/2026:01:57:24 +0000] "GET /health HTTP/1.1" 200 3105 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.21 - - [18/Dec/2026:01:57:28 +0000] "POST /api/checkout HTTP/1.1" 200 3704 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.228
+203.0.113.86 - - [18/Dec/2026:01:57:37 +0000] "GET / HTTP/1.1" 200 3510 "-" "curl/8.5.0" 0.058
+203.0.113.128 - - [18/Dec/2026:01:57:39 +0000] "GET /api/users/1889 HTTP/1.1" 200 687 "-" "curl/8.5.0" 0.092
+203.0.113.86 - - [18/Dec/2026:01:57:45 +0000] "GET /health HTTP/1.1" 200 813 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.005
+203.0.113.47 - - [18/Dec/2026:01:57:47 +0000] "POST /api/checkout HTTP/1.1" 200 2597 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.235
+203.0.113.13 - - [18/Dec/2026:01:57:48 +0000] "GET /api/users/2484 HTTP/1.1" 200 1197 "-" "curl/8.5.0" 0.142
+203.0.113.83 - - [18/Dec/2026:01:57:56 +0000] "GET /api/products/1574 HTTP/1.1" 200 3155 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.107
+203.0.113.82 - - [18/Dec/2026:01:57:59 +0000] "GET / HTTP/1.1" 200 2666 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.079
+203.0.113.61 - - [18/Dec/2026:01:58:03 +0000] "POST /api/checkout HTTP/1.1" 200 1861 "-" "curl/8.5.0" 0.234
+203.0.113.3 - - [18/Dec/2026:01:58:22 +0000] "GET /api/users/2414 HTTP/1.1" 200 3460 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.097
+203.0.113.14 - - [18/Dec/2026:01:58:26 +0000] "GET /api/products/1091 HTTP/1.1" 200 1662 "-" "curl/8.5.0" 0.086
+203.0.113.90 - - [18/Dec/2026:01:58:32 +0000] "GET /api/users/1623 HTTP/1.1" 200 1614 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.079
+203.0.113.25 - - [18/Dec/2026:01:58:33 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 922 "-" "curl/8.5.0" 0.183
+203.0.113.20 - - [18/Dec/2026:01:58:34 +0000] "GET / HTTP/1.1" 200 910 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.050
+203.0.113.94 - - [18/Dec/2026:01:58:35 +0000] "GET /health HTTP/1.1" 200 2356 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.002
+203.0.113.115 - - [18/Dec/2026:01:58:39 +0000] "POST /api/checkout HTTP/1.1" 200 1145 "-" "curl/8.5.0" 0.222
+203.0.113.41 - - [18/Dec/2026:01:58:40 +0000] "POST /api/checkout HTTP/1.1" 200 1924 "-" "curl/8.5.0" 0.202
+203.0.113.136 - - [18/Dec/2026:01:58:42 +0000] "GET / HTTP/1.1" 200 3748 "-" "curl/8.5.0" 0.053
+203.0.113.54 - - [18/Dec/2026:01:58:45 +0000] "GET /health HTTP/1.1" 200 724 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.005
+203.0.113.146 - - [18/Dec/2026:01:58:46 +0000] "GET /api/products/2015 HTTP/1.1" 200 1161 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.125
+203.0.113.183 - - [18/Dec/2026:01:58:47 +0000] "GET / HTTP/1.1" 200 432 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.066
+203.0.113.43 - - [18/Dec/2026:01:58:50 +0000] "GET /api/users/1294 HTTP/1.1" 200 2754 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.066
+203.0.113.10 - - [18/Dec/2026:01:58:51 +0000] "GET /favicon.ico HTTP/1.1" 404 1626 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.003
+203.0.113.20 - - [18/Dec/2026:01:58:52 +0000] "GET /api/search?q=shoes&page=5 HTTP/1.1" 200 2118 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.150
+203.0.113.17 - - [18/Dec/2026:01:58:53 +0000] "GET / HTTP/1.1" 200 3680 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.054
+203.0.113.30 - - [18/Dec/2026:01:58:53 +0000] "POST /api/checkout HTTP/1.1" 200 277 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.228
+203.0.113.93 - - [18/Dec/2026:01:58:53 +0000] "GET /api/products/1644 HTTP/1.1" 200 4170 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.099
+203.0.113.31 - - [18/Dec/2026:01:58:58 +0000] "GET /api/legacy/report HTTP/1.1" 200 1610 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.182
+203.0.113.29 - - [18/Dec/2026:01:58:59 +0000] "GET / HTTP/1.1" 200 2330 "-" "curl/8.5.0" 0.061
+203.0.113.125 - - [18/Dec/2026:01:59:04 +0000] "GET /api/users/1868 HTTP/1.1" 200 2714 "-" "curl/8.5.0" 0.073
+203.0.113.28 - - [18/Dec/2026:01:59:09 +0000] "POST /api/checkout HTTP/1.1" 200 3312 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.202
+203.0.113.132 - - [18/Dec/2026:01:59:16 +0000] "GET / HTTP/1.1" 200 1250 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.060
+203.0.113.151 - - [18/Dec/2026:01:59:18 +0000] "GET / HTTP/1.1" 200 4002 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.042
+203.0.113.72 - - [18/Dec/2026:01:59:18 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3312 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.171
+203.0.113.22 - - [18/Dec/2026:01:59:20 +0000] "GET /api/search?q=shoes&page=2 HTTP/1.1" 200 3273 "-" "curl/8.5.0" 0.090
+203.0.113.49 - - [18/Dec/2026:01:59:22 +0000] "POST /api/checkout HTTP/1.1" 200 614 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.216
+203.0.113.73 - - [18/Dec/2026:01:59:22 +0000] "GET /api/products/1504 HTTP/1.1" 200 1191 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.162
+203.0.113.7 - - [18/Dec/2026:01:59:22 +0000] "GET /favicon.ico HTTP/1.1" 404 310 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.003
+203.0.113.94 - - [18/Dec/2026:01:59:23 +0000] "GET /api/users/1651 HTTP/1.1" 200 1674 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.076
+203.0.113.127 - - [18/Dec/2026:01:59:30 +0000] "GET /api/users/1882 HTTP/1.1" 200 3690 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.068
+203.0.113.26 - - [18/Dec/2026:01:59:35 +0000] "GET /api/products/1175 HTTP/1.1" 200 280 "-" "curl/8.5.0" 0.122
+203.0.113.3 - - [18/Dec/2026:01:59:40 +0000] "POST /api/checkout HTTP/1.1" 200 811 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.244
+203.0.113.144 - - [18/Dec/2026:01:59:40 +0000] "GET /api/products/2001 HTTP/1.1" 200 1488 "-" "curl/8.5.0" 0.096
+203.0.113.89 - - [18/Dec/2026:01:59:44 +0000] "GET /api/search?q=shoes&page=4 HTTP/1.1" 200 1098 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.108
+203.0.113.9 - - [18/Dec/2026:01:59:45 +0000] "GET / HTTP/1.1" 200 2111 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36" 0.034
+203.0.113.135 - - [18/Dec/2026:01:59:51 +0000] "GET /api/products/1938 HTTP/1.1" 200 3354 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.131
+203.0.113.98 - - [18/Dec/2026:01:59:54 +0000] "GET /health HTTP/1.1" 200 3595 "-" "curl/8.5.0" 0.004
+203.0.113.184 - - [18/Dec/2026:01:59:57 +0000] "GET /api/users/2281 HTTP/1.1" 200 1766 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1" 0.058
