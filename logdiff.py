@@ -82,8 +82,7 @@ def _clean(method, path, status, nbytes, latency_ms, ts):
     """Validate raw fields into a Record, or None when unusable."""
     status, method = _int(status, -1), str(method or "").upper()
     if not (100 <= status <= 599) or not method.isalpha() or not path: return None
-    if latency_ms is not None and not (0 <= latency_ms <= MAX_LATENCY_MS):
-        latency_ms = None  # beyond an hour it is a unit error, not latency
+    if latency_ms is not None and not (0 <= latency_ms <= MAX_LATENCY_MS): latency_ms = None
     return Record(method + " " + normalize_path(str(path)), method, status,
                   max(0, _int(nbytes, 0)), latency_ms, ts)
 
@@ -109,8 +108,7 @@ def parse_combined(line):
     return _clean(method, path, status, nbytes, _trailing_latency(latency), parse_ts(when))
 
 
-def _first(obj, names):
-    return next((obj[name] for name in names if obj.get(name) is not None), None)
+_first = lambda obj, names: next((obj[n] for n in names if obj.get(n) is not None), None)
 
 
 def _json_latency(obj):
@@ -120,16 +118,14 @@ def _json_latency(obj):
     duration/latency is seconds when small, milliseconds when large,
     because loggers genuinely disagree and magnitude is the only clue.
     """
-    pairs = [(name, 1.0) for name in ("latency_ms", "duration_ms", "response_time_ms",
-                                      "time_taken_ms", "elapsed_ms")]
-    pairs += [(name, 1000.0) for name in ("request_time", "response_time")]
+    pairs = [(n, 1.0) for n in ("latency_ms", "duration_ms", "response_time_ms",
+                                "time_taken_ms", "elapsed_ms")]
+    pairs += [(n, 1000.0) for n in ("request_time", "response_time")]
     for name, factor in pairs:
-        if isinstance(obj.get(name), (int, float)):
-            return float(obj[name]) * factor
+        if isinstance(obj.get(name), (int, float)): return float(obj[name]) * factor
     value = _first(obj, ("duration", "latency", "elapsed", "time_taken"))
-    if isinstance(value, (int, float)):
-        return float(value) * 1000.0 if value <= 60 else float(value)
-    return None
+    return (float(value) * 1000.0 if value <= 60 else float(value)
+            ) if isinstance(value, (int, float)) else None
 
 
 def parse_json(line):
@@ -170,19 +166,15 @@ class Window:
     def __init__(self, label):
         self.label, self.warnings, self.latencies, self.endpoints = label, [], [], {}
         self.total = self.skipped = self.filtered = self.nbytes = 0
-        self.status = collections.Counter()
-        self.signatures = collections.Counter()  # (endpoint, status) for 4xx/5xx
+        self.status, self.signatures = collections.Counter(), collections.Counter()
 
     def add(self, record):
         self.total, self.nbytes = self.total + 1, self.nbytes + record.nbytes
         self.status[record.status] += 1
         ep = self.endpoints.setdefault(record.endpoint,
-                                       {"count": 0, "err5": 0, "err4": 0, "latencies": []})
-        ep["count"] += 1
-        ep["err5"] += record.status >= 500
-        ep["err4"] += 400 <= record.status < 500
-        if record.status >= 400:
-            self.signatures[(record.endpoint, record.status)] += 1
+                                       {"count": 0, "err5": 0, "latencies": []})
+        ep["count"], ep["err5"] = ep["count"] + 1, ep["err5"] + (record.status >= 500)
+        if record.status >= 400: self.signatures[(record.endpoint, record.status)] += 1
         if record.latency_ms is not None:
             for samples in (self.latencies, ep["latencies"]):
                 samples.append(record.latency_ms)
@@ -218,10 +210,9 @@ def load(path, ignore, split_ts=None):
     try:
         for line in stream:
             record = None if len(line) > MAX_LINE else parse_line(line)
-            window, unplaceable = before, split_ts is not None and record is not None \
-                and record.ts is None
-            if split_ts is not None and record is not None and record.ts is not None:
-                window = before if record.ts < split_ts else after
+            unplaceable = split_ts is not None and record is not None and record.ts is None
+            window = after if (split_ts is not None and record is not None
+                               and record.ts is not None and record.ts >= split_ts) else before
             unplaced += unplaceable
             if record is None or unplaceable:
                 window.skipped += 1
@@ -232,10 +223,8 @@ def load(path, ignore, split_ts=None):
     except (OSError, EOFError) as exc:
         before.warnings.append("%s: read stopped early (%s)" % (path, exc))
     finally:
-        if stream is not sys.stdin:
-            stream.close()
-    if unplaced:
-        before.warnings.append("%d record(s) had no timestamp and were skipped" % unplaced)
+        if stream is not sys.stdin: stream.close()
+    if unplaced: before.warnings.append("%d record(s) had no timestamp, skipped" % unplaced)
     return (before, after) if split_ts is not None else before
 
 
@@ -243,10 +232,9 @@ def _ep_view(window, name):
     """Per-endpoint numbers on one side; absent endpoints read as zero."""
     ep = window.endpoints.get(name)
     if ep is None:
-        return {"count": 0, "share": 0.0, "err5_rate": 0.0, "err4_rate": 0.0,
-                "p50_ms": None, "p95_ms": None}
+        return {"count": 0, "share": 0.0, "err5_rate": 0.0, "p50_ms": None, "p95_ms": None}
     return {"count": ep["count"], "share": window.rate(ep["count"]),
-            "err5_rate": ep["err5"] / ep["count"], "err4_rate": ep["err4"] / ep["count"],
+            "err5_rate": ep["err5"] / ep["count"],
             "p50_ms": percentile(ep["latencies"], 50), "p95_ms": percentile(ep["latencies"], 95)}
 
 
@@ -260,19 +248,19 @@ def _mover(name, before, after):
     """
     b, a = _ep_view(before, name), _ep_view(after, name)
     share_pp, err_pp = (a["share"] - b["share"]) * 100, (a["err5_rate"] - b["err5_rate"]) * 100
-    err4_pp = (a["err4_rate"] - b["err4_rate"]) * 100
     ratio = a["p95_ms"] / b["p95_ms"] if a["p95_ms"] is not None and b["p95_ms"] else None
     p95_delta = a["p95_ms"] - b["p95_ms"] if ratio else 0.0
     impact = (abs(share_pp) + abs(a["err5_rate"] - b["err5_rate"])
               * math.sqrt(max(a["count"], b["count"])) * 2
-              + (abs(math.log2(ratio)) * min(1.0, a["count"] / 100.0) * 4 if ratio else 0.0))
-    checks = [(err_pp >= 1, "5xx up"), (err_pp <= -1, "5xx down"), (err4_pp >= 2, "4xx up"),
+              + (abs(math.log2(ratio)) * min(1.0, a["count"] / 100.0) * 4 if ratio else 0))
+    checks = [(err_pp >= 1, "5xx up"), (err_pp <= -1, "5xx down"),
               (ratio and ratio >= 1.25 and p95_delta >= 20, "slower"),
               (ratio and ratio <= 0.8 and p95_delta <= -20, "faster"),
               (b["share"] and a["share"] / b["share"] >= 1.5 and share_pp >= 0.5, "traffic up"),
               (b["share"] and a["share"] / b["share"] <= 0.67 and share_pp <= -0.5, "traffic down")]
+    # (traffic flags need both a relative swing and a material share shift)
     flags = [label for hit, label in checks if hit]
-    bad = any(f in flags for f in ("5xx up", "4xx up", "slower"))
+    bad = any(f in flags for f in ("5xx up", "slower"))
     good = any(f in flags for f in ("5xx down", "faster"))
     return {"endpoint": name, "impact": round(impact, 2), "flags": flags,
             "direction": "bad" if bad else "good" if good else "neutral",
@@ -304,8 +292,8 @@ def compare(before, after, min_count=3):
     new_sigs = _rows(after, set(after.signatures) - set(before.signatures), min_count, True)
     gone_sigs = _rows(before, set(before.signatures) - set(after.signatures), min_count, True)
     classes = sorted(set(b_sum["status_classes"]) | set(a_sum["status_classes"]))
-    class_delta = {cls: round((a_sum["status_classes"].get(cls, 0)
-                               - b_sum["status_classes"].get(cls, 0)) * 100, 2) for cls in classes}
+    class_delta = {c: round((a_sum["status_classes"].get(c, 0)
+                             - b_sum["status_classes"].get(c, 0)) * 100, 2) for c in classes}
     bad, good = [], []
     if not before.total or not after.total:
         verdict, bad = "INSUFFICIENT DATA", ["one window has no parseable requests"]
@@ -315,17 +303,14 @@ def compare(before, after, min_count=3):
         delta = (a_sum["p95_ms"] - b_sum["p95_ms"]) if ratio != 1.0 else 0.0
         new_total = sum(r["count"] for r in new_sigs)
         gone_total = sum(r["count"] for r in gone_sigs)
-        checks = [
-            (err_pp >= 0.5, bad, "overall 5xx rate up %.2f pp" % err_pp),
-            (err_pp <= -0.5, good, "overall 5xx rate down %.2f pp" % -err_pp),
-            (ratio >= 1.25 and delta >= 50, bad,
-             "overall p95 latency up %.0f%%" % ((ratio - 1) * 100)),
-            (ratio <= 0.8 and delta <= -50, good,
-             "overall p95 latency down %.0f%%" % ((1 - ratio) * 100)),
-            (new_total >= max(5, after.total * 0.005), bad,
-             "%d requests hit brand-new error signatures" % new_total),
-            (gone_total >= max(5, before.total * 0.005), good,
-             "%d requests' worth of error signatures disappeared" % gone_total)]
+        checks = [(err_pp >= 0.5, bad, "overall 5xx rate up %.2f pp" % err_pp),
+                  (err_pp <= -0.5, good, "overall 5xx rate down %.2f pp" % -err_pp),
+                  (ratio >= 1.25 and delta >= 50, bad, "overall p95 up %.0f%%" % ((ratio - 1) * 100)),
+                  (ratio <= 0.8 and delta <= -50, good, "overall p95 down %.0f%%" % ((1 - ratio) * 100)),
+                  (new_total >= max(5, after.total * 0.005), bad,
+                   "%d requests hit brand-new error signatures" % new_total),
+                  (gone_total >= max(5, before.total * 0.005), good,
+                   "%d requests' worth of error signatures disappeared" % gone_total)]
         for hit, bucket, message in checks:
             if hit:
                 bucket.append(message)
@@ -335,3 +320,58 @@ def compare(before, after, min_count=3):
             "before": b_sum, "after": a_sum, "status_class_delta_pp": class_delta,
             "movers": movers, "new_endpoints": new_eps, "gone_endpoints": gone_eps,
             "new_error_signatures": new_sigs, "gone_error_signatures": gone_sigs}
+
+
+def _ms(value):
+    return "-" if value is None else "%.0fms" % value
+
+
+def render(result, top=10):
+    """Human-readable diff report; --json emits the same data raw."""
+    b, a = result["before"], result["after"]
+    lines = ["VERDICT: " + result["verdict"]]
+    lines += ["  ! " + m for m in result["regressions"]]
+    lines += ["  + " + m for m in result["improvements"]]
+    rows = [("requests", b["requests"], a["requests"]),
+            ("endpoints", b["endpoints"], a["endpoints"]),
+            ("5xx rate", "%.2f%%" % (b["err5_rate"] * 100), "%.2f%%" % (a["err5_rate"] * 100)),
+            ("4xx rate", "%.2f%%" % (b["err4_rate"] * 100), "%.2f%%" % (a["err4_rate"] * 100)),
+            ("p50 latency", _ms(b["p50_ms"]), _ms(a["p50_ms"])),
+            ("p95 latency", _ms(b["p95_ms"]), _ms(a["p95_ms"])),
+            ("skipped lines", b["skipped_lines"], a["skipped_lines"])]
+    lines += ["", "%-22s%12s%12s" % ("", "before", "after")]
+    lines += ["%-22s%12s%12s" % row for row in rows]
+    mix = "  ".join("%s %+.2fpp" % item for item in result["status_class_delta_pp"].items())
+    lines += ["status mix shift: " + (mix or "-"), "",
+              "Top movers by impact (! bad, + good, ~ neutral)"]
+    movers = result["movers"][:top]
+    if not movers: lines.append("  (no material endpoint changes)")
+    peak = max((m["impact"] for m in movers), default=1.0) or 1.0
+    for m in movers:
+        mark = {"bad": "!", "good": "+"}.get(m["direction"], "~")
+        bar = "█" * max(1, round(12 * m["impact"] / peak))
+        lines.append(" %s %-44s %-12s %5.1f" % (mark, m["endpoint"][:44], bar, m["impact"]))
+        lines.append("     %d->%d req  share %+.2fpp  5xx %.2f%%->%.2f%%  p95 %s->%s  %s" % (
+            m["before"]["count"], m["after"]["count"], m["share_delta_pp"],
+            m["before"]["err5_rate"] * 100, m["after"]["err5_rate"] * 100,
+            _ms(m["before"]["p95_ms"]), _ms(m["after"]["p95_ms"]), ", ".join(m["flags"])))
+    sections = [
+        ("New endpoints", result["new_endpoints"],
+         lambda r: "  + %-44s %d req (%.1f%%)  5xx %.2f%%  p95 %s" % (
+             r["endpoint"][:44], r["count"], r["share"] * 100, r["err5_rate"] * 100,
+             _ms(r["p95_ms"]))),
+        ("Gone endpoints", result["gone_endpoints"],
+         lambda r: "  - %-44s %d req (%.1f%%)  5xx %.2f%%  p95 %s" % (
+             r["endpoint"][:44], r["count"], r["share"] * 100, r["err5_rate"] * 100,
+             _ms(r["p95_ms"]))),
+        ("New error signatures", result["new_error_signatures"],
+         lambda r: "  ! %d %-42s %d req (%.2f%%)" % (
+             r["status"], r["endpoint"][:42], r["count"], r["share"] * 100)),
+        ("Gone error signatures", result["gone_error_signatures"],
+         lambda r: "  + %d %-42s %d req (%.2f%%)" % (
+             r["status"], r["endpoint"][:42], r["count"], r["share"] * 100))]
+    for title, section_rows, fmt in sections:
+        if section_rows:
+            lines += ["", title] + [fmt(row) for row in section_rows[:top]]
+    lines += ["warning: " + w for w in b["warnings"] + a["warnings"]]
+    return "\n".join(lines)
