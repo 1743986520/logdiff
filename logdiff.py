@@ -12,8 +12,7 @@ plain or gzipped; mixed formats in one file are fine. Bad lines are
 skipped and counted, never fatal.
 """
 
-import argparse, collections, datetime, gzip, json, math, re, sys
-import urllib.parse
+import argparse, collections, datetime, gzip, json, math, re, sys, urllib.parse
 
 Record = collections.namedtuple("Record", "endpoint method status nbytes latency_ms ts")
 COMBINED = re.compile(r'^\S+ \S+ \S+ \[([^\]]+)\] "(\S+) ([^" ]+)[^"]*" (\d{3}) (\S+)'
@@ -82,8 +81,7 @@ def _int(value, default):
 def _clean(method, path, status, nbytes, latency_ms, ts):
     """Validate raw fields into a Record, or None when unusable."""
     status, method = _int(status, -1), str(method or "").upper()
-    if not (100 <= status <= 599) or not method.isalpha() or not path:
-        return None
+    if not (100 <= status <= 599) or not method.isalpha() or not path: return None
     if latency_ms is not None and not (0 <= latency_ms <= MAX_LATENCY_MS):
         latency_ms = None  # beyond an hour it is a unit error, not latency
     return Record(method + " " + normalize_path(str(path)), method, status,
@@ -98,8 +96,7 @@ def _trailing_latency(token):
     Token shape is the only signal: decimal means seconds, a large
     integer means microseconds, anything else is milliseconds.
     """
-    if not token:
-        return None
+    if not token: return None
     value = float(token)
     return value * 1000.0 if "." in token else value / 1000.0 if value >= 10_000 else value
 
@@ -107,8 +104,7 @@ def _trailing_latency(token):
 def parse_combined(line):
     """Parse one common/combined log line, or return None."""
     match = COMBINED.match(line)
-    if not match:
-        return None
+    if not match: return None
     when, method, path, status, nbytes, latency = match.groups()
     return _clean(method, path, status, nbytes, _trailing_latency(latency), parse_ts(when))
 
@@ -124,12 +120,12 @@ def _json_latency(obj):
     duration/latency is seconds when small, milliseconds when large,
     because loggers genuinely disagree and magnitude is the only clue.
     """
-    for names, factor in [(("latency_ms", "duration_ms", "response_time_ms",
-                            "time_taken_ms", "elapsed_ms"), 1.0),
-                          (("request_time", "response_time"), 1000.0)]:
-        value = _first(obj, names)
-        if isinstance(value, (int, float)):
-            return float(value) * factor
+    pairs = [(name, 1.0) for name in ("latency_ms", "duration_ms", "response_time_ms",
+                                      "time_taken_ms", "elapsed_ms")]
+    pairs += [(name, 1000.0) for name in ("request_time", "response_time")]
+    for name, factor in pairs:
+        if isinstance(obj.get(name), (int, float)):
+            return float(obj[name]) * factor
     value = _first(obj, ("duration", "latency", "elapsed", "time_taken"))
     if isinstance(value, (int, float)):
         return float(value) * 1000.0 if value <= 60 else float(value)
@@ -142,19 +138,16 @@ def parse_json(line):
         obj = json.loads(line)
     except ValueError:
         return None
-    if not isinstance(obj, dict):
-        return None
+    if not isinstance(obj, dict): return None
     method = _first(obj, ("method", "request_method", "verb"))
     path = _first(obj, ("path", "uri", "url", "request_uri", "request_path"))
     parts = str(obj.get("request") or "").split()
     if (method is None or path is None) and len(parts) >= 2:
         method, path = parts[0], parts[1]
-    return _clean(method, path,
-                  _first(obj, ("status", "status_code", "code", "response_status")),
-                  _first(obj, ("bytes", "body_bytes_sent", "bytes_sent", "size",
-                               "content_length")),
-                  _json_latency(obj),
-                  parse_ts(_first(obj, ("timestamp", "ts", "time", "@timestamp", "date"))))
+    status = _first(obj, ("status", "status_code", "code", "response_status"))
+    nbytes = _first(obj, ("bytes", "body_bytes_sent", "bytes_sent", "size", "content_length"))
+    ts = parse_ts(_first(obj, ("timestamp", "ts", "time", "@timestamp", "date")))
+    return _clean(method, path, status, nbytes, _json_latency(obj), ts)
 
 
 def parse_line(line):
@@ -165,8 +158,7 @@ def parse_line(line):
 
 def percentile(values, q):
     """Linear-interpolated percentile, or None when there is no data."""
-    if not values:
-        return None
+    if not values: return None
     ordered, pos = sorted(values), (q / 100.0) * (len(values) - 1)
     low, high = math.floor(pos), math.ceil(pos)
     return ordered[low] + (ordered[high] - ordered[low]) * (pos - low)
@@ -184,17 +176,16 @@ class Window:
     def add(self, record):
         self.total, self.nbytes = self.total + 1, self.nbytes + record.nbytes
         self.status[record.status] += 1
-        ep = self.endpoints.setdefault(record.endpoint, {
-            "count": 0, "err5": 0, "err4": 0, "nbytes": 0, "latencies": []})
-        for key, delta in [("count", 1), ("nbytes", record.nbytes),
-                           ("err5", record.status >= 500),
-                           ("err4", 400 <= record.status < 500)]:
-            ep[key] += delta
+        ep = self.endpoints.setdefault(record.endpoint,
+                                       {"count": 0, "err5": 0, "err4": 0, "latencies": []})
+        ep["count"] += 1
+        ep["err5"] += record.status >= 500
+        ep["err4"] += 400 <= record.status < 500
         if record.status >= 400:
             self.signatures[(record.endpoint, record.status)] += 1
         if record.latency_ms is not None:
-            self.latencies.append(record.latency_ms)
-            ep["latencies"].append(record.latency_ms)
+            for samples in (self.latencies, ep["latencies"]):
+                samples.append(record.latency_ms)
 
     def rate(self, count):
         return count / self.total if self.total else 0.0
@@ -210,18 +201,8 @@ class Window:
                 "warnings": self.warnings, "bytes": self.nbytes,
                 "err5_rate": self.rate(err(500, 600)), "err4_rate": self.rate(err(400, 500)),
                 "status_classes": {k: self.rate(classes[k]) for k in sorted(classes)},
-                "p50_ms": percentile(self.latencies, 50),
-                "p95_ms": percentile(self.latencies, 95),
+                "p50_ms": percentile(self.latencies, 50), "p95_ms": percentile(self.latencies, 95),
                 "latency_samples": len(self.latencies)}
-
-
-def _feed(window, record, ignore):
-    if record is None:
-        window.skipped += 1
-    elif any(pattern.search(record.endpoint) for pattern in ignore):
-        window.filtered += 1
-    else:
-        window.add(record)
 
 
 def load(path, ignore, split_ts=None):
@@ -231,19 +212,23 @@ def load(path, ignore, split_ts=None):
     instead of losing the whole comparison to one damaged tail.
     """
     before, after, unplaced = Window("before"), Window("after"), 0
-    stream = sys.stdin if path == "-" else (
-        gzip.open(path, "rt", encoding="utf-8", errors="replace") if path.endswith(".gz")
-        else open(path, encoding="utf-8", errors="replace"))
+    opener = gzip.open if path.endswith(".gz") else open
+    stream = sys.stdin if path == "-" else opener(path, "rt", encoding="utf-8",
+                                                   errors="replace")
     try:
         for line in stream:
             record = None if len(line) > MAX_LINE else parse_line(line)
-            if split_ts is None:
-                _feed(before, record, ignore)
-            elif record is None or record.ts is None:
-                unplaced += record is not None
-                before.skipped += 1
+            window, unplaceable = before, split_ts is not None and record is not None \
+                and record.ts is None
+            if split_ts is not None and record is not None and record.ts is not None:
+                window = before if record.ts < split_ts else after
+            unplaced += unplaceable
+            if record is None or unplaceable:
+                window.skipped += 1
+            elif any(pattern.search(record.endpoint) for pattern in ignore):
+                window.filtered += 1
             else:
-                _feed(before if record.ts < split_ts else after, record, ignore)
+                window.add(record)
     except (OSError, EOFError) as exc:
         before.warnings.append("%s: read stopped early (%s)" % (path, exc))
     finally:
@@ -262,8 +247,7 @@ def _ep_view(window, name):
                 "p50_ms": None, "p95_ms": None}
     return {"count": ep["count"], "share": window.rate(ep["count"]),
             "err5_rate": ep["err5"] / ep["count"], "err4_rate": ep["err4"] / ep["count"],
-            "p50_ms": percentile(ep["latencies"], 50),
-            "p95_ms": percentile(ep["latencies"], 95)}
+            "p50_ms": percentile(ep["latencies"], 50), "p95_ms": percentile(ep["latencies"], 95)}
 
 
 def _mover(name, before, after):
@@ -286,8 +270,7 @@ def _mover(name, before, after):
               (ratio and ratio >= 1.25 and p95_delta >= 20, "slower"),
               (ratio and ratio <= 0.8 and p95_delta <= -20, "faster"),
               (b["share"] and a["share"] / b["share"] >= 1.5 and share_pp >= 0.5, "traffic up"),
-              (b["share"] and a["share"] / b["share"] <= 0.67 and share_pp <= -0.5,
-               "traffic down")]
+              (b["share"] and a["share"] / b["share"] <= 0.67 and share_pp <= -0.5, "traffic down")]
     flags = [label for hit, label in checks if hit]
     bad = any(f in flags for f in ("5xx up", "4xx up", "slower"))
     good = any(f in flags for f in ("5xx down", "faster"))
@@ -299,15 +282,13 @@ def _mover(name, before, after):
 
 def _rows(window, names, min_count, signature=False):
     """New/gone endpoint or error-signature rows, busiest first."""
-    rows = []
-    for item in names:
-        row = ({"endpoint": item[0], "status": item[1],
-                "count": window.signatures[item],
-                "share": window.rate(window.signatures[item])} if signature
-               else {"endpoint": item, **_ep_view(window, item)})
-        if row["count"] >= min_count:
-            rows.append(row)
-    return sorted(rows, key=lambda row: -row["count"])
+    def row(item):
+        if signature:
+            return {"endpoint": item[0], "status": item[1], "count": window.signatures[item],
+                    "share": window.rate(window.signatures[item])}
+        return {"endpoint": item, **_ep_view(window, item)}
+    rows = [row(item) for item in names]
+    return sorted((r for r in rows if r["count"] >= min_count), key=lambda r: -r["count"])
 
 
 def compare(before, after, min_count=3):
@@ -318,8 +299,8 @@ def compare(before, after, min_count=3):
                      after.endpoints[name]["count"]) >= min_count]
     movers = sorted((m for m in movers if m["impact"] >= 0.5 or m["flags"]),
                     key=lambda m: -m["impact"])
-    new_eps = _rows(after, set(after.endpoints) - set(before.endpoints), min_count)
-    gone_eps = _rows(before, set(before.endpoints) - set(after.endpoints), min_count)
+    new_eps, gone_eps = (_rows(after, set(after.endpoints) - set(before.endpoints), min_count),
+                         _rows(before, set(before.endpoints) - set(after.endpoints), min_count))
     new_sigs = _rows(after, set(after.signatures) - set(before.signatures), min_count, True)
     gone_sigs = _rows(before, set(before.signatures) - set(after.signatures), min_count, True)
     classes = sorted(set(b_sum["status_classes"]) | set(a_sum["status_classes"]))
@@ -330,21 +311,24 @@ def compare(before, after, min_count=3):
         verdict, bad = "INSUFFICIENT DATA", ["one window has no parseable requests"]
     else:
         err_pp = (a_sum["err5_rate"] - b_sum["err5_rate"]) * 100
-        if abs(err_pp) >= 0.5:
-            (bad if err_pp > 0 else good).append(
-                "overall 5xx rate %s %.2f pp" % ("up" if err_pp > 0 else "down", abs(err_pp)))
-        if a_sum["p95_ms"] and b_sum["p95_ms"]:
-            ratio, delta = a_sum["p95_ms"] / b_sum["p95_ms"], a_sum["p95_ms"] - b_sum["p95_ms"]
-            if ratio >= 1.25 and delta >= 50:
-                bad.append("overall p95 latency up %.0f%%" % ((ratio - 1) * 100))
-            elif ratio <= 0.8 and delta <= -50:
-                good.append("overall p95 latency down %.0f%%" % ((1 - ratio) * 100))
-        if sum(r["count"] for r in new_sigs) >= max(5, after.total * 0.005):
-            bad.append("%d requests hit brand-new error signatures"
-                       % sum(r["count"] for r in new_sigs))
-        if sum(r["count"] for r in gone_sigs) >= max(5, before.total * 0.005):
-            good.append("%d requests' worth of error signatures disappeared"
-                        % sum(r["count"] for r in gone_sigs))
+        ratio = a_sum["p95_ms"] / b_sum["p95_ms"] if a_sum["p95_ms"] and b_sum["p95_ms"] else 1.0
+        delta = (a_sum["p95_ms"] - b_sum["p95_ms"]) if ratio != 1.0 else 0.0
+        new_total = sum(r["count"] for r in new_sigs)
+        gone_total = sum(r["count"] for r in gone_sigs)
+        checks = [
+            (err_pp >= 0.5, bad, "overall 5xx rate up %.2f pp" % err_pp),
+            (err_pp <= -0.5, good, "overall 5xx rate down %.2f pp" % -err_pp),
+            (ratio >= 1.25 and delta >= 50, bad,
+             "overall p95 latency up %.0f%%" % ((ratio - 1) * 100)),
+            (ratio <= 0.8 and delta <= -50, good,
+             "overall p95 latency down %.0f%%" % ((1 - ratio) * 100)),
+            (new_total >= max(5, after.total * 0.005), bad,
+             "%d requests hit brand-new error signatures" % new_total),
+            (gone_total >= max(5, before.total * 0.005), good,
+             "%d requests' worth of error signatures disappeared" % gone_total)]
+        for hit, bucket, message in checks:
+            if hit:
+                bucket.append(message)
         verdict = ("MIXED" if bad and good else "REGRESSION" if bad
                    else "IMPROVEMENT" if good else "NO MATERIAL CHANGE")
     return {"verdict": verdict, "regressions": bad, "improvements": good,
