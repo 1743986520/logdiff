@@ -34,10 +34,12 @@ def normalize_path(raw):
     Query values are dropped but query *keys* are kept (sorted), so
     /search?q and /search?page stay distinct without cardinality blow-up.
     """
-    path = raw.strip()
+    path, query = raw.strip(), ""
     if "://" in path:  # absolute-form request target from proxies
-        path = urllib.parse.urlsplit(path).path or "/"
-    path, _, query = path.partition("?")
+        parts = urllib.parse.urlsplit(path)
+        path, query = parts.path or "/", parts.query
+    path, _, inline_query = path.partition("?")
+    query = query or inline_query
     path = re.sub(r"/+", "/", urllib.parse.unquote(path)).rstrip("/") or "/"
     segments = []
     for segment in path.split("/"):
